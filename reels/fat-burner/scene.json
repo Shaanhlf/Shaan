@@ -1,0 +1,291 @@
+{
+ "title": "FAT BURNER",
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "handlePosition": "protect",
+ "background": "#f8f3ea",
+ "colors": {
+  "ink": "#1f2a48",
+  "red": "#d93a3f",
+  "green": "#1f9d55",
+  "blue": "#3b6fd8",
+  "note": "#55596a"
+ },
+ "elements": [
+  {
+   "type": "text",
+   "text": "FAT BURNER",
+   "x": 90,
+   "y": 330,
+   "size": 92,
+   "color": "ink",
+   "cue": "fat"
+  },
+  {
+   "type": "text",
+   "text": "BERBALOI KE?",
+   "x": 90,
+   "y": 440,
+   "size": 92,
+   "color": "red",
+   "cue": "berbaloi"
+  },
+  {
+   "type": "text",
+   "text": "KESAN SANGAT KECIL",
+   "x": 95,
+   "y": 530,
+   "size": 52,
+   "color": "red",
+   "cue": "kecil"
+  },
+  {
+   "type": "badge",
+   "text": "1",
+   "x": 112,
+   "y": 670,
+   "color": "red",
+   "cue": "pertama"
+  },
+  {
+   "type": "box",
+   "text": "KAFEIN JE",
+   "x": 160,
+   "y": 620,
+   "w": 400,
+   "h": 100,
+   "cue": "pertama",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 670,
+   "cue": "sama"
+  },
+  {
+   "type": "text",
+   "text": "MACAM 1 KOPI",
+   "x": 655,
+   "y": 685,
+   "size": 48,
+   "color": "green",
+   "cue": "kopi"
+  },
+  {
+   "type": "text",
+   "text": "harga berkali ganda",
+   "x": 655,
+   "y": 732,
+   "size": 30,
+   "color": "note",
+   "cue": "harga",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "2",
+   "x": 112,
+   "y": 840,
+   "color": "red",
+   "cue": "kedua"
+  },
+  {
+   "type": "box",
+   "text": "BAKAR KALORI",
+   "x": 160,
+   "y": 790,
+   "w": 400,
+   "h": 100,
+   "cue": "kedua",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 840,
+   "cue": "paling"
+  },
+  {
+   "type": "text",
+   "text": "±PULUHAN KCAL",
+   "x": 655,
+   "y": 855,
+   "size": 44,
+   "color": "green",
+   "cue": "puluhan"
+  },
+  {
+   "type": "text",
+   "text": "1 biskut dah cover",
+   "x": 655,
+   "y": 902,
+   "size": 30,
+   "color": "note",
+   "cue": "biskut",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "3",
+   "x": 112,
+   "y": 1010,
+   "color": "red",
+   "cue": "ketiga"
+  },
+  {
+   "type": "box",
+   "text": "TAK BERDAFTAR",
+   "x": 160,
+   "y": 960,
+   "w": 400,
+   "h": 100,
+   "cue": "ketiga",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 1010,
+   "cue": "boleh"
+  },
+  {
+   "type": "text",
+   "text": "BAHAYA JANTUNG",
+   "x": 655,
+   "y": 1025,
+   "size": 44,
+   "color": "red",
+   "cue": "bahaya"
+  },
+  {
+   "type": "text",
+   "text": "ada bahan terlarang",
+   "x": 655,
+   "y": 1072,
+   "size": 30,
+   "color": "note",
+   "cue": "jantung",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "4",
+   "x": 112,
+   "y": 1180,
+   "color": "red",
+   "cue": "keempat"
+  },
+  {
+   "type": "box",
+   "text": "RASA KURUS",
+   "x": 160,
+   "y": 1130,
+   "w": 400,
+   "h": 100,
+   "cue": "keempat",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 1180,
+   "cue": "buang"
+  },
+  {
+   "type": "text",
+   "text": "BUANG AIR",
+   "x": 655,
+   "y": 1195,
+   "size": 48,
+   "color": "red",
+   "cue": "buang",
+   "delay": 0.2
+  },
+  {
+   "type": "text",
+   "text": "bukan buang lemak",
+   "x": 655,
+   "y": 1242,
+   "size": 30,
+   "color": "note",
+   "cue": "lemak",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "5",
+   "x": 112,
+   "y": 1350,
+   "color": "red",
+   "cue": "last"
+  },
+  {
+   "type": "box",
+   "text": "SIMPAN DUIT",
+   "x": 160,
+   "y": 1300,
+   "w": 400,
+   "h": 100,
+   "cue": "last",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 1350,
+   "cue": "lebih"
+  },
+  {
+   "type": "text",
+   "text": "PROTEIN + KASUT",
+   "x": 655,
+   "y": 1365,
+   "size": 40,
+   "color": "green",
+   "cue": "protein"
+  },
+  {
+   "type": "text",
+   "text": "TAK ADA PIL AJAIB",
+   "x": 100,
+   "y": 1580,
+   "size": 66,
+   "color": "ink",
+   "cue": "ingat"
+  },
+  {
+   "type": "circle",
+   "target": 27,
+   "part": "PIL AJAIB",
+   "color": "red",
+   "cue": "pil"
+  },
+  {
+   "type": "text",
+   "text": "cek nombor KKM & tanya doktor",
+   "x": 200,
+   "y": 1660,
+   "size": 40,
+   "color": "blue",
+   "cue": "kkm",
+   "font": "hand"
+  },
+  {
+   "type": "box",
+   "text": "KOMEN 'BURNER'",
+   "x": 280,
+   "y": 1710,
+   "w": 520,
+   "h": 100,
+   "color": "red",
+   "cue": "komen"
+  }
+ ]
+}

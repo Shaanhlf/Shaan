@@ -1,0 +1,94 @@
+{
+ "title": [
+  {
+   "text": "ASYIK LAPAR?",
+   "cue": "baru"
+  },
+  {
+   "text": "INI PUNCANYA!",
+   "cue": "ini"
+  }
+ ],
+ "underline": {
+  "line": 1,
+  "cue": "betulkan"
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "KURANG PROTEIN",
+   "arrow": "paling",
+   "result": "TAMBAH PROTEIN",
+   "rcue": "masukkan",
+   "note": [
+    "setiap waktu makan",
+    "setiap"
+   ]
+  },
+  {
+   "cue": "kedua",
+   "box": "KURANG FIBER",
+   "arrow": "sayur",
+   "result": "TAMBAH SAYUR",
+   "rcue": "sayur",
+   "note": [
+    "kenyang lebih lama",
+    "penuh"
+   ]
+  },
+  {
+   "cue": "ketiga",
+   "box": "MAKAN LAJU",
+   "arrow": "otak",
+   "result": "TUNGGU 20 MIN",
+   "rcue": "dua",
+   "note": [
+    "otak lambat rasa kenyang",
+    "kenyang"
+   ]
+  },
+  {
+   "cue": "keempat",
+   "box": "MAKANAN DIPROSES",
+   "arrow": "kajian",
+   "result": "±500 KCAL LEBIH",
+   "rcue": "lima",
+   "rcolor": "red",
+   "note": [
+    "sehari, ikut satu kajian",
+    "sehari"
+   ]
+  },
+  {
+   "cue": "last",
+   "box": "AIR MANIS",
+   "arrow": "tak",
+   "result": "TAK KENYANG",
+   "rcue": "kenyang",
+   "rcolor": "red",
+   "note": [
+    "kalori tetap masuk",
+    "tetap"
+   ]
+  }
+ ],
+ "punch": {
+  "text": "LAPAR = SIGNAL",
+  "cue": "ingat",
+  "size": 66
+ },
+ "circle": {
+  "part": "SIGNAL",
+  "cue": "signal",
+  "color": "green"
+ },
+ "punchNote": {
+  "text": "betulkan apa you makan",
+  "cue": "betulkan"
+ },
+ "cta": {
+  "text": "KOMEN 'LAPAR'",
+  "cue": "komen",
+  "color": "red"
+ }
+}

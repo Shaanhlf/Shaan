@@ -1,0 +1,93 @@
+{
+ "title": [
+  {
+   "text": "INTERMITTENT FASTING",
+   "cue": "intermittent",
+   "size": 70
+  },
+  {
+   "text": "MAGIK UNTUK KURUS?",
+   "cue": "magik"
+  }
+ ],
+ "strike": {
+  "line": 1,
+  "part": "MAGIK",
+  "cue": "bukan"
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "MAKAN DALAM 8 JAM",
+   "arrow": "automatik",
+   "result": "MAKAN KURANG",
+   "rcue": "kurang",
+   "note": [
+    "= defisit kalori",
+    "defisit"
+   ]
+  },
+  {
+   "cue": "kedua",
+   "box": "FASTING VS DIET",
+   "arrow": "hasil",
+   "result": "HASIL SAMA",
+   "rcue": "hasil",
+   "note": [
+    "kalau kalori sama",
+    "kalau"
+   ]
+  },
+  {
+   "cue": "ketiga",
+   "box": "MAKAN TANPA HAD",
+   "arrow": "berat",
+   "result": "TETAP TAK TURUN",
+   "rcue": "tetap",
+   "rcolor": "red"
+  },
+  {
+   "cue": "keempat",
+   "box": "TAK LAPAR PAGI",
+   "arrow": "sesuai",
+   "result": "BOLEH CUBA",
+   "rcue": "sesuai",
+   "note": [
+    "suka makan besar sekali",
+    "besar"
+   ]
+  },
+  {
+   "cue": "last",
+   "box": "ADA PENYAKIT",
+   "under": [
+    "gastrik / diabetes",
+    "gastrik"
+   ],
+   "arrow": "jumpa",
+   "result": "JUMPA DOKTOR",
+   "rcue": "jumpa",
+   "rcolor": "red"
+  }
+ ],
+ "punch": {
+  "text": "SATU CARA, BUKAN MAGIK",
+  "cue": "ingat",
+  "size": 58
+ },
+ "circle": {
+  "part": "SATU CARA",
+  "cue": "cara",
+  "color": "green"
+ },
+ "punchNote": {
+  "text": "pilih yang boleh jangka panjang",
+  "cue": "pilih",
+  "x": 180
+ },
+ "cta": {
+  "text": "KOMEN 'FASTING'",
+  "cue": "komen",
+  "color": "red"
+ }
+}

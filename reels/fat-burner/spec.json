@@ -1,0 +1,95 @@
+{
+ "title": [
+  {
+   "text": "FAT BURNER",
+   "cue": "fat"
+  },
+  {
+   "text": "BERBALOI KE?",
+   "cue": "berbaloi",
+   "size": 92
+  }
+ ],
+ "sub": {
+  "text": "KESAN SANGAT KECIL",
+  "cue": "kecil",
+  "font": "marker",
+  "color": "red",
+  "size": 52
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "KAFEIN JE",
+   "arrow": "sama",
+   "result": "MACAM 1 KOPI",
+   "rcue": "kopi",
+   "note": [
+    "harga berkali ganda",
+    "harga"
+   ]
+  },
+  {
+   "cue": "kedua",
+   "box": "BAKAR KALORI",
+   "arrow": "paling",
+   "result": "±PULUHAN KCAL",
+   "rcue": "puluhan",
+   "note": [
+    "1 biskut dah cover",
+    "biskut"
+   ]
+  },
+  {
+   "cue": "ketiga",
+   "box": "TAK BERDAFTAR",
+   "arrow": "boleh",
+   "result": "BAHAYA JANTUNG",
+   "rcue": "bahaya",
+   "rcolor": "red",
+   "note": [
+    "ada bahan terlarang",
+    "jantung"
+   ]
+  },
+  {
+   "cue": "keempat",
+   "box": "RASA KURUS",
+   "arrow": "buang",
+   "result": "BUANG AIR",
+   "rcue": "buang",
+   "rcolor": "red",
+   "note": [
+    "bukan buang lemak",
+    "lemak"
+   ]
+  },
+  {
+   "cue": "last",
+   "box": "SIMPAN DUIT",
+   "arrow": "lebih",
+   "result": "PROTEIN + KASUT",
+   "rcue": "protein"
+  }
+ ],
+ "punch": {
+  "text": "TAK ADA PIL AJAIB",
+  "cue": "ingat",
+  "size": 66
+ },
+ "circle": {
+  "part": "PIL AJAIB",
+  "cue": "pil",
+  "color": "red"
+ },
+ "punchNote": {
+  "text": "cek nombor KKM & tanya doktor",
+  "cue": "kkm",
+  "x": 200
+ },
+ "cta": {
+  "text": "KOMEN 'BURNER'",
+  "cue": "komen",
+  "color": "red"
+ }
+}

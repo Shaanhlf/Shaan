@@ -1,0 +1,107 @@
+{
+ "title": [
+  {
+   "text": "LEPAS UMUR 30",
+   "cue": "lepas"
+  },
+  {
+   "text": "METABOLISME LAMBAT?",
+   "cue": "metabolisme",
+   "size": 64
+  }
+ ],
+ "strike": {
+  "line": 1,
+  "part": "LAMBAT?",
+  "cue": "sebenarnya"
+ },
+ "sub": {
+  "text": "STABIL UMUR 20-60!",
+  "cue": "stabil",
+  "font": "marker",
+  "color": "green",
+  "size": 52
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "KURANG BERGERAK",
+   "under": [
+    "duduk 8 jam sehari",
+    "duduk"
+   ],
+   "arrow": "komputer",
+   "result": "KURANG BAKAR",
+   "rcue": "komputer",
+   "rcolor": "red"
+  },
+  {
+   "cue": "kedua",
+   "box": "OTOT HILANG",
+   "under": [
+    "tak angkat berat",
+    "angkat"
+   ],
+   "arrow": "kalori",
+   "result": "BAKAR KURANG",
+   "rcue": "dibakar",
+   "rcolor": "red"
+  },
+  {
+   "cue": "ketiga",
+   "box": "PORTION BESAR",
+   "arrow": "tanpa",
+   "result": "TERLEBIH MAKAN",
+   "rcue": "sedar",
+   "rcolor": "red",
+   "note": [
+    "makan luar lebih kerap",
+    "luar"
+   ]
+  },
+  {
+   "cue": "keempat",
+   "box": "STRESS",
+   "arrow": "makan",
+   "result": "MAKAN EMOSI",
+   "rcue": "makan",
+   "rcolor": "red",
+   "note": [
+    "makan = tempat lari",
+    "lari"
+   ]
+  },
+  {
+   "cue": "last",
+   "box": "TAK ADA PLAN",
+   "arrow": "ikut",
+   "result": "IKUT MOOD",
+   "rcue": "mood",
+   "rcolor": "red",
+   "note": [
+    "bukan ikut sistem",
+    "sistem"
+   ]
+  }
+ ],
+ "punch": {
+  "text": "BUKAN UMUR, TAPI TABIAT",
+  "cue": "ingat",
+  "size": 56
+ },
+ "circle": {
+  "part": "TABIAT",
+  "cue": "tabiat",
+  "color": "green"
+ },
+ "punchNote": {
+  "text": "angkat berat + jalan + portion",
+  "cue": "angkat",
+  "x": 200
+ },
+ "cta": {
+  "text": "KOMEN '30+'",
+  "cue": "komen",
+  "color": "red"
+ }
+}

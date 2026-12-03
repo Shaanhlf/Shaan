@@ -1,0 +1,291 @@
+{
+ "title": "INTERMITTENT FASTING",
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "handlePosition": "protect",
+ "background": "#f8f3ea",
+ "colors": {
+  "ink": "#1f2a48",
+  "red": "#d93a3f",
+  "green": "#1f9d55",
+  "blue": "#3b6fd8",
+  "note": "#55596a"
+ },
+ "elements": [
+  {
+   "type": "text",
+   "text": "INTERMITTENT FASTING",
+   "x": 90,
+   "y": 330,
+   "size": 70,
+   "color": "ink",
+   "cue": "intermittent"
+  },
+  {
+   "type": "text",
+   "text": "MAGIK UNTUK KURUS?",
+   "x": 90,
+   "y": 440,
+   "size": 64,
+   "color": "red",
+   "cue": "magik"
+  },
+  {
+   "type": "strike",
+   "target": 1,
+   "part": "MAGIK",
+   "color": "red",
+   "cue": "bukan"
+  },
+  {
+   "type": "badge",
+   "text": "1",
+   "x": 112,
+   "y": 610,
+   "color": "red",
+   "cue": "pertama"
+  },
+  {
+   "type": "box",
+   "text": "MAKAN DALAM 8 JAM",
+   "x": 160,
+   "y": 560,
+   "w": 400,
+   "h": 100,
+   "cue": "pertama",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 610,
+   "cue": "automatik"
+  },
+  {
+   "type": "text",
+   "text": "MAKAN KURANG",
+   "x": 655,
+   "y": 625,
+   "size": 48,
+   "color": "green",
+   "cue": "kurang"
+  },
+  {
+   "type": "text",
+   "text": "= defisit kalori",
+   "x": 655,
+   "y": 672,
+   "size": 30,
+   "color": "note",
+   "cue": "defisit",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "2",
+   "x": 112,
+   "y": 780,
+   "color": "red",
+   "cue": "kedua"
+  },
+  {
+   "type": "box",
+   "text": "FASTING VS DIET",
+   "x": 160,
+   "y": 730,
+   "w": 400,
+   "h": 100,
+   "cue": "kedua",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 780,
+   "cue": "hasil"
+  },
+  {
+   "type": "text",
+   "text": "HASIL SAMA",
+   "x": 655,
+   "y": 795,
+   "size": 48,
+   "color": "green",
+   "cue": "hasil",
+   "delay": 0.2
+  },
+  {
+   "type": "text",
+   "text": "kalau kalori sama",
+   "x": 655,
+   "y": 842,
+   "size": 30,
+   "color": "note",
+   "cue": "kalau",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "3",
+   "x": 112,
+   "y": 950,
+   "color": "red",
+   "cue": "ketiga"
+  },
+  {
+   "type": "box",
+   "text": "MAKAN TANPA HAD",
+   "x": 160,
+   "y": 900,
+   "w": 400,
+   "h": 100,
+   "cue": "ketiga",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 950,
+   "cue": "berat"
+  },
+  {
+   "type": "text",
+   "text": "TETAP TAK TURUN",
+   "x": 655,
+   "y": 965,
+   "size": 40,
+   "color": "red",
+   "cue": "tetap"
+  },
+  {
+   "type": "badge",
+   "text": "4",
+   "x": 112,
+   "y": 1120,
+   "color": "red",
+   "cue": "keempat"
+  },
+  {
+   "type": "box",
+   "text": "TAK LAPAR PAGI",
+   "x": 160,
+   "y": 1070,
+   "w": 400,
+   "h": 100,
+   "cue": "keempat",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 1120,
+   "cue": "sesuai"
+  },
+  {
+   "type": "text",
+   "text": "BOLEH CUBA",
+   "x": 655,
+   "y": 1135,
+   "size": 48,
+   "color": "green",
+   "cue": "sesuai",
+   "delay": 0.2
+  },
+  {
+   "type": "text",
+   "text": "suka makan besar sekali",
+   "x": 655,
+   "y": 1182,
+   "size": 30,
+   "color": "note",
+   "cue": "besar",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "5",
+   "x": 112,
+   "y": 1290,
+   "color": "red",
+   "cue": "last"
+  },
+  {
+   "type": "box",
+   "text": "ADA PENYAKIT",
+   "x": 160,
+   "y": 1240,
+   "w": 400,
+   "h": 100,
+   "cue": "last",
+   "delay": 0.15
+  },
+  {
+   "type": "text",
+   "text": "gastrik / diabetes",
+   "x": 165,
+   "y": 1378,
+   "size": 30,
+   "color": "blue",
+   "cue": "gastrik",
+   "font": "hand"
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 1290,
+   "cue": "jumpa"
+  },
+  {
+   "type": "text",
+   "text": "JUMPA DOKTOR",
+   "x": 655,
+   "y": 1305,
+   "size": 48,
+   "color": "red",
+   "cue": "jumpa",
+   "delay": 0.2
+  },
+  {
+   "type": "text",
+   "text": "SATU CARA, BUKAN MAGIK",
+   "x": 100,
+   "y": 1520,
+   "size": 58,
+   "color": "ink",
+   "cue": "ingat"
+  },
+  {
+   "type": "circle",
+   "target": 27,
+   "part": "SATU CARA",
+   "color": "green",
+   "cue": "cara"
+  },
+  {
+   "type": "text",
+   "text": "pilih yang boleh jangka panjang",
+   "x": 180,
+   "y": 1600,
+   "size": 40,
+   "color": "blue",
+   "cue": "pilih",
+   "font": "hand"
+  },
+  {
+   "type": "box",
+   "text": "KOMEN 'FASTING'",
+   "x": 280,
+   "y": 1650,
+   "w": 520,
+   "h": 100,
+   "color": "red",
+   "cue": "komen"
+  }
+ ]
+}
