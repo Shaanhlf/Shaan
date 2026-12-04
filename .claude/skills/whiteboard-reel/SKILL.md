@@ -29,9 +29,13 @@ Shaan's voices (cloned, theirs):
 - **Shaan malay**: `4qpG1st806WZlvRyqtDE` (use for Malay)
 - **Shaan** (English, Malay accent): `3K6z1apE2wnVa2HjRcRn`
 
+**Shaan's chosen voice style: RELAXED (always use it, Shaan asked for this voice only).** Voice settings:
+`{"stability": 0.75, "similarity_boost": 0.85, "style": 0, "use_speaker_boost": true, "speed": 0.92}`.
+`creative_generate_speech` cannot take voice settings, so do NOT use it for voiceovers. The slower pace makes audio ~12% longer, so for a target length write ~12% fewer words (a 60 s reel ≈ 125 words, a 35 s reel ≈ 75 words).
+
 Steps:
-1. `creative_create_flow`, then reuse its flow_id for every call below.
-2. `creative_generate_speech`: model `eleven_multilingual_v2`, the voice above, `generations_count: 1`. Poll `creative_get_flow_run_status` until it's done.
+1. Use the existing flow `a12hx84RO8JIVJTKLJE6` ("Shaan whiteboard reel"), or `creative_create_flow`. Reuse the flow_id for every call below.
+2. `creative_add_flow_node`: `node_type: "tts"`, `model_id: "eleven_multilingual_v2"`, `prompt: <script>`, `model_parameters: {"voice_id": "4qpG1st806WZlvRyqtDE", "voice_settings": {...relaxed settings above...}}`. Then `creative_run_flow_nodes` with that node_id and `generations_count: 1`. Poll `creative_get_flow_run_status` until it's done.
 3. Make a project folder `reels/<short-name>/audio/`, then download the media url to `voice.mp3`.
 4. `creative_transcribe_audio` with `model_id: eleven_scribe_v1` and `connect_from: [<speech node_id>]`, so the speech feeds straight in and no upload is needed. Poll, then download `words_download_url` to `audio/words.json`.
 
