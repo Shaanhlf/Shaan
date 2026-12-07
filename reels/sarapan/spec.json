@@ -1,0 +1,91 @@
+{
+ "title": [
+  {
+   "text": "SARAPAN WAJIB",
+   "cue": "sarapan"
+  },
+  {
+   "text": "UNTUK KURUS?",
+   "cue": "untuk",
+   "size": 92
+  }
+ ],
+ "strike": {
+  "line": 0,
+  "part": "WAJIB",
+  "cue": "tak"
+ },
+ "sub": {
+  "text": "JUMLAH KALORI SEHARI!",
+  "cue": "jumlah",
+  "font": "marker",
+  "color": "green",
+  "size": 52
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "LAPAR PAGI",
+   "arrow": "makan",
+   "result": "MAKAN JE",
+   "rcue": "makan",
+   "note": [
+    "pilih protein, telur",
+    "protein"
+   ]
+  },
+  {
+   "cue": "kedua",
+   "box": "TAK LAPAR",
+   "arrow": "perlu",
+   "result": "TAK PERLU PAKSA",
+   "rcue": "paksa"
+  },
+  {
+   "cue": "ketiga",
+   "box": "KUIH / ROTI CANAI",
+   "under": [
+    "+ teh tarik",
+    "teh"
+   ],
+   "arrow": "cepat",
+   "result": "CEPAT LAPAR",
+   "rcue": "lapar",
+   "rcolor": "red"
+  },
+  {
+   "cue": "keempat",
+   "box": "SKIP & BANTAI",
+   "arrow": "sama",
+   "result": "SAMA JE",
+   "rcue": "sama",
+   "rcolor": "red"
+  },
+  {
+   "cue": "last",
+   "box": "PILIH CARA",
+   "arrow": "buat",
+   "result": "KONSISTEN",
+   "rcue": "konsisten"
+  }
+ ],
+ "punch": {
+  "text": "BUKAN BILA, TAPI APA",
+  "cue": "ingat",
+  "size": 62
+ },
+ "circle": {
+  "part": "BUKAN BILA",
+  "cue": "bila",
+  "color": "red"
+ },
+ "punchNote": {
+  "text": "& berapa banyak",
+  "cue": "berapa"
+ },
+ "cta": {
+  "text": "KOMEN 'SARAPAN'",
+  "cue": "komen",
+  "color": "red"
+ }
+}

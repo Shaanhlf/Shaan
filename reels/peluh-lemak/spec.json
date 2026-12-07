@@ -1,0 +1,94 @@
+{
+ "title": [
+  {
+   "text": "PELUH BANYAK",
+   "cue": "banyak"
+  },
+  {
+   "text": "= BAKAR LEMAK?",
+   "cue": "bakar"
+  }
+ ],
+ "strike": {
+  "line": 1,
+  "part": "BAKAR LEMAK?",
+  "cue": "tak"
+ },
+ "sub": {
+  "text": "PELUH = SEJUKKAN BADAN",
+  "cue": "sejukkan",
+  "font": "marker",
+  "color": "green",
+  "size": 52
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "PELUH",
+   "arrow": "kebanyakannya",
+   "result": "AIR + GARAM",
+   "rcue": "air",
+   "note": [
+    "bukan lemak",
+    "bukan"
+   ]
+  },
+  {
+   "cue": "kedua",
+   "box": "LEPAS SAUNA",
+   "arrow": "itu",
+   "result": "BERAT AIR JE",
+   "rcue": "itu",
+   "rcolor": "red",
+   "note": [
+    "minum, naik balik",
+    "minum"
+   ]
+  },
+  {
+   "cue": "ketiga",
+   "box": "SENANG BERPELUH",
+   "arrow": "itu",
+   "result": "GENETIK",
+   "rcue": "genetik",
+   "note": [
+    "+ cuaca",
+    "cuaca"
+   ]
+  },
+  {
+   "cue": "keempat",
+   "box": "BAJU PLASTIK",
+   "arrow": "boleh",
+   "result": "DEHIDRASI",
+   "rcue": "dehidrasi",
+   "rcolor": "red"
+  },
+  {
+   "cue": "last",
+   "box": "DEFISIT KALORI",
+   "arrow": "ialah",
+   "result": "BAKAR LEMAK",
+   "rcue": "defisit",
+   "note": [
+    "+ konsisten bergerak",
+    "konsisten"
+   ]
+  }
+ ],
+ "punch": {
+  "text": "UKUR PINGGANG, BUKAN PELUH",
+  "cue": "ingat",
+  "size": 54
+ },
+ "circle": {
+  "part": "PINGGANG",
+  "cue": "pinggang",
+  "color": "green"
+ },
+ "cta": {
+  "text": "KOMEN 'PELUH'",
+  "cue": "komen",
+  "color": "red"
+ }
+}

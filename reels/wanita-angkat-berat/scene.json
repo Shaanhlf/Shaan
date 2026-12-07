@@ -1,0 +1,278 @@
+{
+ "title": "WANITA ANGKAT BERAT",
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "handlePosition": "protect",
+ "background": "#f8f3ea",
+ "colors": {
+  "ink": "#1f2a48",
+  "red": "#d93a3f",
+  "green": "#1f9d55",
+  "blue": "#3b6fd8",
+  "note": "#55596a"
+ },
+ "elements": [
+  {
+   "type": "text",
+   "text": "WANITA ANGKAT BERAT",
+   "x": 90,
+   "y": 330,
+   "size": 70,
+   "color": "ink",
+   "cue": "perempuan"
+  },
+  {
+   "type": "text",
+   "text": "JADI SADO?",
+   "x": 90,
+   "y": 440,
+   "size": 92,
+   "color": "red",
+   "cue": "sado"
+  },
+  {
+   "type": "strike",
+   "target": 1,
+   "part": "JADI SADO?",
+   "color": "red",
+   "cue": "mitos"
+  },
+  {
+   "type": "badge",
+   "text": "1",
+   "x": 112,
+   "y": 610,
+   "color": "red",
+   "cue": "pertama"
+  },
+  {
+   "type": "box",
+   "text": "TESTOSTERON RENDAH",
+   "x": 160,
+   "y": 560,
+   "w": 400,
+   "h": 100,
+   "cue": "pertama",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 610,
+   "cue": "jadi"
+  },
+  {
+   "type": "text",
+   "text": "SUSAH BESAR",
+   "x": 655,
+   "y": 625,
+   "size": 48,
+   "color": "green",
+   "cue": "susah"
+  },
+  {
+   "type": "badge",
+   "text": "2",
+   "x": 112,
+   "y": 780,
+   "color": "red",
+   "cue": "kedua"
+  },
+  {
+   "type": "box",
+   "text": "ANGKAT BERAT",
+   "x": 160,
+   "y": 730,
+   "w": 400,
+   "h": 100,
+   "cue": "kedua",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 780,
+   "cue": "badan"
+  },
+  {
+   "type": "text",
+   "text": "LEBIH TEGAP",
+   "x": 655,
+   "y": 795,
+   "size": 48,
+   "color": "green",
+   "cue": "tegap"
+  },
+  {
+   "type": "text",
+   "text": "bukan besar",
+   "x": 655,
+   "y": 842,
+   "size": 30,
+   "color": "note",
+   "cue": "besar",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "3",
+   "x": 112,
+   "y": 950,
+   "color": "red",
+   "cue": "ketiga"
+  },
+  {
+   "type": "box",
+   "text": "LEBIH OTOT",
+   "x": 160,
+   "y": 900,
+   "w": 400,
+   "h": 100,
+   "cue": "ketiga",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 950,
+   "cue": "bantu"
+  },
+  {
+   "type": "text",
+   "text": "BAKAR KALORI",
+   "x": 655,
+   "y": 965,
+   "size": 48,
+   "color": "green",
+   "cue": "bakar"
+  },
+  {
+   "type": "badge",
+   "text": "4",
+   "x": 112,
+   "y": 1120,
+   "color": "red",
+   "cue": "keempat"
+  },
+  {
+   "type": "box",
+   "text": "TULANG",
+   "x": 160,
+   "y": 1070,
+   "w": 400,
+   "h": 100,
+   "cue": "keempat",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 1120,
+   "cue": "jadi"
+  },
+  {
+   "type": "text",
+   "text": "LEBIH KUAT",
+   "x": 655,
+   "y": 1135,
+   "size": 48,
+   "color": "green",
+   "cue": "kuat"
+  },
+  {
+   "type": "text",
+   "text": "penting jangka panjang",
+   "x": 655,
+   "y": 1182,
+   "size": 30,
+   "color": "note",
+   "cue": "penting",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "5",
+   "x": 112,
+   "y": 1290,
+   "color": "red",
+   "cue": "last"
+  },
+  {
+   "type": "box",
+   "text": "POSTUR",
+   "x": 160,
+   "y": 1240,
+   "w": 400,
+   "h": 100,
+   "cue": "last",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 1290,
+   "cue": "lebih"
+  },
+  {
+   "type": "text",
+   "text": "KURANG SAKIT",
+   "x": 655,
+   "y": 1305,
+   "size": 48,
+   "color": "green",
+   "cue": "kurangkan"
+  },
+  {
+   "type": "text",
+   "text": "sakit belakang",
+   "x": 655,
+   "y": 1352,
+   "size": 30,
+   "color": "note",
+   "cue": "belakang",
+   "font": "hand"
+  },
+  {
+   "type": "text",
+   "text": "TEGAP, BUKAN BESAR",
+   "x": 100,
+   "y": 1520,
+   "size": 66,
+   "color": "ink",
+   "cue": "ingat"
+  },
+  {
+   "type": "circle",
+   "target": 26,
+   "part": "TEGAP",
+   "color": "green",
+   "cue": "tegap"
+  },
+  {
+   "type": "text",
+   "text": "2-3x seminggu dah cukup",
+   "x": 240,
+   "y": 1600,
+   "size": 40,
+   "color": "blue",
+   "cue": "bukan",
+   "font": "hand"
+  },
+  {
+   "type": "box",
+   "text": "KOMEN 'TEGAP'",
+   "x": 280,
+   "y": 1650,
+   "w": 520,
+   "h": 100,
+   "color": "red",
+   "cue": "komen"
+  }
+ ]
+}

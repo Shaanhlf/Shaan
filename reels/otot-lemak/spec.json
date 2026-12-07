@@ -1,0 +1,91 @@
+{
+ "title": [
+  {
+   "text": "BERHENTI GYM,",
+   "cue": "berhenti"
+  },
+  {
+   "text": "OTOT JADI LEMAK?",
+   "cue": "otot"
+  }
+ ],
+ "strike": {
+  "line": 1,
+  "part": "JADI LEMAK?",
+  "cue": "mustahil"
+ },
+ "sub": {
+  "text": "2 TISU BERBEZA!",
+  "cue": "tisu",
+  "font": "marker",
+  "color": "green",
+  "size": 52
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "BERHENTI LATIHAN",
+   "arrow": "otot",
+   "result": "OTOT MENGECIL",
+   "rcue": "mengecil",
+   "note": [
+    "perlahan-lahan",
+    "perlahan"
+   ]
+  },
+  {
+   "cue": "kedua",
+   "box": "SELERA SAMA",
+   "arrow": "masih",
+   "result": "MAKAN SAMA",
+   "rcue": "aktif",
+   "rcolor": "red"
+  },
+  {
+   "cue": "ketiga",
+   "box": "KALORI LEBIH",
+   "arrow": "disimpan",
+   "result": "SIMPAN LEMAK",
+   "rcue": "lemak",
+   "rcolor": "red"
+  },
+  {
+   "cue": "keempat",
+   "box": "OTOT KURANG",
+   "under": [
+    "lemak naik",
+    "lemak"
+   ],
+   "arrow": "jadi",
+   "result": "NAMPAK BERTUKAR",
+   "rcue": "bertukar",
+   "rcolor": "red"
+  },
+  {
+   "cue": "last",
+   "box": "MULA SEMULA",
+   "arrow": "otot",
+   "result": "CEPAT BALIK",
+   "rcue": "cepat",
+   "note": [
+    "muscle memory",
+    "mula"
+   ]
+  }
+ ],
+ "punch": {
+  "text": "TABIAT YANG BERUBAH",
+  "cue": "ingat",
+  "size": 62
+ },
+ "circle": {
+  "part": "TABIAT",
+  "cue": "tabiat",
+  "color": "green"
+ },
+ "cta": {
+  "text": "KOMEN 'OTOT'",
+  "cue": "komen",
+  "color": "red"
+ }
+}
