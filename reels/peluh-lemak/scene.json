@@ -39,19 +39,10 @@
    "cue": "tak"
   },
   {
-   "type": "text",
-   "text": "PELUH = SEJUKKAN BADAN",
-   "x": 95,
-   "y": 530,
-   "size": 52,
-   "color": "green",
-   "cue": "sejukkan"
-  },
-  {
    "type": "badge",
    "text": "1",
    "x": 112,
-   "y": 670,
+   "y": 610,
    "color": "red",
    "cue": "pertama"
   },
@@ -59,7 +50,7 @@
    "type": "box",
    "text": "PELUH",
    "x": 160,
-   "y": 620,
+   "y": 560,
    "w": 400,
    "h": 100,
    "cue": "pertama",
@@ -69,23 +60,24 @@
    "type": "arrow",
    "x1": 575,
    "x2": 640,
-   "y": 670,
-   "cue": "kebanyakannya"
+   "y": 610,
+   "cue": "air"
   },
   {
    "type": "text",
    "text": "AIR + GARAM",
    "x": 655,
-   "y": 685,
+   "y": 625,
    "size": 48,
    "color": "green",
-   "cue": "air"
+   "cue": "air",
+   "delay": 0.2
   },
   {
    "type": "text",
    "text": "bukan lemak",
    "x": 655,
-   "y": 732,
+   "y": 672,
    "size": 30,
    "color": "note",
    "cue": "bukan",
@@ -95,7 +87,7 @@
    "type": "badge",
    "text": "2",
    "x": 112,
-   "y": 840,
+   "y": 780,
    "color": "red",
    "cue": "kedua"
   },
@@ -103,7 +95,7 @@
    "type": "box",
    "text": "LEPAS SAUNA",
    "x": 160,
-   "y": 790,
+   "y": 730,
    "w": 400,
    "h": 100,
    "cue": "kedua",
@@ -113,14 +105,14 @@
    "type": "arrow",
    "x1": 575,
    "x2": 640,
-   "y": 840,
+   "y": 780,
    "cue": "itu"
   },
   {
    "type": "text",
    "text": "BERAT AIR JE",
    "x": 655,
-   "y": 855,
+   "y": 795,
    "size": 48,
    "color": "red",
    "cue": "itu",
@@ -130,7 +122,7 @@
    "type": "text",
    "text": "minum, naik balik",
    "x": 655,
-   "y": 902,
+   "y": 842,
    "size": 30,
    "color": "note",
    "cue": "minum",
@@ -140,7 +132,7 @@
    "type": "badge",
    "text": "3",
    "x": 112,
-   "y": 1010,
+   "y": 950,
    "color": "red",
    "cue": "ketiga"
   },
@@ -148,7 +140,7 @@
    "type": "box",
    "text": "SENANG BERPELUH",
    "x": 160,
-   "y": 960,
+   "y": 900,
    "w": 400,
    "h": 100,
    "cue": "ketiga",
@@ -158,33 +150,24 @@
    "type": "arrow",
    "x1": 575,
    "x2": 640,
-   "y": 1010,
-   "cue": "itu"
+   "y": 950,
+   "cue": "genetik"
   },
   {
    "type": "text",
    "text": "GENETIK",
    "x": 655,
-   "y": 1025,
+   "y": 965,
    "size": 48,
    "color": "green",
-   "cue": "genetik"
-  },
-  {
-   "type": "text",
-   "text": "+ cuaca",
-   "x": 655,
-   "y": 1072,
-   "size": 30,
-   "color": "note",
-   "cue": "cuaca",
-   "font": "hand"
+   "cue": "genetik",
+   "delay": 0.2
   },
   {
    "type": "badge",
    "text": "4",
    "x": 112,
-   "y": 1180,
+   "y": 1120,
    "color": "red",
    "cue": "keempat"
   },
@@ -192,7 +175,7 @@
    "type": "box",
    "text": "BAJU PLASTIK",
    "x": 160,
-   "y": 1130,
+   "y": 1070,
    "w": 400,
    "h": 100,
    "cue": "keempat",
@@ -202,14 +185,14 @@
    "type": "arrow",
    "x1": 575,
    "x2": 640,
-   "y": 1180,
+   "y": 1120,
    "cue": "boleh"
   },
   {
    "type": "text",
    "text": "DEHIDRASI",
    "x": 655,
-   "y": 1195,
+   "y": 1135,
    "size": 48,
    "color": "red",
    "cue": "dehidrasi"
@@ -218,7 +201,7 @@
    "type": "badge",
    "text": "5",
    "x": 112,
-   "y": 1350,
+   "y": 1290,
    "color": "red",
    "cue": "last"
   },
@@ -226,7 +209,7 @@
    "type": "box",
    "text": "DEFISIT KALORI",
    "x": 160,
-   "y": 1300,
+   "y": 1240,
    "w": 400,
    "h": 100,
    "cue": "last",
@@ -236,14 +219,14 @@
    "type": "arrow",
    "x1": 575,
    "x2": 640,
-   "y": 1350,
+   "y": 1290,
    "cue": "ialah"
   },
   {
    "type": "text",
    "text": "BAKAR LEMAK",
    "x": 655,
-   "y": 1365,
+   "y": 1305,
    "size": 48,
    "color": "green",
    "cue": "defisit"
@@ -252,7 +235,7 @@
    "type": "text",
    "text": "+ konsisten bergerak",
    "x": 655,
-   "y": 1412,
+   "y": 1352,
    "size": 30,
    "color": "note",
    "cue": "konsisten",
@@ -262,14 +245,14 @@
    "type": "text",
    "text": "UKUR PINGGANG, BUKAN PELUH",
    "x": 100,
-   "y": 1580,
+   "y": 1520,
    "size": 54,
    "color": "ink",
    "cue": "ingat"
   },
   {
    "type": "circle",
-   "target": 28,
+   "target": 26,
    "part": "PINGGANG",
    "color": "green",
    "cue": "pinggang"
@@ -278,7 +261,7 @@
    "type": "box",
    "text": "KOMEN 'PELUH'",
    "x": 280,
-   "y": 1630,
+   "y": 1570,
    "w": 520,
    "h": 100,
    "color": "red",

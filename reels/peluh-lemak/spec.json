@@ -14,18 +14,11 @@
   "part": "BAKAR LEMAK?",
   "cue": "tak"
  },
- "sub": {
-  "text": "PELUH = SEJUKKAN BADAN",
-  "cue": "sejukkan",
-  "font": "marker",
-  "color": "green",
-  "size": 52
- },
  "rows": [
   {
    "cue": "pertama",
    "box": "PELUH",
-   "arrow": "kebanyakannya",
+   "arrow": "air",
    "result": "AIR + GARAM",
    "rcue": "air",
    "note": [
@@ -48,13 +41,9 @@
   {
    "cue": "ketiga",
    "box": "SENANG BERPELUH",
-   "arrow": "itu",
+   "arrow": "genetik",
    "result": "GENETIK",
-   "rcue": "genetik",
-   "note": [
-    "+ cuaca",
-    "cuaca"
-   ]
+   "rcue": "genetik"
   },
   {
    "cue": "keempat",
