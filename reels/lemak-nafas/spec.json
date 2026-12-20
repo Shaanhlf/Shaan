@@ -1,0 +1,89 @@
+{
+ "title": [
+  {
+   "text": "LEMAK HILANG,",
+   "cue": "bila"
+  },
+  {
+   "text": "PERGI MANA?",
+   "cue": "pergi",
+   "size": 92
+  }
+ ],
+ "sub": {
+  "text": "IKUT NAFAS!",
+  "cue": "nafas",
+  "font": "marker",
+  "color": "green",
+  "size": 56
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "LEMAK DIPECAH",
+   "arrow": "jadi",
+   "result": "CO2 + AIR",
+   "rcue": "karbon"
+  },
+  {
+   "cue": "kedua",
+   "box": "±80% LEMAK",
+   "arrow": "keluar",
+   "result": "IKUT NAFAS",
+   "rcue": "nafas",
+   "note": [
+    "sebagai karbon dioksida",
+    "sebagai"
+   ]
+  },
+  {
+   "cue": "ketiga",
+   "box": "BAKI ±20%",
+   "arrow": "keluar",
+   "result": "JADI AIR",
+   "rcue": "air",
+   "note": [
+    "peluh, kencing, nafas",
+    "kencing"
+   ]
+  },
+  {
+   "cue": "keempat",
+   "box": "NAFAS LAJU",
+   "arrow": "tak",
+   "result": "TAK BAKAR LEMAK",
+   "rcue": "bakar",
+   "rcolor": "red",
+   "note": [
+    "tetap perlu defisit",
+    "defisit"
+   ]
+  },
+  {
+   "cue": "last",
+   "box": "BERGERAK LEBIH",
+   "arrow": "buat",
+   "result": "LEBIH TENAGA",
+   "rcue": "tenaga",
+   "note": [
+    "lebih lemak dipecah",
+    "dipecahkan"
+   ]
+  }
+ ],
+ "punch": {
+  "text": "LEMAK = DIHEMBUS KELUAR",
+  "cue": "ingat",
+  "size": 56
+ },
+ "circle": {
+  "part": "DIHEMBUS",
+  "cue": "hembus",
+  "color": "green"
+ },
+ "cta": {
+  "text": "KOMEN 'NAFAS'",
+  "cue": "komen",
+  "color": "red"
+ }
+}

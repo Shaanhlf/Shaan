@@ -1,0 +1,82 @@
+{
+ "title": [
+  {
+   "text": "BADAN BAKAR KALORI",
+   "cue": "tahu",
+   "size": 74
+  },
+  {
+   "text": "MASA HADAM MAKANAN?",
+   "cue": "hadam",
+   "color": "blue"
+  }
+ ],
+ "sub": {
+  "text": "PROTEIN PALING BANYAK!",
+  "cue": "protein",
+  "font": "marker",
+  "color": "green",
+  "size": 52
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "PROTEIN",
+   "arrow": "lebih",
+   "result": "20-30% DIBAKAR",
+   "rcue": "dua",
+   "note": [
+    "guna untuk hadam",
+    "hadam"
+   ]
+  },
+  {
+   "cue": "kedua",
+   "box": "KARBOHIDRAT",
+   "arrow": "lebih",
+   "result": "5-10% DIBAKAR",
+   "rcue": "lima"
+  },
+  {
+   "cue": "ketiga",
+   "box": "LEMAK",
+   "arrow": "paling",
+   "result": "BAWAH 5%",
+   "rcue": "bawah",
+   "rcolor": "red"
+  },
+  {
+   "cue": "keempat",
+   "box": "100 KCAL PROTEIN",
+   "arrow": "badan",
+   "result": "±75 KCAL MASUK",
+   "rcue": "tujuh"
+  },
+  {
+   "cue": "last",
+   "box": "PROTEIN",
+   "arrow": "buat",
+   "result": "KENYANG LAMA",
+   "rcue": "kenyang",
+   "note": [
+    "senang kawal makan",
+    "senang"
+   ]
+  }
+ ],
+ "punch": {
+  "text": "PROTEIN SETIAP MAKAN",
+  "cue": "ingat",
+  "size": 62
+ },
+ "circle": {
+  "part": "PROTEIN",
+  "cue": "protein",
+  "color": "green"
+ },
+ "cta": {
+  "text": "KOMEN 'KENYANG'",
+  "cue": "komen",
+  "color": "red"
+ }
+}

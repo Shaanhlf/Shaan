@@ -1,0 +1,88 @@
+{
+ "title": [
+  {
+   "text": "MAKAN SIHAT,",
+   "cue": "makan"
+  },
+  {
+   "text": "TAPI BERAT NAIK?",
+   "cue": "tapi"
+  }
+ ],
+ "sub": {
+  "text": "SIHAT PUN ADA KALORI!",
+  "cue": "kalori",
+  "font": "marker",
+  "color": "red",
+  "size": 52
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "SEGENGGAM KACANG",
+   "arrow": "segenggam",
+   "result": "±170 KCAL",
+   "rcue": "tujuh",
+   "rcolor": "red"
+  },
+  {
+   "cue": "kedua",
+   "box": "1 SUDU MINYAK ZAITUN",
+   "arrow": "satu",
+   "result": "±120 KCAL",
+   "rcue": "seratus",
+   "rcolor": "red"
+  },
+  {
+   "cue": "ketiga",
+   "box": "GRANOLA / MUESLI",
+   "arrow": "selalunya",
+   "result": "TINGGI GULA",
+   "rcue": "gula",
+   "rcolor": "red",
+   "note": [
+    "+ minyak",
+    "minyak"
+   ]
+  },
+  {
+   "cue": "keempat",
+   "box": "SMOOTHIE BUAH",
+   "under": [
+    "nampak sihat je",
+    "nampak"
+   ],
+   "arrow": "satu",
+   "result": "±400 KCAL",
+   "rcue": "empat",
+   "rcolor": "red"
+  },
+  {
+   "cue": "last",
+   "box": "AVOCADO",
+   "arrow": "sebiji",
+   "result": "±300 KCAL",
+   "rcue": "tiga",
+   "rcolor": "red",
+   "note": [
+    "sebiji penuh",
+    "penuh"
+   ]
+  }
+ ],
+ "punch": {
+  "text": "SIHAT, TAPI JAGA PORTION",
+  "cue": "ingat",
+  "size": 56
+ },
+ "circle": {
+  "part": "PORTION",
+  "cue": "portion",
+  "color": "green"
+ },
+ "cta": {
+  "text": "KOMEN 'PORTION'",
+  "cue": "komen",
+  "color": "red"
+ }
+}

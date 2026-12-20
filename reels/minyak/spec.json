@@ -1,0 +1,87 @@
+{
+ "title": [
+  {
+   "text": "MASAK SENDIRI,",
+   "cue": "masak"
+  },
+  {
+   "text": "BERAT TAK TURUN?",
+   "cue": "berat"
+  }
+ ],
+ "sub": {
+  "text": "MINYAK = 9 KCAL/GRAM",
+  "cue": "sembilan",
+  "font": "marker",
+  "color": "red",
+  "size": 52
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "1 SUDU MINYAK",
+   "arrow": "lebih",
+   "result": "±120 KCAL",
+   "rcue": "seratus",
+   "rcolor": "red"
+  },
+  {
+   "cue": "kedua",
+   "box": "GORENG SAYUR",
+   "arrow": "boleh",
+   "result": "SERAP MINYAK",
+   "rcue": "serap",
+   "rcolor": "red"
+  },
+  {
+   "cue": "ketiga",
+   "box": "GORENG KEDAI",
+   "arrow": "selalunya",
+   "result": "LEBIH MINYAK",
+   "rcue": "banyak",
+   "rcolor": "red",
+   "note": [
+    "dari yang you sangka",
+    "sangka"
+   ]
+  },
+  {
+   "cue": "keempat",
+   "box": "TUKAR CARA MASAK",
+   "arrow": "bakar",
+   "result": "BAKAR / KUKUS",
+   "rcue": "kukus",
+   "note": [
+    "+ air fryer",
+    "fryer"
+   ]
+  },
+  {
+   "cue": "last",
+   "box": "SUKAT DENGAN SUDU",
+   "arrow": "jangan",
+   "result": "BUKAN TUANG",
+   "rcue": "tuang"
+  }
+ ],
+ "punch": {
+  "text": "SUKAT, JANGAN AGAK",
+  "cue": "ingat",
+  "size": 62
+ },
+ "circle": {
+  "part": "SUKAT",
+  "cue": "sukat",
+  "color": "green"
+ },
+ "punchNote": {
+  "text": "badan tetap perlukan lemak",
+  "cue": "agak",
+  "x": 220
+ },
+ "cta": {
+  "text": "KOMEN 'MINYAK'",
+  "cue": "komen",
+  "color": "red"
+ }
+}

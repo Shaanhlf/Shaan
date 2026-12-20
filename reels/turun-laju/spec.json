@@ -1,0 +1,96 @@
+{
+ "title": [
+  {
+   "text": "TURUN BERAT",
+   "cue": "nak"
+  },
+  {
+   "text": "LAJU-LAJU?",
+   "cue": "laju",
+   "size": 92
+  }
+ ],
+ "sub": {
+  "text": "OTOT BOLEH HILANG!",
+  "cue": "otot",
+  "font": "marker",
+  "color": "red",
+  "size": 52
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "SASARAN SIHAT",
+   "arrow": "lebih",
+   "result": "0.5-1% SEMINGGU",
+   "rcue": "setengah",
+   "note": [
+    "70kg = ±0.5kg",
+    "contoh"
+   ]
+  },
+  {
+   "cue": "kedua",
+   "box": "DIET TERLALU KETAT",
+   "arrow": "otot",
+   "result": "OTOT HILANG",
+   "rcue": "hilang",
+   "rcolor": "red",
+   "note": [
+    "metabolisme perlahan",
+    "metabolisme"
+   ]
+  },
+  {
+   "cue": "ketiga",
+   "box": "LAPAR MELAMPAU",
+   "arrow": "akhirnya",
+   "result": "BINGE",
+   "rcue": "binge",
+   "rcolor": "red",
+   "note": [
+    "berat naik balik",
+    "naik"
+   ]
+  },
+  {
+   "cue": "keempat",
+   "box": "TENAGA JATUH",
+   "arrow": "workout",
+   "result": "WORKOUT LEMAH",
+   "rcue": "lemah",
+   "rcolor": "red"
+  },
+  {
+   "cue": "last",
+   "box": "PERLAHAN",
+   "arrow": "lebih",
+   "result": "LEBIH KEKAL",
+   "rcue": "kekal",
+   "note": [
+    "jangka panjang",
+    "jangka"
+   ]
+  }
+ ],
+ "punch": {
+  "text": "MARATON, BUKAN PECUT",
+  "cue": "ingat",
+  "size": 62
+ },
+ "circle": {
+  "part": "MARATON",
+  "cue": "maraton",
+  "color": "green"
+ },
+ "punchNote": {
+  "text": "protein + angkat berat",
+  "cue": "protein",
+  "x": 240
+ },
+ "cta": {
+  "text": "KOMEN 'PERLAHAN'",
+  "cue": "komen",
+  "color": "red"
+ }
+}
