@@ -1,0 +1,88 @@
+{
+ "title": [
+  {
+   "text": "MAKANAN SIHAT =",
+   "cue": "makanan"
+  },
+  {
+   "text": "TAK GEMUK?",
+   "cue": "gemuk",
+   "size": 92
+  }
+ ],
+ "strike": {
+  "line": 1,
+  "part": "TAK GEMUK?",
+  "cue": "salah"
+ },
+ "sub": {
+  "text": "SALAH! KALORI TETAP KIRA",
+  "cue": "salah",
+  "delay": 0.4,
+  "font": "marker",
+  "color": "green",
+  "size": 46
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "10 BIJI KURMA",
+   "arrow": "lebih",
+   "result": "±200 KALORI",
+   "rcue": "dua"
+  },
+  {
+   "cue": "kedua",
+   "box": "MANGKUK GRANOLA",
+   "arrow": "boleh",
+   "result": "±400 KALORI",
+   "rcue": "empat",
+   "rcolor": "red"
+  },
+  {
+   "cue": "ketiga",
+   "box": "SEGENGGAM KACANG",
+   "arrow": "tiga",
+   "result": "±300 KALORI",
+   "rcue": "ratus"
+  },
+  {
+   "cue": "keempat",
+   "box": "SMOOTHIE BUAH",
+   "arrow": "gula",
+   "result": "GULA CAIR",
+   "rcue": "gula",
+   "rcolor": "red",
+   "note": [
+    "cepat lapar balik",
+    "cepat"
+   ]
+  },
+  {
+   "cue": "last",
+   "box": "YANG TENTUKAN",
+   "arrow": "ialah",
+   "result": "JUMLAH KALORI",
+   "rcue": "jumlah",
+   "rcolor": "blue",
+   "note": [
+    "bukan label sihat",
+    "label"
+   ]
+  }
+ ],
+ "punch": {
+  "text": "SIHAT TAK SAMA RENDAH KALORI",
+  "cue": "ingat",
+  "size": 50
+ },
+ "circle": {
+  "part": "RENDAH KALORI",
+  "cue": "rendah",
+  "color": "red"
+ },
+ "cta": {
+  "text": "KOMEN \"SIHAT\"",
+  "cue": "komen"
+ }
+}
