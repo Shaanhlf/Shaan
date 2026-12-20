@@ -84,5 +84,6 @@
   "text": "KOMEN 'TEGAP'",
   "cue": "komen",
   "color": "red"
- }
+ },
+ "endHold": 0.3
 }

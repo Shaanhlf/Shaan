@@ -87,5 +87,6 @@
   "text": "KOMEN 'OTOT'",
   "cue": "komen",
   "color": "red"
- }
+ },
+ "endHold": 0.3
 }

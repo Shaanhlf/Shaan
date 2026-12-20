@@ -274,5 +274,6 @@
    "color": "red",
    "cue": "komen"
   }
- ]
+ ],
+ "endHold": 0.3
 }
