@@ -1,0 +1,289 @@
+{
+ "title": "TELUR =",
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "handlePosition": "protect",
+ "background": "#f8f3ea",
+ "colors": {
+  "ink": "#1f2a48",
+  "red": "#d93a3f",
+  "green": "#1f9d55",
+  "blue": "#3b6fd8",
+  "note": "#55596a"
+ },
+ "elements": [
+  {
+   "type": "text",
+   "text": "TELUR =",
+   "x": 90,
+   "y": 330,
+   "size": 92,
+   "color": "ink",
+   "cue": "telur"
+  },
+  {
+   "type": "text",
+   "text": "NAIK KOLESTEROL?",
+   "x": 90,
+   "y": 440,
+   "size": 80,
+   "color": "red",
+   "cue": "kolesterol"
+  },
+  {
+   "type": "strike",
+   "target": 1,
+   "part": "NAIK KOLESTEROL?",
+   "color": "red",
+   "cue": "tak"
+  },
+  {
+   "type": "text",
+   "text": "TAK, UNTUK KEBANYAKAN ORANG!",
+   "x": 95,
+   "y": 530,
+   "size": 46,
+   "color": "green",
+   "cue": "tak",
+   "delay": 0.4
+  },
+  {
+   "type": "badge",
+   "text": "1",
+   "x": 112,
+   "y": 670,
+   "color": "red",
+   "cue": "pertama"
+  },
+  {
+   "type": "box",
+   "text": "KOLESTEROL DARAH",
+   "x": 160,
+   "y": 620,
+   "w": 400,
+   "h": 100,
+   "cue": "pertama",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 670,
+   "cue": "kebanyakannya"
+  },
+  {
+   "type": "text",
+   "text": "DARI HATI",
+   "x": 655,
+   "y": 685,
+   "size": 48,
+   "color": "green",
+   "cue": "hati"
+  },
+  {
+   "type": "text",
+   "text": "hati buat sendiri",
+   "x": 655,
+   "y": 732,
+   "size": 30,
+   "color": "note",
+   "cue": "sendiri",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "2",
+   "x": 112,
+   "y": 840,
+   "color": "red",
+   "cue": "kedua"
+  },
+  {
+   "type": "box",
+   "text": "1-2 TELUR SEHARI",
+   "x": 160,
+   "y": 790,
+   "w": 400,
+   "h": 100,
+   "cue": "kedua",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 840,
+   "cue": "okay"
+  },
+  {
+   "type": "text",
+   "text": "OKAY",
+   "x": 655,
+   "y": 855,
+   "size": 48,
+   "color": "green",
+   "cue": "okay",
+   "delay": 0.2
+  },
+  {
+   "type": "text",
+   "text": "untuk orang sihat",
+   "x": 655,
+   "y": 902,
+   "size": 30,
+   "color": "note",
+   "cue": "orang",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "3",
+   "x": 112,
+   "y": 1010,
+   "color": "red",
+   "cue": "ketiga"
+  },
+  {
+   "type": "box",
+   "text": "KUNING TELUR",
+   "x": 160,
+   "y": 960,
+   "w": 400,
+   "h": 100,
+   "cue": "ketiga",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 1010,
+   "cue": "ada"
+  },
+  {
+   "type": "text",
+   "text": "PROTEIN + VIT",
+   "x": 655,
+   "y": 1025,
+   "size": 44,
+   "color": "green",
+   "cue": "protein"
+  },
+  {
+   "type": "text",
+   "text": "jangan buang",
+   "x": 655,
+   "y": 1072,
+   "size": 30,
+   "color": "note",
+   "cue": "jangan",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "4",
+   "x": 112,
+   "y": 1180,
+   "color": "red",
+   "cue": "keempat"
+  },
+  {
+   "type": "box",
+   "text": "GORENG MINYAK",
+   "x": 160,
+   "y": 1130,
+   "w": 400,
+   "h": 100,
+   "cue": "keempat",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 1180,
+   "cue": "bahaya"
+  },
+  {
+   "type": "text",
+   "text": "BAHAYA",
+   "x": 655,
+   "y": 1195,
+   "size": 48,
+   "color": "red",
+   "cue": "goreng"
+  },
+  {
+   "type": "badge",
+   "text": "5",
+   "x": 112,
+   "y": 1350,
+   "color": "red",
+   "cue": "last"
+  },
+  {
+   "type": "box",
+   "text": "ADA PENYAKIT?",
+   "x": 160,
+   "y": 1300,
+   "w": 400,
+   "h": 100,
+   "cue": "last",
+   "delay": 0.15
+  },
+  {
+   "type": "text",
+   "text": "kencing manis / jantung",
+   "x": 165,
+   "y": 1438,
+   "size": 30,
+   "color": "blue",
+   "cue": "kencing",
+   "font": "hand"
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 1350,
+   "cue": "tanya"
+  },
+  {
+   "type": "text",
+   "text": "TANYA DOKTOR",
+   "x": 655,
+   "y": 1365,
+   "size": 48,
+   "color": "blue",
+   "cue": "doktor"
+  },
+  {
+   "type": "text",
+   "text": "CARA MASAK, BUKAN TELUR",
+   "x": 100,
+   "y": 1580,
+   "size": 56,
+   "color": "ink",
+   "cue": "ingat"
+  },
+  {
+   "type": "circle",
+   "target": 28,
+   "part": "CARA MASAK",
+   "color": "red",
+   "cue": "masak"
+  },
+  {
+   "type": "box",
+   "text": "KOMEN \"TELUR\"",
+   "x": 280,
+   "y": 1630,
+   "w": 520,
+   "h": 100,
+   "color": "green",
+   "cue": "komen"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "title": [
+  {
+   "text": "TELUR =",
+   "cue": "telur"
+  },
+  {
+   "text": "NAIK KOLESTEROL?",
+   "cue": "kolesterol",
+   "size": 80
+  }
+ ],
+ "strike": {
+  "line": 1,
+  "part": "NAIK KOLESTEROL?",
+  "cue": "tak"
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "KOLESTEROL DARAH",
+   "arrow": "kebanyakannya",
+   "result": "DARI HATI",
+   "rcue": "hati",
+   "note": [
+    "hati buat sendiri",
+    "sendiri"
+   ]
+  },
+  {
+   "cue": "kedua",
+   "box": "1-2 TELUR SEHARI",
+   "arrow": "okay",
+   "result": "OKAY",
+   "rcue": "okay",
+   "note": [
+    "untuk orang sihat",
+    "orang"
+   ]
+  },
+  {
+   "cue": "ketiga",
+   "box": "KUNING TELUR",
+   "arrow": "ada",
+   "result": "PROTEIN + VIT",
+   "rcue": "protein",
+   "note": [
+    "jangan buang",
+    "jangan"
+   ]
+  },
+  {
+   "cue": "keempat",
+   "box": "GORENG MINYAK",
+   "arrow": "bahaya",
+   "result": "BAHAYA",
+   "rcue": "goreng",
+   "rcolor": "red"
+  },
+  {
+   "cue": "last",
+   "box": "ADA PENYAKIT?",
+   "under": [
+    "kencing manis / jantung",
+    "kencing"
+   ],
+   "arrow": "tanya",
+   "result": "TANYA DOKTOR",
+   "rcue": "doktor",
+   "rcolor": "blue"
+  }
+ ],
+ "punch": {
+  "text": "CARA MASAK, BUKAN TELUR",
+  "cue": "ingat",
+  "size": 56
+ },
+ "circle": {
+  "part": "CARA MASAK",
+  "cue": "masak",
+  "color": "red"
+ },
+ "cta": {
+  "text": "KOMEN \"TELUR\"",
+  "cue": "komen"
+ },
+ "sub": {
+  "text": "TAK, UNTUK KEBANYAKAN ORANG!",
+  "cue": "tak",
+  "delay": 0.4,
+  "font": "marker",
+  "color": "green",
+  "size": 46
+ }
+}
