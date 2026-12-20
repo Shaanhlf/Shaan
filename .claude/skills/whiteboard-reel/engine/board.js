@@ -150,7 +150,7 @@
     const audioEnd = wl.length ? wl[wl.length - 1].end : 0;
     const lastDraw = Math.max(...els.map((e) => e.t0 + e.dur));
     S = { scene, els, kfs, camera: (t) => camVal(t, kfs.length), colors: { ink: col('ink') },
-      duration: Math.max(audioEnd, lastDraw) + 1.2 };
+      duration: Math.max(audioEnd, lastDraw) + (scene.endHold != null ? scene.endHold : 1.2) };
     return S;
   }
 

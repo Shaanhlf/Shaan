@@ -29,9 +29,10 @@ Shaan's voices (cloned, theirs):
 - **Shaan malay**: `4qpG1st806WZlvRyqtDE` (use for Malay)
 - **Shaan** (English, Malay accent): `3K6z1apE2wnVa2HjRcRn`
 
-**Shaan's chosen voice style: RELAXED (always use it, Shaan asked for this voice only).** Voice settings:
-`{"stability": 0.75, "similarity_boost": 0.85, "style": 0, "use_speaker_boost": true, "speed": 0.92}`.
-`creative_generate_speech` cannot take voice settings, so do NOT use it for voiceovers. The slower pace makes audio ~12% longer, so for a target length write ~12% fewer words (a 60 s reel ≈ 125 words, a 35 s reel ≈ 75 words).
+**Shaan's chosen voice style: VERY RELAXED, NO RUSHING (always use it, Shaan asked for this voice only).** Voice settings:
+`{"stability": 0.85, "similarity_boost": 0.85, "style": 0, "use_speaker_boost": true, "speed": 0.85}`.
+`creative_generate_speech` cannot take voice settings, so do NOT use it for voiceovers.
+**Length: Shaan wants reels of 60 s at most.** At this pace the voice reads about 2 words per second, so keep the script to **about 110–115 words** for a ~58 s video (125 words came out at 62 s). The pace still varies between takes by ±10%, so check `duration_secs` before rendering; if a take is over ~59 s, trim a sentence and regenerate. The video adds a 1.2 s hold after the voice; for a voice of 58–60 s put `"endHold": 0` in spec.json so the video stays at 60 s.
 
 Steps:
 1. Use the existing flow `a12hx84RO8JIVJTKLJE6` ("Shaan whiteboard reel"), or `creative_create_flow`. Reuse the flow_id for every call below.

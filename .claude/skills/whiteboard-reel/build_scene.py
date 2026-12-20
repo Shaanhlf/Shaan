@@ -63,7 +63,9 @@ def build(spec):
         pn = spec["punchNote"]; text(pn["text"], pn.get("x", 260), py + 80, 40, pn.get("color", "blue"), pn["cue"], font="hand"); cy = py + 130
     c = spec["cta"]
     E.append(dict(type="box", text=c["text"], x=280, y=cy, w=520, h=100, color=c.get("color", "green"), cue=c["cue"]))
-    return dict(title=spec["title"][0]["text"], audio="audio/voice.mp3", words="audio/words.json", **BRAND, elements=E)
+    out = dict(title=spec["title"][0]["text"], audio="audio/voice.mp3", words="audio/words.json", **BRAND, elements=E)
+    if "endHold" in spec: out["endHold"] = spec["endHold"]   # seconds held after the voice ends (default 1.2)
+    return out
 
 if __name__ == "__main__":
     d = sys.argv[1]

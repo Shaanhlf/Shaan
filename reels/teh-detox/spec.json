@@ -93,12 +93,13 @@
   "color": "green"
  },
  "punchNote": {
-  "text": "tak perlu beli mahal",
-  "cue": "perlu"
+  "text": "baca label dulu",
+  "cue": "baca"
  },
  "cta": {
   "text": "KOMEN 'DETOX'",
   "cue": "komen",
   "color": "red"
- }
+ },
+ "endHold": 0
 }

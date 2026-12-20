@@ -285,12 +285,12 @@
   },
   {
    "type": "text",
-   "text": "tak perlu beli mahal",
+   "text": "baca label dulu",
    "x": 260,
    "y": 1660,
    "size": 40,
    "color": "blue",
-   "cue": "perlu",
+   "cue": "baca",
    "font": "hand"
   },
   {
@@ -303,5 +303,6 @@
    "color": "red",
    "cue": "komen"
   }
- ]
+ ],
+ "endHold": 0
 }
