@@ -1,0 +1,299 @@
+{
+ "title": "AIR SEJUK",
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "handlePosition": "protect",
+ "background": "#f8f3ea",
+ "colors": {
+  "ink": "#1f2a48",
+  "red": "#d93a3f",
+  "green": "#1f9d55",
+  "blue": "#3b6fd8",
+  "note": "#55596a"
+ },
+ "elements": [
+  {
+   "type": "text",
+   "text": "AIR SEJUK",
+   "x": 90,
+   "y": 330,
+   "size": 92,
+   "color": "ink",
+   "cue": "air"
+  },
+  {
+   "type": "text",
+   "text": "= BUAT GEMUK?",
+   "x": 90,
+   "y": 440,
+   "size": 64,
+   "color": "red",
+   "cue": "buat"
+  },
+  {
+   "type": "strike",
+   "target": 1,
+   "part": "BUAT GEMUK?",
+   "color": "red",
+   "cue": "tak"
+  },
+  {
+   "type": "badge",
+   "text": "1",
+   "x": 112,
+   "y": 610,
+   "color": "red",
+   "cue": "pertama"
+  },
+  {
+   "type": "box",
+   "text": "AIR SEJUK",
+   "x": 160,
+   "y": 560,
+   "w": 400,
+   "h": 100,
+   "cue": "pertama",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 610,
+   "cue": "tetap"
+  },
+  {
+   "type": "text",
+   "text": "0 KALORI",
+   "x": 655,
+   "y": 625,
+   "size": 48,
+   "color": "green",
+   "cue": "kosong"
+  },
+  {
+   "type": "text",
+   "text": "air tetap air",
+   "x": 655,
+   "y": 672,
+   "size": 30,
+   "color": "note",
+   "cue": "kalori",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "2",
+   "x": 112,
+   "y": 780,
+   "color": "red",
+   "cue": "kedua"
+  },
+  {
+   "type": "box",
+   "text": "LEMAK BEKU?",
+   "x": 160,
+   "y": 730,
+   "w": 400,
+   "h": 100,
+   "cue": "kedua",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 780,
+   "cue": "mitos"
+  },
+  {
+   "type": "text",
+   "text": "MITOS",
+   "x": 655,
+   "y": 795,
+   "size": 48,
+   "color": "red",
+   "cue": "mitos",
+   "delay": 0.2
+  },
+  {
+   "type": "text",
+   "text": "suhu badan ±37°C",
+   "x": 655,
+   "y": 842,
+   "size": 30,
+   "color": "note",
+   "cue": "suhu",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "3",
+   "x": 112,
+   "y": 950,
+   "color": "red",
+   "cue": "ketiga"
+  },
+  {
+   "type": "box",
+   "text": "BADAN PANASKAN",
+   "x": 160,
+   "y": 900,
+   "w": 400,
+   "h": 100,
+   "cue": "ketiga",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 950,
+   "cue": "bakar"
+  },
+  {
+   "type": "text",
+   "text": "BAKAR SIKIT",
+   "x": 655,
+   "y": 965,
+   "size": 48,
+   "color": "green",
+   "cue": "sikit"
+  },
+  {
+   "type": "text",
+   "text": "tak cukup untuk kurus",
+   "x": 655,
+   "y": 1012,
+   "size": 30,
+   "color": "note",
+   "cue": "cukup",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "4",
+   "x": 112,
+   "y": 1120,
+   "color": "red",
+   "cue": "keempat"
+  },
+  {
+   "type": "box",
+   "text": "AIR MANIS SEJUK",
+   "x": 160,
+   "y": 1070,
+   "w": 400,
+   "h": 100,
+   "cue": "keempat",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 1120,
+   "cue": "ialah"
+  },
+  {
+   "type": "text",
+   "text": "INI PUNCANYA",
+   "x": 655,
+   "y": 1135,
+   "size": 48,
+   "color": "red",
+   "cue": "manis"
+  },
+  {
+   "type": "text",
+   "text": "teh ais, sirap",
+   "x": 655,
+   "y": 1182,
+   "size": 30,
+   "color": "note",
+   "cue": "teh",
+   "font": "hand"
+  },
+  {
+   "type": "badge",
+   "text": "5",
+   "x": 112,
+   "y": 1290,
+   "color": "red",
+   "cue": "last"
+  },
+  {
+   "type": "box",
+   "text": "AIR KOSONG",
+   "x": 160,
+   "y": 1240,
+   "w": 400,
+   "h": 100,
+   "cue": "last",
+   "delay": 0.15
+  },
+  {
+   "type": "arrow",
+   "x1": 575,
+   "x2": 640,
+   "y": 1290,
+   "cue": "sebelum"
+  },
+  {
+   "type": "text",
+   "text": "KENYANG LAMA",
+   "x": 655,
+   "y": 1305,
+   "size": 48,
+   "color": "green",
+   "cue": "kenyang"
+  },
+  {
+   "type": "text",
+   "text": "minum sebelum makan",
+   "x": 655,
+   "y": 1352,
+   "size": 30,
+   "color": "note",
+   "cue": "lebih",
+   "font": "hand"
+  },
+  {
+   "type": "text",
+   "text": "GULA DALAM GELAS TU",
+   "x": 100,
+   "y": 1520,
+   "size": 60,
+   "color": "ink",
+   "cue": "ingat"
+  },
+  {
+   "type": "circle",
+   "target": 28,
+   "part": "GULA",
+   "color": "red",
+   "cue": "gula"
+  },
+  {
+   "type": "text",
+   "text": "bukan sejuk yang buat gemuk",
+   "x": 260,
+   "y": 1600,
+   "size": 40,
+   "color": "blue",
+   "cue": "gelas",
+   "font": "hand"
+  },
+  {
+   "type": "box",
+   "text": "KOMEN \"SEJUK\"",
+   "x": 280,
+   "y": 1650,
+   "w": 520,
+   "h": 100,
+   "color": "green",
+   "cue": "komen"
+  }
+ ]
+}

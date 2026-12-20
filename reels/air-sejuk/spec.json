@@ -1,0 +1,94 @@
+{
+ "title": [
+  {
+   "text": "AIR SEJUK",
+   "cue": "air"
+  },
+  {
+   "text": "= BUAT GEMUK?",
+   "cue": "buat"
+  }
+ ],
+ "strike": {
+  "line": 1,
+  "part": "BUAT GEMUK?",
+  "cue": "tak"
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "AIR SEJUK",
+   "arrow": "tetap",
+   "result": "0 KALORI",
+   "rcue": "kosong",
+   "note": [
+    "air tetap air",
+    "kalori"
+   ]
+  },
+  {
+   "cue": "kedua",
+   "box": "LEMAK BEKU?",
+   "arrow": "mitos",
+   "result": "MITOS",
+   "rcue": "mitos",
+   "rcolor": "red",
+   "note": [
+    "suhu badan ±37°C",
+    "suhu"
+   ]
+  },
+  {
+   "cue": "ketiga",
+   "box": "BADAN PANASKAN",
+   "arrow": "bakar",
+   "result": "BAKAR SIKIT",
+   "rcue": "sikit",
+   "note": [
+    "tak cukup untuk kurus",
+    "cukup"
+   ]
+  },
+  {
+   "cue": "keempat",
+   "box": "AIR MANIS SEJUK",
+   "arrow": "ialah",
+   "result": "INI PUNCANYA",
+   "rcue": "manis",
+   "rcolor": "red",
+   "note": [
+    "teh ais, sirap",
+    "teh"
+   ]
+  },
+  {
+   "cue": "last",
+   "box": "AIR KOSONG",
+   "arrow": "sebelum",
+   "result": "KENYANG LAMA",
+   "rcue": "kenyang",
+   "note": [
+    "minum sebelum makan",
+    "lebih"
+   ]
+  }
+ ],
+ "punch": {
+  "text": "GULA DALAM GELAS TU",
+  "cue": "ingat",
+  "size": 60
+ },
+ "circle": {
+  "part": "GULA",
+  "cue": "gula",
+  "color": "red"
+ },
+ "punchNote": {
+  "text": "bukan sejuk yang buat gemuk",
+  "cue": "gelas"
+ },
+ "cta": {
+  "text": "KOMEN \"SEJUK\"",
+  "cue": "komen"
+ }
+}
