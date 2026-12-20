@@ -1,0 +1,99 @@
+{
+ "title": [
+  {
+   "text": "MAKAN 6 KALI =",
+   "cue": "makan"
+  },
+  {
+   "text": "METABOLISME LAJU?",
+   "cue": "metabolisme",
+   "size": 76
+  }
+ ],
+ "strike": {
+  "line": 1,
+  "part": "METABOLISME LAJU?",
+  "cue": "tak"
+ },
+ "sub": {
+  "text": "TAK! JUMLAH YANG PENTING",
+  "cue": "tak",
+  "delay": 0.4,
+  "font": "marker",
+  "color": "green",
+  "size": 46
+ },
+ "rows": [
+  {
+   "cue": "pertama",
+   "box": "6 KALI vs 3 KALI",
+   "arrow": "kalau",
+   "result": "HASIL SAMA",
+   "rcue": "hasil",
+   "note": [
+    "kalau kalori sama",
+    "sama"
+   ]
+  },
+  {
+   "cue": "kedua",
+   "box": "BAKAR MASA CERNA",
+   "arrow": "ikut",
+   "result": "IKUT JUMLAH",
+   "rcue": "jumlah",
+   "note": [
+    "bukan berapa kali",
+    "bukan"
+   ]
+  },
+  {
+   "cue": "ketiga",
+   "box": "MAKAN KERAP",
+   "arrow": "ramai",
+   "result": "MUDAH TERLEBIH",
+   "rcue": "terlebih",
+   "rcolor": "red",
+   "note": [
+    "tanpa sedar",
+    "tanpa"
+   ]
+  },
+  {
+   "cue": "keempat",
+   "box": "BERAPA KALI?",
+   "arrow": "pilih",
+   "result": "IKUT JADUAL",
+   "rcue": "jadual",
+   "note": [
+    "& rasa lapar you",
+    "lapar"
+   ]
+  },
+  {
+   "cue": "last",
+   "box": "YANG PENTING",
+   "arrow": "penting",
+   "result": "KALORI+PROTEIN",
+   "rcue": "kalori",
+   "rcolor": "blue",
+   "note": [
+    "cukup setiap hari",
+    "cukup"
+   ]
+  }
+ ],
+ "punch": {
+  "text": "BERAPA BANYAK > BERAPA KALI",
+  "cue": "ingat",
+  "size": 52
+ },
+ "circle": {
+  "part": "BERAPA BANYAK",
+  "cue": "banyak",
+  "color": "red"
+ },
+ "cta": {
+  "text": "KOMEN \"JADUAL\"",
+  "cue": "komen"
+ }
+}
