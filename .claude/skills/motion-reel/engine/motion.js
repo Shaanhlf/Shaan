@@ -220,6 +220,112 @@
       ctx.fillStyle = '#4fb3ff'; ctx.beginPath(); ctx.moveTo(-50, -30); ctx.lineTo(50, -30); ctx.lineTo(42, 85); ctx.lineTo(-42, 85); ctx.closePath(); ctx.fill();
       ctx.strokeStyle = 'rgba(255,255,255,0.8)'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(-55, -80); ctx.lineTo(-42, 85); ctx.lineTo(42, 85); ctx.lineTo(55, -80); ctx.stroke();
     },
+    belly(ctx, flat = false) {
+      // a person seen from the front with a round belly (flat: slim waist)
+      const bw = flat ? 62 : 140;
+      shadow(ctx, 26, 12, 0.3);
+      ctx.fillStyle = '#2b3150'; rr(ctx, -50, 150, 42, 120, 16); ctx.fill(); rr(ctx, 8, 150, 42, 120, 16); ctx.fill();
+      ctx.fillStyle = '#4f8cff'; ctx.beginPath(); ctx.moveTo(-62, -20);
+      ctx.quadraticCurveTo(-bw - 20, 80, -58, 165); ctx.lineTo(58, 165); ctx.quadraticCurveTo(bw + 20, 80, 62, -20);
+      ctx.quadraticCurveTo(0, -40, -62, -20); ctx.fill(); noShadow(ctx);
+      const ax = flat ? 78 : 128;
+      ctx.fillStyle = '#3f78e6'; rr(ctx, -ax - 17, -10, 34, 130, 17); ctx.fill(); rr(ctx, ax - 17, -10, 34, 130, 17); ctx.fill();
+      ctx.fillStyle = '#f0b98d'; ctx.beginPath(); ctx.arc(-ax, 128, 17, 0, 7); ctx.arc(ax, 128, 17, 0, 7); ctx.fill();
+      ctx.fillRect(-14, -50, 28, 30);
+      ctx.beginPath(); ctx.ellipse(0, -95, 50, 56, 0, 0, 7); ctx.fill();
+      ctx.fillStyle = '#2b2233'; ctx.beginPath(); ctx.ellipse(0, -128, 52, 28, 0, Math.PI, 0); ctx.fill();
+      ctx.beginPath(); ctx.arc(-17, -92, 5, 0, 7); ctx.arc(17, -92, 5, 0, 7); ctx.fill();
+      ctx.strokeStyle = '#2b2233'; ctx.lineWidth = 4; ctx.lineCap = 'round'; ctx.beginPath();
+      if (flat) ctx.arc(0, -75, 13, 0.2, Math.PI - 0.2); else { ctx.moveTo(-10, -68); ctx.lineTo(10, -68); }
+      ctx.stroke();
+      if (!flat) { ctx.fillStyle = 'rgba(255,255,255,0.18)'; ctx.beginPath(); ctx.ellipse(-30, 70, 22, 40, 0.2, 0, 7); ctx.fill(); }
+    },
+    slim(ctx) { ICONS.belly(ctx, true); },
+    organs(ctx) {
+      // cross-section of the belly: liver + intestines wrapped in yellow fat blobs
+      ctx.fillStyle = 'rgba(255,255,255,0.08)'; ctx.beginPath(); ctx.ellipse(0, 10, 190, 165, 0, 0, 7); ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,0.35)'; ctx.lineWidth = 6; ctx.stroke();
+      shadow(ctx, 16, 6, 0.25);
+      ctx.fillStyle = '#a8453f'; ctx.beginPath(); ctx.moveTo(-130, -70); ctx.bezierCurveTo(-110, -130, 40, -125, 90, -95);
+      ctx.bezierCurveTo(60, -40, -60, -10, -130, -70); ctx.fill();
+      ctx.fillStyle = '#f2a0b0';
+      for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) { ctx.beginPath(); ctx.ellipse(-90 + c * 60, 10 + r * 48, 34, 24, 0, 0, 7); ctx.fill(); }
+      noShadow(ctx);
+      ctx.strokeStyle = '#d97a8e'; ctx.lineWidth = 4;
+      for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) { ctx.beginPath(); ctx.ellipse(-90 + c * 60, 10 + r * 48, 16, 9, 0, 0, 7); ctx.stroke(); }
+    },
+    fatblobs(ctx) {
+      const P = [[-150, -20], [-140, 60], [-110, 130], [-40, 150], [40, 150], [110, 125], [150, 50], [145, -30], [100, -125], [-10, -40], [-60, 45], [60, 30], [0, 100]];
+      P.forEach(([x, y], i) => {
+        ctx.fillStyle = i % 2 ? '#ffd23f' : '#f7c52e'; ctx.beginPath(); ctx.arc(x, y, 26 + (i % 3) * 5, 0, 7); ctx.fill();
+        ctx.fillStyle = 'rgba(255,255,255,0.35)'; ctx.beginPath(); ctx.arc(x - 8, y - 8, 7, 0, 7); ctx.fill();
+      });
+    },
+    heart(ctx) {
+      shadow(ctx, 18, 8, 0.3); ctx.fillStyle = COL.red; ctx.beginPath(); ctx.moveTo(0, 70);
+      ctx.bezierCurveTo(-90, 10, -80, -80, 0, -40); ctx.bezierCurveTo(80, -80, 90, 10, 0, 70); ctx.fill(); noShadow(ctx);
+      ctx.strokeStyle = '#fff'; ctx.lineWidth = 8; ctx.lineJoin = 'round'; ctx.beginPath();
+      ctx.moveTo(-50, -5); ctx.lineTo(-20, -5); ctx.lineTo(-8, -28); ctx.lineTo(8, 18); ctx.lineTo(20, -5); ctx.lineTo(50, -5); ctx.stroke();
+    },
+    tape(ctx) {
+      // measuring tape: a yellow band with ticks, rolled into a case
+      shadow(ctx, 18, 8, 0.3);
+      ctx.fillStyle = COL.yellow; rr(ctx, -40, -26, 200, 52, 6); ctx.fill();
+      ctx.fillStyle = '#e8574b'; ctx.beginPath(); ctx.arc(-60, 0, 66, 0, 7); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = '#c23f37'; ctx.beginPath(); ctx.arc(-60, 0, 30, 0, 7); ctx.fill();
+      ctx.strokeStyle = COL.ink; ctx.lineWidth = 3;
+      for (let i = 0; i < 14; i++) { const x = 10 + i * 11; ctx.beginPath(); ctx.moveTo(x, -26); ctx.lineTo(x, i % 5 ? -12 : 0); ctx.stroke(); }
+    },
+    soda(ctx) {
+      shadow(ctx, 20, 8, 0.3);
+      ctx.fillStyle = '#e8574b'; rr(ctx, -50, -85, 100, 170, 18); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = '#c9ced9'; rr(ctx, -44, -98, 88, 18, 8); ctx.fill(); rr(ctx, -44, 80, 88, 14, 7); ctx.fill();
+      ctx.fillStyle = '#fff'; ctx.font = `900 30px ${FONT}`; ctx.textAlign = 'center'; ctx.fillText('GULA', 0, 10);
+      ctx.fillStyle = 'rgba(255,255,255,0.3)'; rr(ctx, -38, -70, 12, 130, 6); ctx.fill();
+    },
+    shoe(ctx) {
+      shadow(ctx, 18, 8, 0.3);
+      ctx.fillStyle = '#4f8cff'; ctx.beginPath(); ctx.moveTo(-100, 30); ctx.lineTo(-90, -40); ctx.quadraticCurveTo(-60, -50, -40, -30);
+      ctx.quadraticCurveTo(0, 0, 60, 5); ctx.quadraticCurveTo(110, 12, 110, 40); ctx.lineTo(-100, 40); ctx.closePath(); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = '#fff'; rr(ctx, -106, 36, 222, 22, 10); ctx.fill();
+      ctx.strokeStyle = '#fff'; ctx.lineWidth = 5; ctx.lineCap = 'round';
+      for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(-45 + i * 20, -18 + i * 6); ctx.lineTo(-30 + i * 20, -30 + i * 6); ctx.stroke(); }
+      ctx.strokeStyle = 'rgba(255,255,255,0.5)'; ctx.lineWidth = 6;
+      for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(-180 + i * 10, -20 + i * 25); ctx.lineTo(-130 + i * 10, -20 + i * 25); ctx.stroke(); }
+    },
+    dumbbell(ctx) {
+      ctx.rotate(-0.3); shadow(ctx, 18, 8, 0.3);
+      ctx.fillStyle = '#8a93b3'; rr(ctx, -70, -12, 140, 24, 10); ctx.fill();
+      ctx.fillStyle = '#2b3150'; rr(ctx, -120, -55, 40, 110, 12); ctx.fill(); rr(ctx, 80, -55, 40, 110, 12); ctx.fill();
+      rr(ctx, -82, -38, 18, 76, 6); ctx.fill(); rr(ctx, 64, -38, 18, 76, 6); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = 'rgba(255,255,255,0.2)'; rr(ctx, -114, -48, 10, 90, 5); ctx.fill(); rr(ctx, 86, -48, 10, 90, 5); ctx.fill();
+    },
+    plate(ctx) {
+      shadow(ctx, 20, 8, 0.3); ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.ellipse(0, 0, 150, 110, 0, 0, 7); ctx.fill(); noShadow(ctx);
+      ctx.strokeStyle = '#e3e7f0'; ctx.lineWidth = 6; ctx.beginPath(); ctx.ellipse(0, 0, 118, 84, 0, 0, 7); ctx.stroke();
+      // half veg, quarter protein, quarter rice
+      ctx.fillStyle = '#2ec27e'; for (let i = 0; i < 7; i++) { ctx.beginPath(); ctx.arc(-70 + (i % 3) * 30, -35 + Math.floor(i / 3) * 32, 22, 0, 7); ctx.fill(); }
+      ctx.fillStyle = '#22995f'; for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.arc(-55 + (i % 2) * 30, -20 + Math.floor(i / 2) * 32, 12, 0, 7); ctx.fill(); }
+      ctx.fillStyle = '#d98a43'; ctx.beginPath(); ctx.ellipse(55, -28, 48, 30, -0.3, 0, 7); ctx.fill();
+      ctx.fillStyle = '#f4efe6'; ctx.beginPath(); ctx.ellipse(50, 38, 46, 28, 0.2, 0, 7); ctx.fill();
+    },
+    moon(ctx) {
+      ctx.save(); ctx.beginPath(); ctx.rect(-200, -200, 400, 400); ctx.arc(45, -35, 80, 0, 7); ctx.clip('evenodd');
+      shadow(ctx, 30, 0, 0.0); ctx.fillStyle = COL.yellow; ctx.beginPath(); ctx.arc(0, 0, 90, 0, 7); ctx.fill(); ctx.restore(); noShadow(ctx);
+      ctx.fillStyle = '#fff'; ctx.font = `900 54px ${FONT}`; ctx.textAlign = 'center';
+      ctx.fillText('z', 70, -40); ctx.font = `900 40px ${FONT}`; ctx.fillText('z', 110, -85);
+    },
+    situp(ctx) {
+      // a person mid sit-up on a mat
+      ctx.fillStyle = '#4f8cff'; rr(ctx, -170, 90, 340, 22, 11); ctx.fill();
+      ctx.strokeStyle = '#2b3150'; ctx.lineWidth = 30; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+      ctx.beginPath(); ctx.moveTo(-10, 75); ctx.lineTo(70, 10); ctx.lineTo(130, 75); ctx.stroke();
+      ctx.strokeStyle = '#ef3e5c'; ctx.lineWidth = 46; ctx.beginPath(); ctx.moveTo(-10, 70); ctx.lineTo(-80, -10); ctx.stroke();
+      ctx.strokeStyle = '#f0b98d'; ctx.lineWidth = 16; ctx.beginPath(); ctx.moveTo(-70, -15); ctx.lineTo(-40, 20); ctx.stroke();
+      ctx.fillStyle = '#f0b98d'; ctx.beginPath(); ctx.arc(-105, -55, 36, 0, 7); ctx.fill();
+      ctx.fillStyle = '#2b2233'; ctx.beginPath(); ctx.arc(-110, -66, 36, Math.PI * 0.85, Math.PI * 1.9); ctx.fill();
+      ctx.fillStyle = '#4fb3ff'; ctx.beginPath(); ctx.arc(-60, -90, 7, 0, 7); ctx.arc(-50, -70, 5, 0, 7); ctx.fill();
+    },
     check(ctx) { badge(ctx, COL.green, (c) => { c.beginPath(); c.moveTo(-22, 2); c.lineTo(-6, 18); c.lineTo(24, -16); c.stroke(); }); },
     cross(ctx) { badge(ctx, COL.red, (c) => { c.beginPath(); c.moveTo(-17, -17); c.lineTo(17, 17); c.moveTo(17, -17); c.lineTo(-17, 17); c.stroke(); }); },
     question(ctx) { badge(ctx, COL.red, (c) => { c.fillStyle = '#fff'; c.font = `900 52px ${FONT}`; c.textAlign = 'center'; c.fillText('?', 0, 19); }); },
@@ -316,6 +422,10 @@
         ctx.save(); ctx.translate(((i * 37) % 5 - 2) * 30, -i * 14 - (1 - p) * 60); ctx.rotate(((i * 53) % 7 - 3) * 0.05);
         ctx.globalAlpha *= clamp(p); ctx.scale(0.9, 0.9); ICONS.paper(ctx); ctx.restore();
       }
+    },
+    num(ctx, it) {
+      shadow(ctx, 16, 6, 0.3); ctx.fillStyle = col(it.bg || 'yellow'); ctx.beginPath(); ctx.arc(0, 0, it.r || 56, 0, 7); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = COL.ink; ctx.font = `900 ${(it.r || 56) * 1.15}px ${FONT}`; ctx.textBaseline = 'middle'; ctx.fillText(it.text, 0, 4);
     },
     sunburst(ctx, it, t) {
       ctx.strokeStyle = 'rgba(255,255,255,0.18)'; ctx.lineWidth = 6; ctx.lineCap = 'round';

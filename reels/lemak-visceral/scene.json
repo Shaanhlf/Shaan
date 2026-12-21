@@ -1,0 +1,827 @@
+{
+  "audio": "audio/voice.mp3",
+  "words": "audio/words.json",
+  "handle": "@shaan_fittrainer",
+  "tail": 2.4,
+  "scenes": [
+    {
+      "bg": [
+        "#2b1d3f",
+        "#6a3a55"
+      ],
+      "titles": [
+        {
+          "text": "PERUT BUNCIT?",
+          "cue": "perut",
+          "size": 84
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 640,
+          "r": 320,
+          "cue": "perut"
+        },
+        {
+          "type": "icon",
+          "name": "belly",
+          "x": 540,
+          "y": 640,
+          "s": 1.8,
+          "cue": "perut",
+          "float": true
+        },
+        {
+          "type": "icon",
+          "name": "question",
+          "x": 790,
+          "y": 420,
+          "s": 1.3,
+          "cue": "belon"
+        },
+        {
+          "type": "pill",
+          "text": "keras macam belon",
+          "x": 540,
+          "y": 1235,
+          "bg": "yellow",
+          "size": 44,
+          "cue": "keras"
+        }
+      ]
+    },
+    {
+      "cue": "itu",
+      "bg": [
+        "#231a45",
+        "#4a2d6b"
+      ],
+      "titles": [
+        {
+          "text": "LEMAK VISCERAL",
+          "cue": "lemak",
+          "style": "yellow",
+          "size": 80
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 700,
+          "r": 320,
+          "cue": "itu",
+          "color": "rgba(242,122,147,0.3)"
+        },
+        {
+          "type": "icon",
+          "name": "organs",
+          "x": 540,
+          "y": 690,
+          "s": 1.55,
+          "cue": "itu"
+        },
+        {
+          "type": "icon",
+          "name": "fatblobs",
+          "x": 540,
+          "y": 690,
+          "s": 1.55,
+          "cue": "duduk"
+        },
+        {
+          "type": "pill",
+          "text": "bukan bawah kulit",
+          "x": 540,
+          "y": 1020,
+          "bg": "red",
+          "size": 38,
+          "cue": "bukan"
+        },
+        {
+          "type": "pill",
+          "text": "balut hati & usus",
+          "x": 540,
+          "y": 1130,
+          "bg": "yellow",
+          "size": 42,
+          "cue": "balut"
+        }
+      ]
+    },
+    {
+      "cue": "sebab",
+      "bg": [
+        "#2a1a1e",
+        "#7a3a3e"
+      ],
+      "titles": [
+        {
+          "text": "Kenapa bahaya?",
+          "cue": "sebab",
+          "size": 68
+        },
+        {
+          "text": "LEBIH BAHAYA",
+          "cue": "bahaya",
+          "style": "red",
+          "size": 60
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 620,
+          "r": 320,
+          "cue": "sebab",
+          "color": "rgba(239,62,92,0.3)"
+        },
+        {
+          "type": "icon",
+          "name": "heart",
+          "x": 540,
+          "y": 620,
+          "s": 2.0,
+          "cue": "sebab",
+          "float": true
+        },
+        {
+          "type": "pill",
+          "text": "Kencing manis",
+          "x": 540,
+          "y": 900,
+          "bg": "white",
+          "size": 44,
+          "cue": "kencing"
+        },
+        {
+          "type": "pill",
+          "text": "Darah tinggi",
+          "x": 540,
+          "y": 1010,
+          "bg": "white",
+          "size": 44,
+          "cue": "darah"
+        },
+        {
+          "type": "pill",
+          "text": "Sakit jantung",
+          "x": 540,
+          "y": 1120,
+          "bg": "white",
+          "size": 44,
+          "cue": "jantung"
+        }
+      ]
+    },
+    {
+      "cue": "cara",
+      "bg": [
+        "#14203a",
+        "#2c4466"
+      ],
+      "titles": [
+        {
+          "text": "Cara nak check?",
+          "cue": "cara",
+          "size": 68
+        },
+        {
+          "text": "UKUR LILIT PINGGANG",
+          "cue": "ukur",
+          "style": "yellow",
+          "size": 68
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 600,
+          "r": 320,
+          "cue": "cara",
+          "color": "rgba(79,140,255,0.3)"
+        },
+        {
+          "type": "icon",
+          "name": "belly",
+          "x": 540,
+          "y": 560,
+          "s": 1.3,
+          "cue": "cara"
+        },
+        {
+          "type": "icon",
+          "name": "tape",
+          "x": 600,
+          "y": 660,
+          "s": 1.0,
+          "cue": "lilit",
+          "anim": "slide"
+        },
+        {
+          "type": "pill",
+          "text": "Lelaki: lebih 90 cm",
+          "x": 540,
+          "y": 1000,
+          "bg": "white",
+          "size": 44,
+          "cue": "lelaki"
+        },
+        {
+          "type": "pill",
+          "text": "Wanita: lebih 80 cm",
+          "x": 540,
+          "y": 1110,
+          "bg": "white",
+          "size": 44,
+          "cue": "wanita"
+        },
+        {
+          "type": "pill",
+          "text": "dah kena berhati-hati",
+          "x": 540,
+          "y": 1215,
+          "bg": "red",
+          "size": 36,
+          "cue": "berhati"
+        }
+      ]
+    },
+    {
+      "cue": "ramai",
+      "bg": [
+        "#13302b",
+        "#2d5a46"
+      ],
+      "titles": [
+        {
+          "text": "Ramai buat sit up...",
+          "cue": "ramai",
+          "size": 66
+        },
+        {
+          "text": "SIT UP TAK BAKAR LEMAK PERUT",
+          "cue": "tapi",
+          "style": "red",
+          "size": 50
+        }
+      ],
+      "items": [
+        {
+          "type": "icon",
+          "name": "situp",
+          "x": 540,
+          "y": 700,
+          "s": 1.7,
+          "cue": "ramai"
+        },
+        {
+          "type": "icon",
+          "name": "cross",
+          "x": 820,
+          "y": 470,
+          "s": 1.5,
+          "cue": "tak"
+        },
+        {
+          "type": "pill",
+          "text": "kuatkan otot, tak bakar lemak situ",
+          "x": 540,
+          "y": 1050,
+          "bg": "white",
+          "size": 36,
+          "cue": "bakar"
+        }
+      ]
+    },
+    {
+      "cue": "berita",
+      "bg": [
+        "#13302b",
+        "#2d5a46"
+      ],
+      "titles": [
+        {
+          "text": "BERITA BAIK",
+          "cue": "berita",
+          "style": "green",
+          "size": 70
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 650,
+          "r": 320,
+          "cue": "berita",
+          "color": "rgba(46,194,126,0.35)"
+        },
+        {
+          "type": "icon",
+          "name": "fatblobs",
+          "x": 480,
+          "y": 650,
+          "s": 1.2,
+          "cue": "lemak",
+          "dimCue": "turun"
+        },
+        {
+          "type": "arrow",
+          "x": 800,
+          "y": 480,
+          "len": 300,
+          "angle": 1.5708,
+          "color": "green",
+          "cue": "cepat"
+        },
+        {
+          "type": "pill",
+          "text": "antara paling cepat turun",
+          "x": 540,
+          "y": 1060,
+          "bg": "yellow",
+          "size": 44,
+          "cue": "paling"
+        }
+      ]
+    },
+    {
+      "cue": "ini",
+      "bg": [
+        "#2b1d3f",
+        "#6a3a55"
+      ],
+      "titles": [
+        {
+          "text": "5 CARA",
+          "cue": "ini",
+          "style": "yellow",
+          "size": 120
+        }
+      ],
+      "items": [
+        {
+          "type": "num",
+          "text": "1",
+          "x": 180,
+          "y": 700,
+          "r": 60,
+          "cue": "lima",
+          "delay": 0.0
+        },
+        {
+          "type": "num",
+          "text": "2",
+          "x": 360,
+          "y": 700,
+          "r": 60,
+          "cue": "lima",
+          "delay": 0.12
+        },
+        {
+          "type": "num",
+          "text": "3",
+          "x": 540,
+          "y": 700,
+          "r": 60,
+          "cue": "lima",
+          "delay": 0.24
+        },
+        {
+          "type": "num",
+          "text": "4",
+          "x": 720,
+          "y": 700,
+          "r": 60,
+          "cue": "lima",
+          "delay": 0.36
+        },
+        {
+          "type": "num",
+          "text": "5",
+          "x": 900,
+          "y": 700,
+          "r": 60,
+          "cue": "lima",
+          "delay": 0.48
+        }
+      ]
+    },
+    {
+      "cue": "satu",
+      "bg": [
+        "#2a1a1e",
+        "#7a3a3e"
+      ],
+      "titles": [
+        {
+          "text": "KURANGKAN AIR MANIS",
+          "cue": "satu",
+          "size": 64
+        }
+      ],
+      "items": [
+        {
+          "type": "num",
+          "text": "1",
+          "x": 540,
+          "y": 340,
+          "r": 52,
+          "cue": "satu"
+        },
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 700,
+          "r": 320,
+          "cue": "kurangkan",
+          "color": "rgba(239,62,92,0.3)"
+        },
+        {
+          "type": "icon",
+          "name": "soda",
+          "x": 540,
+          "y": 700,
+          "s": 1.7,
+          "cue": "kurangkan",
+          "float": true
+        },
+        {
+          "type": "icon",
+          "name": "cross",
+          "x": 690,
+          "y": 540,
+          "s": 1.3,
+          "cue": "manis"
+        },
+        {
+          "type": "pill",
+          "text": "air manis & gula",
+          "x": 540,
+          "y": 1080,
+          "bg": "yellow",
+          "size": 44,
+          "cue": "air"
+        }
+      ]
+    },
+    {
+      "cue": "dua",
+      "bg": [
+        "#14203a",
+        "#2c4466"
+      ],
+      "titles": [
+        {
+          "text": "JALAN LAJU / CARDIO",
+          "cue": "dua",
+          "size": 64
+        }
+      ],
+      "items": [
+        {
+          "type": "num",
+          "text": "2",
+          "x": 540,
+          "y": 340,
+          "r": 52,
+          "cue": "dua"
+        },
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 640,
+          "r": 320,
+          "cue": "jalan",
+          "color": "rgba(79,140,255,0.3)"
+        },
+        {
+          "type": "icon",
+          "name": "shoe",
+          "x": 580,
+          "y": 640,
+          "s": 1.7,
+          "cue": "jalan",
+          "anim": "slide"
+        },
+        {
+          "type": "text",
+          "text": "150",
+          "x": 540,
+          "y": 960,
+          "size": 130,
+          "color": "yellow",
+          "cue": "seratus",
+          "count": {
+            "from": 0,
+            "to": 150,
+            "dur": 1.2
+          }
+        },
+        {
+          "type": "pill",
+          "text": "minit seminggu",
+          "x": 540,
+          "y": 1110,
+          "bg": "white",
+          "size": 40,
+          "cue": "minit"
+        }
+      ]
+    },
+    {
+      "cue": "tiga",
+      "bg": [
+        "#231a45",
+        "#4a2d6b"
+      ],
+      "titles": [
+        {
+          "text": "ANGKAT BERAT",
+          "cue": "tiga",
+          "size": 72
+        }
+      ],
+      "items": [
+        {
+          "type": "num",
+          "text": "3",
+          "x": 540,
+          "y": 340,
+          "r": 52,
+          "cue": "tiga"
+        },
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 640,
+          "r": 320,
+          "cue": "angkat"
+        },
+        {
+          "type": "icon",
+          "name": "dumbbell",
+          "x": 540,
+          "y": 640,
+          "s": 1.8,
+          "cue": "angkat",
+          "float": true
+        },
+        {
+          "type": "text",
+          "text": "2–3x",
+          "x": 540,
+          "y": 960,
+          "size": 130,
+          "color": "yellow",
+          "cue": "dua"
+        },
+        {
+          "type": "pill",
+          "text": "seminggu",
+          "x": 540,
+          "y": 1110,
+          "bg": "white",
+          "size": 40,
+          "cue": "seminggu"
+        }
+      ]
+    },
+    {
+      "cue": "empat",
+      "bg": [
+        "#13302b",
+        "#2d5a46"
+      ],
+      "titles": [
+        {
+          "text": "PROTEIN + SAYUR",
+          "cue": "empat",
+          "size": 72
+        }
+      ],
+      "items": [
+        {
+          "type": "num",
+          "text": "4",
+          "x": 540,
+          "y": 340,
+          "r": 52,
+          "cue": "empat"
+        },
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 680,
+          "r": 320,
+          "cue": "cukupkan",
+          "color": "rgba(46,194,126,0.3)"
+        },
+        {
+          "type": "icon",
+          "name": "plate",
+          "x": 540,
+          "y": 680,
+          "s": 1.9,
+          "cue": "cukupkan"
+        },
+        {
+          "type": "pill",
+          "text": "protein suku pinggan",
+          "x": 540,
+          "y": 980,
+          "bg": "#d98a43",
+          "size": 40,
+          "cue": "protein",
+          "color": "white"
+        },
+        {
+          "type": "pill",
+          "text": "sayur separuh pinggan",
+          "x": 540,
+          "y": 1090,
+          "bg": "green",
+          "size": 40,
+          "cue": "sayur"
+        },
+        {
+          "type": "pill",
+          "text": "setiap kali makan",
+          "x": 540,
+          "y": 1200,
+          "bg": "white",
+          "size": 34,
+          "cue": "setiap"
+        }
+      ]
+    },
+    {
+      "cue": "lima",
+      "bg": [
+        "#0f1630",
+        "#26305a"
+      ],
+      "titles": [
+        {
+          "text": "TIDUR 7 JAM",
+          "cue": "lima",
+          "size": 76
+        }
+      ],
+      "items": [
+        {
+          "type": "num",
+          "text": "5",
+          "x": 540,
+          "y": 340,
+          "r": 52,
+          "cue": "lima"
+        },
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 660,
+          "r": 320,
+          "cue": "tidur"
+        },
+        {
+          "type": "icon",
+          "name": "moon",
+          "x": 540,
+          "y": 660,
+          "s": 1.8,
+          "cue": "tidur",
+          "float": true
+        },
+        {
+          "type": "pill",
+          "text": "7 jam setiap malam",
+          "x": 540,
+          "y": 1000,
+          "bg": "yellow",
+          "size": 44,
+          "cue": "tujuh"
+        },
+        {
+          "type": "pill",
+          "text": "kawal stres",
+          "x": 540,
+          "y": 1110,
+          "bg": "white",
+          "size": 44,
+          "cue": "kawal"
+        }
+      ]
+    },
+    {
+      "cue": "buat",
+      "bg": [
+        "#2a1a1e",
+        "#7a4434"
+      ],
+      "titles": [
+        {
+          "text": "BUAT KONSISTEN",
+          "cue": "buat",
+          "style": "yellow",
+          "size": 76
+        }
+      ],
+      "items": [
+        {
+          "type": "icon",
+          "name": "belly",
+          "x": 300,
+          "y": 680,
+          "s": 1.2,
+          "cue": "buat"
+        },
+        {
+          "type": "arrow",
+          "x": 470,
+          "y": 680,
+          "len": 140,
+          "cue": "selalunya"
+        },
+        {
+          "type": "icon",
+          "name": "slim",
+          "x": 780,
+          "y": 680,
+          "s": 1.2,
+          "cue": "mengecil"
+        },
+        {
+          "type": "pill",
+          "text": "pinggang mengecil dulu",
+          "x": 540,
+          "y": 1060,
+          "bg": "green",
+          "size": 42,
+          "cue": "pinggang"
+        },
+        {
+          "type": "pill",
+          "text": "berat turun kemudian",
+          "x": 540,
+          "y": 1170,
+          "bg": "white",
+          "size": 38,
+          "cue": "berat"
+        }
+      ]
+    },
+    {
+      "cue": "komen",
+      "bg": [
+        "#3a2347",
+        "#b0605a"
+      ],
+      "titles": [
+        {
+          "text": "KOMEN \"PINGGANG\"",
+          "cue": "komen",
+          "style": "yellow",
+          "size": 84
+        }
+      ],
+      "items": [
+        {
+          "type": "sunburst",
+          "x": 540,
+          "y": 700,
+          "cue": "komen"
+        },
+        {
+          "type": "icon",
+          "name": "tape",
+          "x": 560,
+          "y": 700,
+          "s": 1.4,
+          "cue": "komen",
+          "float": true
+        },
+        {
+          "type": "pill",
+          "text": "saya DM cara ukur yang betul",
+          "x": 540,
+          "y": 360,
+          "bg": "white",
+          "size": 36,
+          "cue": "dm"
+        },
+        {
+          "type": "handle",
+          "x": 540,
+          "y": 1110,
+          "cue": "betul"
+        }
+      ]
+    }
+  ]
+}
