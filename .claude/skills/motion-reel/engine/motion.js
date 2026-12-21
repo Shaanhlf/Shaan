@@ -29,7 +29,8 @@
     let ptr = 0;
     scene.scenes.forEach((sc, k) => {
       let start = 0, wi = 0;
-      if (k > 0) { wi = findCue(sc.cue, ptr); if (wi < 0) wi = ptr; start = ws[wi].start - (sc.lead ?? 0.15); }
+      if (sc.after === 'end') { wi = ws.length - 1; start = ws[wi].end + (sc.gap ?? 0.4); }
+      else if (k > 0) { wi = findCue(sc.cue, ptr); if (wi < 0) wi = ptr; start = ws[wi].start - (sc.lead ?? 0.15); }
       ptr = wi;
       // every cue is looked up from the scene's first word, so items can be listed in any order;
       // the first match after the scene starts wins (use a later, unique word when a word repeats)
@@ -59,7 +60,7 @@
       const len = cur.map((x) => x.text).join(' ').length;
       if (/[.,?!]$/.test(w.text) && len > 8 || len > 30 || i === ws.length - 1) { groups.push(cur); cur = []; }
     });
-    return groups.map((g, i) => ({ words: g, start: g[0].start - 0.05, end: i + 1 < groups.length ? groups[i + 1][0].start - 0.05 : 1e9 }));
+    return groups.map((g, i) => ({ words: g, start: g[0].start - 0.05, end: i + 1 < groups.length ? groups[i + 1][0].start - 0.05 : g[g.length - 1].end + 0.5 }));
   }
   function drawCaptions(ctx, t) {
     const g = S.captions.find((c) => t >= c.start && t < c.end);

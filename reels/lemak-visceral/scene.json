@@ -2,7 +2,7 @@
   "audio": "audio/voice.mp3",
   "words": "audio/words.json",
   "handle": "@shaan_fittrainer",
-  "tail": 2.4,
+  "tail": 3.2,
   "scenes": [
     {
       "bg": [
@@ -102,7 +102,7 @@
         },
         {
           "type": "pill",
-          "text": "balut hati & usus",
+          "text": "balut liver & usus",
           "x": 540,
           "y": 1130,
           "bg": "yellow",
@@ -777,25 +777,22 @@
       ]
     },
     {
-      "cue": "komen",
+      "after": "end",
       "bg": [
         "#3a2347",
         "#b0605a"
       ],
       "titles": [
         {
-          "text": "KOMEN \"PINGGANG\"",
-          "cue": "komen",
-          "style": "yellow",
-          "size": 84
+          "text": "Follow untuk tips lagi",
+          "size": 70
         }
       ],
       "items": [
         {
           "type": "sunburst",
           "x": 540,
-          "y": 700,
-          "cue": "komen"
+          "y": 700
         },
         {
           "type": "icon",
@@ -803,23 +800,13 @@
           "x": 560,
           "y": 700,
           "s": 1.4,
-          "cue": "komen",
           "float": true
-        },
-        {
-          "type": "pill",
-          "text": "saya DM cara ukur yang betul",
-          "x": 540,
-          "y": 360,
-          "bg": "white",
-          "size": 36,
-          "cue": "dm"
         },
         {
           "type": "handle",
           "x": 540,
           "y": 1110,
-          "cue": "betul"
+          "delay": 0.3
         }
       ]
     }

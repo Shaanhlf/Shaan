@@ -1,12 +1,12 @@
 # Cara Kurangkan Lemak Visceral (gaya animasi infografik)
 
-Panjang: ±68 saat. Suara: Shaan malay, relaxed.
+Panjang: ±65 saat. Suara: Shaan malay, relaxed.
 
 ## Caption utama
 
 Perut buncit, keras macam belon? 🎈 Itu mungkin lemak visceral, lemak yang paling bahaya 😰
 
-Lemak ni bukan bawah kulit. Dia duduk dalam perut, balut hati & usus.
+Lemak ni bukan bawah kulit. Dia duduk dalam perut, balut liver & usus.
 Risiko: kencing manis, darah tinggi, sakit jantung ⚠️
 
 📏 Cara check: ukur lilit pinggang (paras pusat)
@@ -25,7 +25,6 @@ Wanita → lebih 80 cm
 
 Buat konsisten. Selalunya pinggang mengecil dulu sebelum berat turun banyak 📉
 
-💬 Komen "PINGGANG", saya DM you cara ukur lilit pinggang yang betul 📏
 📌 Save & share dengan orang yang perut dia "keras" 😂
 ➡️ Follow @shaan_fittrainer untuk fakta fitness tanpa mitos
 
@@ -33,7 +32,7 @@ Buat konsisten. Selalunya pinggang mengecil dulu sebelum berat turun banyak 📉
 
 ## Caption pendek
 
-Perut buncit keras = lemak visceral 🎈 Sit up tak cukup. 5 cara yang betul ada dalam video 👆 💬 Komen "PINGGANG" untuk cara ukur yang betul.
+Perut buncit keras = lemak visceral 🎈 Sit up tak cukup. 5 cara yang betul ada dalam video 👆 Save dulu, buat mula minggu ni 💪
 
 ## Teks cover (pilih satu)
 
@@ -49,18 +48,7 @@ Ukuran 90 cm (lelaki) dan 80 cm (wanita) ialah panduan untuk orang Asia. Kalau a
 
 1. "Perut you keras bila tekan? Itu bukan lemak biasa."
 2. "Sit up 100 kali sehari pun perut tak kempis. Ini sebabnya."
-3. "Lemak ni balut hati you. Dan dia antara yang paling senang buang."
-
-## Balasan DM untuk komen "PINGGANG"
-
-Hi! Terima kasih komen 🙌 Cara ukur lilit pinggang yang betul:
-1. Ukur pagi, sebelum makan, berdiri tegak.
-2. Letak pita pada paras pusat (atau antara tulang rusuk paling bawah dan tulang pinggul).
-3. Pita rata keliling badan, tak ketat, tak longgar.
-4. Hembus nafas biasa, jangan kempiskan perut, baru baca ukuran.
-5. Ukur 2 kali, ambil purata. Ulang setiap 2 minggu.
-Panduan Asia: lelaki lebih 90 cm, wanita lebih 80 cm, risiko naik.
-Nak saya bantu buat plan turunkan lilit pinggang? Reply "PLAN" 😊
+3. "Lemak ni balut liver you. Dan dia antara yang paling senang buang."
 
 ## Nota fakta
 
