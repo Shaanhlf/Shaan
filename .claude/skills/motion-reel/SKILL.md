@@ -5,6 +5,8 @@ description: Make a flat motion-graphics explainer reel (dark gradient scenes, c
 
 # Motion Reel
 
+**Language (Shaan's choice):** write the script and screen text in relaxed rojak, Malay mixed with everyday English ("Relax. Itu bukan fat.", "First, water.", "jangan judge progress you"), not formal Bahasa baku. Keep it easy to follow. No "Komen X, saya DM" call to action unless Shaan asks; end on the `after: "end"` handle card ("Follow untuk tips lagi"). Use "liver" rather than "hati" for the organ.
+
 Same voice, script and caption rules as the `whiteboard-reel` skill (relaxed voice settings, flow `a12hx84RO8JIVJTKLJE6`, caption.md with DM reply). Only the look differs. The TTS result already returns word timings, so save them to `audio/words.json` as `{"words":[{text,type:"word",start,end}]}` and skip the transcription step.
 
 Setup once per session: `cd .claude/skills/motion-reel/engine && npm install --silent`.
@@ -20,6 +22,7 @@ Render: `node .claude/skills/motion-reel/engine/render.js reels/<name>` (`--stil
                 "items": [ ... ] } ] }
 ```
 
+- A scene with `"after": "end"` starts just after the last word (an end card); captions stop there.
 - The first scene starts at 0 and needs no cue. Each scene runs until the next one's cue word.
 - Every item cue is looked up from the scene's first word (first match wins, prefix match, punctuation ignored). If a word repeats inside a scene, cue a later unique word with a negative `delay`.
 - Captions are automatic from the words (current word yellow, unspoken words faded), at y 1420. The handle is an anti-crop watermark drifting around the lower middle (Shaan wants it there).
@@ -29,11 +32,12 @@ Item types (all take `x, y, s, cue, delay`, optional `float: true`, `anim: "slid
 
 | type | fields |
 |---|---|
-| `icon` | `name`: shaker, kidney, kidneys, milk, chicken, egg, paper, doctor, drop, peedrop, glass, check, cross, question |
+| `icon` | `name`: shaker, kidney, kidneys, milk, chicken, egg, paper, doctor, drop, peedrop, glass, check, cross, question, belly, slim, organs, fatblobs, heart, tape, soda, shoe, dumbbell, plate, moon, situp, scale (`label`, `labelColor`), rice, salt, chart |
+| `num` | numbered badge: `text`, `r`, `bg` |
 | `glow` | `r`, `color` (rgba) soft halo behind the main icon |
 | `pill` | `text`, `bg` (white, yellow, red, green, or hex), `size` |
 | `card` | answer row: `text`, `w`, `icon` (q, check, x), `markCue` + `mark: "x"` turns it into a struck-out wrong answer |
-| `text` | big text, `size`, `color`, `count: {from, to, dur}` counts up |
+| `text` | big text, `size`, `color`, `count: {from, to, dur, sep}` counts up (`sep` adds thousands commas) |
 | `arrow` | `len`, `angle` |
 | `flow` | looping dots or icons: `x1,y1 → x2,y2` relative to x,y, `n`, `color` or `icon` + `is` |
 | `stack` | papers piling up (`n`, `dur`) for "N kajian" |

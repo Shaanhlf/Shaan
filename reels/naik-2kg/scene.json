@@ -1,0 +1,592 @@
+{
+  "audio": "audio/voice.mp3",
+  "words": "audio/words.json",
+  "handle": "@shaan_fittrainer",
+  "tail": 3.2,
+  "scenes": [
+    {
+      "bg": [
+        "#2b1d3f",
+        "#6a3a55"
+      ],
+      "titles": [
+        {
+          "text": "NAIK 2 KG OVERNIGHT?",
+          "cue": "timbang",
+          "size": 66
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 680,
+          "r": 320,
+          "cue": "timbang"
+        },
+        {
+          "type": "icon",
+          "name": "scale",
+          "x": 540,
+          "y": 680,
+          "s": 1.8,
+          "cue": "naik",
+          "label": "+2.0 KG"
+        },
+        {
+          "type": "pill",
+          "text": "terus panic?",
+          "x": 540,
+          "y": 1080,
+          "bg": "red",
+          "size": 46,
+          "cue": "panic"
+        }
+      ]
+    },
+    {
+      "cue": "relax",
+      "bg": [
+        "#13302b",
+        "#2d5a46"
+      ],
+      "titles": [
+        {
+          "text": "RELAX, ITU BUKAN FAT",
+          "cue": "relax",
+          "style": "green",
+          "size": 58
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 660,
+          "r": 320,
+          "cue": "relax",
+          "color": "rgba(46,194,126,0.3)"
+        },
+        {
+          "type": "icon",
+          "name": "fatblobs",
+          "x": 540,
+          "y": 660,
+          "s": 1.2,
+          "cue": "itu"
+        },
+        {
+          "type": "icon",
+          "name": "cross",
+          "x": 790,
+          "y": 450,
+          "s": 1.6,
+          "cue": "fat"
+        }
+      ]
+    },
+    {
+      "cue": "nak",
+      "bg": [
+        "#14203a",
+        "#2c4466"
+      ],
+      "titles": [
+        {
+          "text": "NAK NAIK 1 KG FAT",
+          "cue": "nak",
+          "style": "yellow",
+          "size": 70
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 560,
+          "r": 320,
+          "cue": "nak"
+        },
+        {
+          "type": "icon",
+          "name": "fatblobs",
+          "x": 540,
+          "y": 560,
+          "s": 0.85,
+          "cue": "satu"
+        },
+        {
+          "type": "text",
+          "text": "7,700",
+          "x": 540,
+          "y": 900,
+          "size": 140,
+          "color": "yellow",
+          "cue": "tujuh",
+          "count": {
+            "from": 0,
+            "to": 7700,
+            "dur": 1.3,
+            "sep": true
+          }
+        },
+        {
+          "type": "pill",
+          "text": "kalori extra",
+          "x": 540,
+          "y": 1040,
+          "bg": "white",
+          "size": 44,
+          "cue": "kalori"
+        }
+      ]
+    },
+    {
+      "cue": "dua",
+      "bg": [
+        "#14203a",
+        "#2c4466"
+      ],
+      "titles": [
+        {
+          "text": "2 KG FAT?",
+          "cue": "dua",
+          "style": "yellow",
+          "size": 90
+        }
+      ],
+      "items": [
+        {
+          "type": "text",
+          "text": "15,000",
+          "x": 540,
+          "y": 640,
+          "size": 150,
+          "color": "yellow",
+          "cue": "lima",
+          "count": {
+            "from": 0,
+            "to": 15000,
+            "dur": 1.2,
+            "sep": true
+          }
+        },
+        {
+          "type": "pill",
+          "text": "kalori extra",
+          "x": 540,
+          "y": 790,
+          "bg": "white",
+          "size": 44,
+          "cue": "extra"
+        },
+        {
+          "type": "pill",
+          "text": "dalam satu malam?",
+          "x": 540,
+          "y": 930,
+          "bg": "white",
+          "size": 44,
+          "cue": "malam"
+        },
+        {
+          "type": "pill",
+          "text": "MEMANG SUSAH",
+          "x": 540,
+          "y": 1070,
+          "bg": "red",
+          "size": 52,
+          "cue": "susah"
+        }
+      ]
+    },
+    {
+      "cue": "so",
+      "bg": [
+        "#2b1d3f",
+        "#6a3a55"
+      ],
+      "titles": [
+        {
+          "text": "So apa yang naik?",
+          "cue": "so",
+          "size": 72
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 680,
+          "r": 320,
+          "cue": "so"
+        },
+        {
+          "type": "icon",
+          "name": "scale",
+          "x": 540,
+          "y": 680,
+          "s": 1.7,
+          "cue": "so",
+          "label": "+2.0 KG",
+          "float": true
+        },
+        {
+          "type": "icon",
+          "name": "question",
+          "x": 780,
+          "y": 440,
+          "s": 1.4,
+          "cue": "naik"
+        }
+      ]
+    },
+    {
+      "cue": "first",
+      "bg": [
+        "#14203a",
+        "#2c4466"
+      ],
+      "titles": [
+        {
+          "text": "FIRST: WATER",
+          "cue": "first",
+          "style": "yellow",
+          "size": 80
+        }
+      ],
+      "items": [
+        {
+          "type": "num",
+          "text": "1",
+          "x": 540,
+          "y": 340,
+          "r": 52,
+          "cue": "first"
+        },
+        {
+          "type": "text",
+          "text": "1g CARBS",
+          "x": 270,
+          "y": 560,
+          "size": 64,
+          "cue": "carbs"
+        },
+        {
+          "type": "arrow",
+          "x": 470,
+          "y": 560,
+          "len": 130,
+          "cue": "ikat"
+        },
+        {
+          "type": "text",
+          "text": "±3g AIR",
+          "x": 800,
+          "y": 560,
+          "size": 64,
+          "color": "#4fb3ff",
+          "cue": "tiga"
+        },
+        {
+          "type": "icon",
+          "name": "rice",
+          "x": 540,
+          "y": 830,
+          "s": 1.1,
+          "cue": "nasi"
+        },
+        {
+          "type": "pill",
+          "text": "nasi, roti, kuih",
+          "x": 540,
+          "y": 1040,
+          "bg": "white",
+          "size": 42,
+          "cue": "kuih"
+        },
+        {
+          "type": "pill",
+          "text": "water weight naik",
+          "x": 540,
+          "y": 1160,
+          "bg": "yellow",
+          "size": 42,
+          "cue": "weight"
+        }
+      ]
+    },
+    {
+      "cue": "second",
+      "bg": [
+        "#231a45",
+        "#4a2d6b"
+      ],
+      "titles": [
+        {
+          "text": "SECOND: GARAM",
+          "cue": "second",
+          "style": "yellow",
+          "size": 80
+        }
+      ],
+      "items": [
+        {
+          "type": "num",
+          "text": "2",
+          "x": 540,
+          "y": 340,
+          "r": 52,
+          "cue": "second"
+        },
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 690,
+          "r": 320,
+          "cue": "garam"
+        },
+        {
+          "type": "icon",
+          "name": "salt",
+          "x": 540,
+          "y": 690,
+          "s": 1.7,
+          "cue": "garam",
+          "float": true
+        },
+        {
+          "type": "pill",
+          "text": "makan salty",
+          "x": 540,
+          "y": 1010,
+          "bg": "white",
+          "size": 44,
+          "cue": "salty"
+        },
+        {
+          "type": "pill",
+          "text": "badan tahan air",
+          "x": 540,
+          "y": 1120,
+          "bg": "yellow",
+          "size": 44,
+          "cue": "tahan"
+        }
+      ]
+    },
+    {
+      "cue": "third",
+      "bg": [
+        "#2a1a1e",
+        "#7a4434"
+      ],
+      "titles": [
+        {
+          "text": "THIRD: MAKANAN DALAM PERUT",
+          "cue": "third",
+          "style": "yellow",
+          "size": 56
+        }
+      ],
+      "items": [
+        {
+          "type": "num",
+          "text": "3",
+          "x": 540,
+          "y": 340,
+          "r": 52,
+          "cue": "third"
+        },
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 690,
+          "r": 320,
+          "cue": "makanan",
+          "color": "rgba(242,122,147,0.3)"
+        },
+        {
+          "type": "icon",
+          "name": "organs",
+          "x": 540,
+          "y": 690,
+          "s": 1.45,
+          "cue": "makanan"
+        },
+        {
+          "type": "pill",
+          "text": "belum keluar lagi",
+          "x": 540,
+          "y": 1020,
+          "bg": "white",
+          "size": 44,
+          "cue": "belum"
+        },
+        {
+          "type": "pill",
+          "text": "memang ada berat",
+          "x": 540,
+          "y": 1130,
+          "bg": "yellow",
+          "size": 44,
+          "cue": "berat"
+        }
+      ]
+    },
+    {
+      "cue": "dua",
+      "bg": [
+        "#13302b",
+        "#2d5a46"
+      ],
+      "titles": [
+        {
+          "text": "2-3 HARI KEMUDIAN",
+          "cue": "dua",
+          "style": "yellow",
+          "size": 72
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 600,
+          "r": 320,
+          "cue": "dua",
+          "color": "rgba(46,194,126,0.3)"
+        },
+        {
+          "type": "icon",
+          "name": "scale",
+          "x": 540,
+          "y": 600,
+          "s": 1.5,
+          "cue": "dua",
+          "label": "+2.0 KG",
+          "hideCue": "turun"
+        },
+        {
+          "type": "icon",
+          "name": "scale",
+          "x": 540,
+          "y": 600,
+          "s": 1.5,
+          "cue": "turun",
+          "label": "NORMAL",
+          "labelColor": "green"
+        },
+        {
+          "type": "card",
+          "text": "Makan normal",
+          "x": 540,
+          "y": 930,
+          "w": 640,
+          "icon": "check",
+          "cue": "normal",
+          "anim": "slide"
+        },
+        {
+          "type": "card",
+          "text": "Minum air cukup",
+          "x": 540,
+          "y": 1055,
+          "w": 640,
+          "icon": "check",
+          "cue": "minum",
+          "anim": "slide"
+        },
+        {
+          "type": "pill",
+          "text": "berat turun balik",
+          "x": 540,
+          "y": 1180,
+          "bg": "green",
+          "size": 42,
+          "cue": "turun"
+        }
+      ]
+    },
+    {
+      "cue": "so",
+      "bg": [
+        "#2b1d3f",
+        "#6a3a55"
+      ],
+      "titles": [
+        {
+          "text": "JANGAN JUDGE 1 HARI",
+          "cue": "jangan",
+          "style": "red",
+          "size": 60
+        }
+      ],
+      "items": [
+        {
+          "type": "icon",
+          "name": "chart",
+          "x": 540,
+          "y": 660,
+          "s": 1.5,
+          "cue": "judge"
+        },
+        {
+          "type": "pill",
+          "text": "tengok trend seminggu",
+          "x": 540,
+          "y": 1000,
+          "bg": "green",
+          "size": 44,
+          "cue": "trend"
+        },
+        {
+          "type": "pill",
+          "text": "ambil average",
+          "x": 540,
+          "y": 1115,
+          "bg": "yellow",
+          "size": 44,
+          "cue": "average"
+        }
+      ]
+    },
+    {
+      "after": "end",
+      "bg": [
+        "#3a2347",
+        "#b0605a"
+      ],
+      "titles": [
+        {
+          "text": "Follow untuk tips lagi",
+          "size": 70
+        }
+      ],
+      "items": [
+        {
+          "type": "sunburst",
+          "x": 540,
+          "y": 700
+        },
+        {
+          "type": "icon",
+          "name": "scale",
+          "x": 540,
+          "y": 690,
+          "s": 1.3,
+          "cue": null,
+          "label": "+0.0 KG",
+          "labelColor": "green",
+          "float": true
+        },
+        {
+          "type": "handle",
+          "x": 540,
+          "y": 1110,
+          "delay": 0.3
+        }
+      ]
+    }
+  ]
+}

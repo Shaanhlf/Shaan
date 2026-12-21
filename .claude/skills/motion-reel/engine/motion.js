@@ -327,6 +327,46 @@
       ctx.fillStyle = '#2b2233'; ctx.beginPath(); ctx.arc(-110, -66, 36, Math.PI * 0.85, Math.PI * 1.9); ctx.fill();
       ctx.fillStyle = '#4fb3ff'; ctx.beginPath(); ctx.arc(-60, -90, 7, 0, 7); ctx.arc(-50, -70, 5, 0, 7); ctx.fill();
     },
+    scale(ctx, _f, it = {}) {
+      // bathroom scale with a display; it.label (e.g. "+2 KG"), it.labelColor
+      shadow(ctx, 26, 12, 0.35); ctx.fillStyle = '#eef1f7'; rr(ctx, -130, -130, 260, 260, 46); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = '#dfe4ee'; rr(ctx, -100, 10, 80, 100, 22); ctx.fill(); rr(ctx, 20, 10, 80, 100, 22); ctx.fill();
+      ctx.fillStyle = '#1d2340'; rr(ctx, -90, -105, 180, 82, 16); ctx.fill();
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; textFit(ctx, it.label || '0.0', 156, 48); ctx.fillStyle = col(it.labelColor || 'red');
+      ctx.fillText(it.label || '0.0', 0, -62);
+    },
+    rice(ctx) {
+      shadow(ctx, 20, 8, 0.3);
+      ctx.fillStyle = '#f7f4ee'; ctx.beginPath(); ctx.arc(0, -10, 95, Math.PI, 0); ctx.fill();
+      ctx.fillStyle = '#4f8cff'; ctx.beginPath(); ctx.moveTo(-120, -10); ctx.lineTo(120, -10); ctx.quadraticCurveTo(110, 90, 0, 95); ctx.quadraticCurveTo(-110, 90, -120, -10); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = '#3f78e6'; rr(ctx, -45, 88, 90, 18, 8); ctx.fill();
+      ctx.fillStyle = '#fff'; for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.arc(-80 + i * 55, 40, 10, 0, 7); ctx.fill(); }
+      ctx.fillStyle = 'rgba(0,0,0,0.06)'; for (let i = 0; i < 14; i++) { ctx.beginPath(); ctx.ellipse(-70 + (i * 37) % 140, -40 - (i * 13) % 50, 7, 4, i, 0, 7); ctx.fill(); }
+    },
+    salt(ctx) {
+      shadow(ctx, 20, 8, 0.3);
+      ctx.fillStyle = 'rgba(255,255,255,0.9)'; rr(ctx, -55, -60, 110, 150, 24); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = '#c9ced9'; ctx.beginPath(); ctx.moveTo(-55, -50); ctx.quadraticCurveTo(-50, -110, 0, -112); ctx.quadraticCurveTo(50, -110, 55, -50); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#2b3150'; [[-15, -90], [0, -96], [15, -90], [0, -80]].forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x, y, 4.5, 0, 7); ctx.fill(); });
+      ctx.fillStyle = '#e6e8ef'; rr(ctx, -44, 0, 88, 82, 16); ctx.fill();
+      ctx.fillStyle = COL.ink; ctx.font = `900 30px ${FONT}`; ctx.textAlign = 'center'; ctx.fillText('SALT', 0, 52);
+      ctx.fillStyle = '#fff'; for (let i = 0; i < 6; i++) { ctx.fillRect(-20 + (i * 17) % 40, -140 - i * 14, 6, 6); }
+    },
+    chart(ctx) {
+      // 7 daily weigh-ins that zigzag, with a calm downward trend line
+      const pts = [-50, 0, -40, 10, 40, 0, 55];
+      ctx.fillStyle = 'rgba(255,255,255,0.08)'; rr(ctx, -260, -150, 520, 300, 30); ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,0.25)'; ctx.lineWidth = 3;
+      for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.moveTo(-230, -100 + i * 66); ctx.lineTo(230, -100 + i * 66); ctx.stroke(); }
+      const X = (i) => -210 + i * 70;
+      ctx.strokeStyle = 'rgba(255,255,255,0.7)'; ctx.lineWidth = 6; ctx.lineJoin = 'round'; ctx.beginPath();
+      pts.forEach((y, i) => (i ? ctx.lineTo(X(i), y) : ctx.moveTo(X(i), y))); ctx.stroke();
+      pts.forEach((y, i) => { ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(X(i), y, 11, 0, 7); ctx.fill(); });
+      ctx.strokeStyle = COL.green; ctx.lineWidth = 10; ctx.lineCap = 'round'; ctx.setLineDash([24, 16]);
+      ctx.beginPath(); ctx.moveTo(X(0), -40); ctx.lineTo(X(6), 45); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle = 'rgba(255,255,255,0.6)'; ctx.font = `800 24px ${FONT}`; ctx.textAlign = 'center';
+      ['I', 'S', 'R', 'K', 'J', 'S', 'A'].forEach((d, i) => ctx.fillText(d, X(i), 135));
+    },
     check(ctx) { badge(ctx, COL.green, (c) => { c.beginPath(); c.moveTo(-22, 2); c.lineTo(-6, 18); c.lineTo(24, -16); c.stroke(); }); },
     cross(ctx) { badge(ctx, COL.red, (c) => { c.beginPath(); c.moveTo(-17, -17); c.lineTo(17, 17); c.moveTo(17, -17); c.lineTo(-17, 17); c.stroke(); }); },
     question(ctx) { badge(ctx, COL.red, (c) => { c.fillStyle = '#fff'; c.font = `900 52px ${FONT}`; c.textAlign = 'center'; c.fillText('?', 0, 19); }); },
@@ -354,7 +394,7 @@
     ctx.restore();
   }
   const TYPES = {
-    icon(ctx, it) { const f = ICONS[it.name]; if (f) f(ctx, it.flip); else console.warn('unknown icon', it.name); },
+    icon(ctx, it) { const f = ICONS[it.name]; if (f) f(ctx, it.flip, it); else console.warn('unknown icon', it.name); },
     glow(ctx, it, t) {
       const r = it.r || 260, c = it.color || 'rgba(255,210,63,0.35)';
       const g = ctx.createRadialGradient(0, 0, 0, 0, 0, r); g.addColorStop(0, c); g.addColorStop(1, 'rgba(0,0,0,0)');
@@ -371,7 +411,7 @@
     },
     text(ctx, it, t, lt) {
       const size = it.size || 80; let txt = it.text;
-      if (it.count) { const p = easeOut(lt / (it.count.dur || 1.5)); txt = (it.count.prefix || '') + Math.round(it.count.from + (it.count.to - it.count.from) * p) + (it.count.suffix || ''); }
+      if (it.count) { const p = easeOut(lt / (it.count.dur || 1.5)); { const v = Math.round(it.count.from + (it.count.to - it.count.from) * p); txt = (it.count.prefix || '') + (it.count.sep ? v.toLocaleString('en-US') : v) + (it.count.suffix || ''); } }
       ctx.font = `900 ${size}px ${FONT}`; shadow(ctx, 18, 6, 0.35);
       ctx.fillStyle = col(it.color || 'white'); ctx.fillText(txt, 0, size * 0.35); noShadow(ctx);
     },
