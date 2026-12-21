@@ -1,10 +1,10 @@
 # Cara Kurangkan Lemak Visceral (gaya animasi infografik)
 
-Panjang: ±65 saat. Suara: Shaan malay, relaxed.
+Panjang: ±61 saat. Suara: Shaan malay, relaxed.
 
 ## Caption utama
 
-Perut buncit, keras macam belon? 🎈 Itu mungkin lemak visceral, lemak yang paling bahaya 😰
+Perut makin buncit ke depan? 🤔 Itu mungkin lemak visceral, lemak yang paling bahaya 😰
 
 Lemak ni bukan bawah kulit. Dia duduk dalam perut, balut liver & usus.
 Risiko: kencing manis, darah tinggi, sakit jantung ⚠️
@@ -14,9 +14,7 @@ Lelaki → lebih 90 cm
 Wanita → lebih 80 cm
 
 ❌ Sit up hari-hari tak bakar lemak perut.
-✅ Berita baik: lemak visceral antara yang paling cepat turun!
-
-5 caranya 👇
+✅ Berita baik: lemak visceral boleh turun dengan 5 cara ni 👇
 1️⃣ Kurangkan air manis & gula 🥤
 2️⃣ Jalan laju / cardio → 150 minit seminggu 👟
 3️⃣ Angkat berat → 2–3 kali seminggu 🏋️
@@ -25,18 +23,18 @@ Wanita → lebih 80 cm
 
 Buat konsisten. Selalunya pinggang mengecil dulu sebelum berat turun banyak 📉
 
-📌 Save & share dengan orang yang perut dia "keras" 😂
+📌 Save & share dengan kawan yang nak kecilkan perut
 ➡️ Follow @shaan_fittrainer untuk fakta fitness tanpa mitos
 
 #lemakvisceral #perutbuncit #lemakperut #lilitpinggang #turunberat #fatloss #mitosfitness #fitnessmalaysia #malaysiafitness #tipsdiet #personaltrainer #shaanfittrainer
 
 ## Caption pendek
 
-Perut buncit keras = lemak visceral 🎈 Sit up tak cukup. 5 cara yang betul ada dalam video 👆 Save dulu, buat mula minggu ni 💪
+Perut makin buncit ke depan? Mungkin lemak visceral 🤔 Sit up tak cukup. 5 cara yang betul ada dalam video 👆 Save dulu, buat mula minggu ni 💪
 
 ## Teks cover (pilih satu)
 
-- PERUT KERAS MACAM BELON?
+- PERUT MAKIN BUNCIT KE DEPAN?
 - Lemak paling bahaya (bukan bawah kulit)
 - 5 CARA BUANG LEMAK VISCERAL
 
@@ -46,9 +44,9 @@ Ukuran 90 cm (lelaki) dan 80 cm (wanita) ialah panduan untuk orang Asia. Kalau a
 
 ## Hook alternatif (A/B)
 
-1. "Perut you keras bila tekan? Itu bukan lemak biasa."
+1. "Perut makin ke depan? Itu bukan lemak biasa."
 2. "Sit up 100 kali sehari pun perut tak kempis. Ini sebabnya."
-3. "Lemak ni balut liver you. Dan dia antara yang paling senang buang."
+3. "Lemak ni balut liver you. Ini 5 cara nak turunkan dia."
 
 ## Nota fakta
 
