@@ -1,0 +1,654 @@
+{
+  "audio": "audio/voice.mp3",
+  "words": "audio/words.json",
+  "handle": "@shaan_fittrainer",
+  "tail": 2.2,
+  "scenes": [
+    {
+      "bg": [
+        "#2b1d3f",
+        "#6a3a55"
+      ],
+      "titles": [
+        {
+          "text": "PROTEIN SHAKE",
+          "cue": "minum",
+          "size": 80
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 700,
+          "r": 340,
+          "cue": "minum"
+        },
+        {
+          "type": "icon",
+          "name": "shaker",
+          "x": 540,
+          "y": 700,
+          "s": 2.4,
+          "cue": "minum",
+          "float": true
+        },
+        {
+          "type": "icon",
+          "name": "question",
+          "x": 760,
+          "y": 430,
+          "s": 1.3,
+          "cue": "buah"
+        },
+        {
+          "type": "pill",
+          "text": "Rosak buah pinggang?",
+          "x": 540,
+          "y": 1110,
+          "bg": "yellow",
+          "size": 44,
+          "cue": "pinggang"
+        }
+      ]
+    },
+    {
+      "cue": "ramai",
+      "bg": [
+        "#2b1d3f",
+        "#6a3a55"
+      ],
+      "titles": [
+        {
+          "text": "Jawapan popular...",
+          "cue": "ramai",
+          "size": 64
+        },
+        {
+          "text": "DUA-DUA TAK TEPAT",
+          "cue": "dua-dua",
+          "style": "red",
+          "size": 56
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 470,
+          "r": 230,
+          "cue": "ramai"
+        },
+        {
+          "type": "icon",
+          "name": "shaker",
+          "x": 540,
+          "y": 470,
+          "s": 1.35,
+          "cue": "ramai",
+          "float": true
+        },
+        {
+          "type": "card",
+          "text": "Protein tinggi = racun",
+          "x": 540,
+          "y": 830,
+          "w": 760,
+          "cue": "protein",
+          "anim": "slide",
+          "markCue": "dua-dua",
+          "mark": "x"
+        },
+        {
+          "type": "card",
+          "text": "Nanti kena dialisis",
+          "x": 540,
+          "y": 960,
+          "w": 760,
+          "cue": "nanti",
+          "anim": "slide",
+          "markCue": "dua-dua",
+          "markDelay": 0.25,
+          "mark": "x"
+        },
+        {
+          "type": "pill",
+          "text": "untuk orang sihat",
+          "x": 540,
+          "y": 1110,
+          "bg": "white",
+          "size": 36,
+          "cue": "untuk"
+        }
+      ]
+    },
+    {
+      "cue": "whey",
+      "bg": [
+        "#14203a",
+        "#2c4466"
+      ],
+      "titles": [
+        {
+          "text": "WHEY = PROTEIN SUSU",
+          "cue": "whey",
+          "style": "yellow",
+          "size": 70
+        }
+      ],
+      "items": [
+        {
+          "type": "icon",
+          "name": "shaker",
+          "x": 760,
+          "y": 560,
+          "s": 1.25,
+          "cue": "whey"
+        },
+        {
+          "type": "icon",
+          "name": "milk",
+          "x": 330,
+          "y": 560,
+          "s": 1.5,
+          "cue": "susu",
+          "delay": -0.4
+        },
+        {
+          "type": "arrow",
+          "x": 450,
+          "y": 560,
+          "len": 150,
+          "cue": "susu"
+        },
+        {
+          "type": "icon",
+          "name": "chicken",
+          "x": 260,
+          "y": 960,
+          "s": 1.0,
+          "cue": "ayam"
+        },
+        {
+          "type": "text",
+          "text": "=",
+          "x": 405,
+          "y": 960,
+          "size": 90,
+          "color": "yellow",
+          "cue": "ayam",
+          "delay": 0.2
+        },
+        {
+          "type": "icon",
+          "name": "egg",
+          "x": 540,
+          "y": 960,
+          "s": 0.95,
+          "cue": "telur"
+        },
+        {
+          "type": "text",
+          "text": "=",
+          "x": 675,
+          "y": 960,
+          "size": 90,
+          "color": "yellow",
+          "cue": "telur",
+          "delay": 0.2
+        },
+        {
+          "type": "icon",
+          "name": "shaker",
+          "x": 820,
+          "y": 965,
+          "s": 0.85,
+          "cue": "telur",
+          "delay": 0.3
+        },
+        {
+          "type": "pill",
+          "text": "badan hadam sama je",
+          "x": 540,
+          "y": 1170,
+          "bg": "white",
+          "size": 36,
+          "cue": "hadam"
+        }
+      ]
+    },
+    {
+      "cue": "sisa",
+      "bg": [
+        "#231a45",
+        "#4a2d6b"
+      ],
+      "titles": [
+        {
+          "text": "Kerja ginjal",
+          "cue": "sisa",
+          "size": 68
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 640,
+          "r": 330,
+          "color": "rgba(242,122,147,0.35)",
+          "cue": "sisa"
+        },
+        {
+          "type": "flow",
+          "x": 540,
+          "y": 640,
+          "x1": -320,
+          "y1": -330,
+          "x2": -90,
+          "y2": -30,
+          "n": 7,
+          "r": 13,
+          "color": "#b9a2ff",
+          "cue": "sisa"
+        },
+        {
+          "type": "flow",
+          "x": 540,
+          "y": 640,
+          "x1": 320,
+          "y1": -330,
+          "x2": 90,
+          "y2": -30,
+          "n": 7,
+          "r": 13,
+          "color": "#b9a2ff",
+          "cue": "sisa",
+          "delay": 0.3
+        },
+        {
+          "type": "pill",
+          "text": "sisa protein",
+          "x": 240,
+          "y": 290,
+          "bg": "#b9a2ff",
+          "color": "ink",
+          "size": 32,
+          "cue": "sisa"
+        },
+        {
+          "type": "icon",
+          "name": "kidneys",
+          "x": 540,
+          "y": 640,
+          "s": 1.6,
+          "cue": "ditapis"
+        },
+        {
+          "type": "pill",
+          "text": "ditapis",
+          "x": 540,
+          "y": 900,
+          "bg": "white",
+          "size": 34,
+          "cue": "ditapis"
+        },
+        {
+          "type": "flow",
+          "x": 540,
+          "y": 640,
+          "x1": 0,
+          "y1": 300,
+          "x2": 0,
+          "y2": 470,
+          "n": 4,
+          "icon": "peedrop",
+          "is": 0.4,
+          "cue": "keluar"
+        },
+        {
+          "type": "pill",
+          "text": "keluar ikut air kencing",
+          "x": 540,
+          "y": 1180,
+          "bg": "yellow",
+          "size": 38,
+          "cue": "kencing"
+        }
+      ]
+    },
+    {
+      "cue": "tahun",
+      "bg": [
+        "#14203a",
+        "#2c4466"
+      ],
+      "titles": [
+        {
+          "text": "2018",
+          "cue": "tahun",
+          "style": "yellow",
+          "size": 110
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 760,
+          "r": 300,
+          "color": "rgba(79,140,255,0.3)",
+          "cue": "tahun"
+        },
+        {
+          "type": "pill",
+          "text": "Devries dkk., McMaster University",
+          "x": 540,
+          "y": 330,
+          "bg": "white",
+          "size": 30,
+          "cue": "tahun",
+          "delay": 0.8
+        },
+        {
+          "type": "stack",
+          "x": 540,
+          "y": 760,
+          "s": 1.6,
+          "n": 9,
+          "dur": 2.2,
+          "cue": "gabungkan"
+        },
+        {
+          "type": "text",
+          "text": "28",
+          "x": 540,
+          "y": 1090,
+          "size": 120,
+          "color": "yellow",
+          "cue": "puluh",
+          "count": {
+            "from": 1,
+            "to": 28,
+            "dur": 1.2
+          },
+          "delay": -0.3
+        },
+        {
+          "type": "pill",
+          "text": "kajian digabungkan",
+          "x": 540,
+          "y": 1200,
+          "bg": "white",
+          "size": 34,
+          "cue": "kajian"
+        }
+      ]
+    },
+    {
+      "cue": "jawapannya",
+      "bg": [
+        "#13302b",
+        "#2d5a46"
+      ],
+      "titles": [
+        {
+          "text": "JAWAPANNYA...",
+          "cue": "jawapannya",
+          "size": 72
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 680,
+          "r": 340,
+          "color": "rgba(46,194,126,0.35)",
+          "cue": "jawapannya"
+        },
+        {
+          "type": "icon",
+          "name": "kidneys",
+          "x": 540,
+          "y": 680,
+          "s": 1.6,
+          "cue": "protein",
+          "float": true
+        },
+        {
+          "type": "icon",
+          "name": "check",
+          "x": 800,
+          "y": 470,
+          "s": 1.6,
+          "cue": "rosakkan"
+        },
+        {
+          "type": "pill",
+          "text": "TAK ROSAK",
+          "x": 540,
+          "y": 1050,
+          "bg": "green",
+          "size": 54,
+          "cue": "rosakkan"
+        },
+        {
+          "type": "pill",
+          "text": "ginjal orang sihat",
+          "x": 540,
+          "y": 1170,
+          "bg": "white",
+          "size": 36,
+          "cue": "sihat"
+        }
+      ]
+    },
+    {
+      "cue": "tapi",
+      "bg": [
+        "#2a1a1e",
+        "#7a3a3e"
+      ],
+      "titles": [
+        {
+          "text": "Tapi ingat...",
+          "cue": "tapi",
+          "size": 68
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 700,
+          "r": 320,
+          "color": "rgba(239,62,92,0.3)",
+          "cue": "tapi"
+        },
+        {
+          "type": "pill",
+          "text": "Dah ada sakit ginjal?",
+          "x": 540,
+          "y": 360,
+          "bg": "red",
+          "size": 42,
+          "cue": "sakit"
+        },
+        {
+          "type": "icon",
+          "name": "doctor",
+          "x": 540,
+          "y": 700,
+          "s": 1.6,
+          "cue": "tanya",
+          "delay": -0.3
+        },
+        {
+          "type": "pill",
+          "text": "TANYA DOKTOR DULU",
+          "x": 540,
+          "y": 1110,
+          "bg": "white",
+          "size": 46,
+          "cue": "doktor"
+        }
+      ]
+    },
+    {
+      "cue": "jadi",
+      "bg": [
+        "#2a1a1e",
+        "#7a4434"
+      ],
+      "titles": [
+        {
+          "text": "FORMULANYA",
+          "cue": "formulanya",
+          "style": "yellow",
+          "size": 76
+        }
+      ],
+      "items": [
+        {
+          "type": "icon",
+          "name": "shaker",
+          "x": 360,
+          "y": 560,
+          "s": 1.25,
+          "cue": "formulanya",
+          "delay": 0.2
+        },
+        {
+          "type": "card",
+          "text": "Protein ikut keperluan",
+          "x": 540,
+          "y": 900,
+          "w": 780,
+          "icon": "check",
+          "cue": "protein",
+          "anim": "slide"
+        },
+        {
+          "type": "icon",
+          "name": "glass",
+          "x": 720,
+          "y": 575,
+          "s": 1.25,
+          "cue": "formulanya",
+          "delay": 0.45
+        },
+        {
+          "type": "card",
+          "text": "Minum air cukup",
+          "x": 540,
+          "y": 1030,
+          "w": 780,
+          "icon": "check",
+          "cue": "minum",
+          "anim": "slide"
+        }
+      ]
+    },
+    {
+      "cue": "shake",
+      "bg": [
+        "#2b1d3f",
+        "#6a3a55"
+      ],
+      "titles": [
+        {
+          "text": "SHAKE = MAKANAN",
+          "cue": "shake",
+          "style": "green",
+          "size": 62
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 640,
+          "r": 320,
+          "cue": "shake"
+        },
+        {
+          "type": "icon",
+          "name": "shaker",
+          "x": 540,
+          "y": 640,
+          "s": 2.1,
+          "cue": "shake",
+          "float": true
+        },
+        {
+          "type": "card",
+          "text": "Bukan ubat",
+          "x": 540,
+          "y": 1000,
+          "w": 520,
+          "icon": "x",
+          "cue": "ubat",
+          "anim": "slide"
+        },
+        {
+          "type": "card",
+          "text": "Bukan racun",
+          "x": 540,
+          "y": 1125,
+          "w": 520,
+          "icon": "x",
+          "cue": "racun",
+          "anim": "slide"
+        }
+      ]
+    },
+    {
+      "cue": "komen",
+      "bg": [
+        "#3a2347",
+        "#b0605a"
+      ],
+      "titles": [
+        {
+          "text": "KOMEN \"WHEY\"",
+          "cue": "komen",
+          "style": "yellow",
+          "size": 96
+        }
+      ],
+      "items": [
+        {
+          "type": "sunburst",
+          "x": 540,
+          "y": 700,
+          "cue": "komen"
+        },
+        {
+          "type": "icon",
+          "name": "shaker",
+          "x": 540,
+          "y": 680,
+          "s": 1.6,
+          "cue": "komen",
+          "float": true
+        },
+        {
+          "type": "pill",
+          "text": "saya DM cara pilih protein shake",
+          "x": 540,
+          "y": 360,
+          "bg": "white",
+          "size": 34,
+          "cue": "dm"
+        },
+        {
+          "type": "handle",
+          "x": 540,
+          "y": 1110,
+          "cue": "shake"
+        }
+      ]
+    }
+  ]
+}

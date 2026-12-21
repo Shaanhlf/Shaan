@@ -1,0 +1,44 @@
+---
+name: motion-reel
+description: Make a flat motion-graphics explainer reel (dark gradient scenes, cute vector icons popping in on cue, word-by-word yellow captions) voiced with Shaan's ElevenLabs voice. Use when the person asks for a reel "macam ni" from an animated infographic reference, or for an "animasi" / "motion graphic" reel instead of the whiteboard style.
+---
+
+# Motion Reel
+
+Same voice, script and caption rules as the `whiteboard-reel` skill (relaxed voice settings, flow `a12hx84RO8JIVJTKLJE6`, caption.md with DM reply). Only the look differs. The TTS result already returns word timings, so save them to `audio/words.json` as `{"words":[{text,type:"word",start,end}]}` and skip the transcription step.
+
+Setup once per session: `cd .claude/skills/motion-reel/engine && npm install --silent`.
+
+Render: `node .claude/skills/motion-reel/engine/render.js reels/<name>` (`--still 12.5` for one frame, `--serve` for preview). Output `reels/<name>/out/reel.mp4` (git-ignored).
+
+## scene.json
+
+```json
+{ "audio": "audio/voice.mp3", "words": "audio/words.json", "handle": "@shaan_fittrainer", "tail": 2.2,
+  "scenes": [ { "cue": "<first word of the scene>", "bg": ["#top", "#bottom"],
+                "titles": [ { "text": "...", "cue": "...", "style": "white|yellow|red|green", "size": 70 } ],
+                "items": [ ... ] } ] }
+```
+
+- The first scene starts at 0 and needs no cue. Each scene runs until the next one's cue word.
+- Every item cue is looked up from the scene's first word (first match wins, prefix match, punctuation ignored). If a word repeats inside a scene, cue a later unique word with a negative `delay`.
+- Captions are automatic from the words (current word yellow, unspoken words faded), at y 1420. The handle is an anti-crop watermark drifting around the lower middle (Shaan wants it there).
+- Layout: title y 190, visuals y 300–1200, captions 1420, bottom third left calm.
+
+Item types (all take `x, y, s, cue, delay`, optional `float: true`, `anim: "slide"|"fade"`, `dimCue`, `hideCue`):
+
+| type | fields |
+|---|---|
+| `icon` | `name`: shaker, kidney, kidneys, milk, chicken, egg, paper, doctor, drop, peedrop, glass, check, cross, question |
+| `glow` | `r`, `color` (rgba) soft halo behind the main icon |
+| `pill` | `text`, `bg` (white, yellow, red, green, or hex), `size` |
+| `card` | answer row: `text`, `w`, `icon` (q, check, x), `markCue` + `mark: "x"` turns it into a struck-out wrong answer |
+| `text` | big text, `size`, `color`, `count: {from, to, dur}` counts up |
+| `arrow` | `len`, `angle` |
+| `flow` | looping dots or icons: `x1,y1 → x2,y2` relative to x,y, `n`, `color` or `icon` + `is` |
+| `stack` | papers piling up (`n`, `dur`) for "N kajian" |
+| `sunburst`, `handle` | end card pieces |
+
+New icons go in `ICONS` in `engine/motion.js` (drawn around 0,0, about 200 px tall). `reels/protein-shake/scene.json` is the full example.
+
+Check stills from every scene before the full render: items missing at their word usually mean a cue that matched elsewhere.
