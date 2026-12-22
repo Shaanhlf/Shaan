@@ -25,25 +25,38 @@
           "cue": "ramai"
         },
         {
-          "type": "block",
-          "text": "OTOT",
-          "x": 320,
+          "type": "icon",
+          "name": "muscle",
+          "x": 300,
           "y": 720,
-          "w": 220,
-          "color": "#e8576b",
-          "cue": "otot",
-          "size": 52,
-          "ink": "white"
+          "s": 1.25,
+          "cue": "otot"
         },
         {
-          "type": "block",
-          "text": "FAT",
-          "x": 760,
+          "type": "icon",
+          "name": "fatlump",
+          "x": 770,
           "y": 700,
-          "w": 280,
-          "color": "yellow",
-          "cue": "fat",
-          "size": 52
+          "s": 1.5,
+          "cue": "fat"
+        },
+        {
+          "type": "pill",
+          "text": "otot",
+          "x": 300,
+          "y": 920,
+          "bg": "red",
+          "size": 36,
+          "cue": "otot"
+        },
+        {
+          "type": "pill",
+          "text": "fat",
+          "x": 770,
+          "y": 920,
+          "bg": "yellow",
+          "size": 36,
+          "cue": "fat"
         },
         {
           "type": "icon",
@@ -77,9 +90,25 @@
       "items": [
         {
           "type": "icon",
+          "name": "muscle",
+          "x": 300,
+          "y": 420,
+          "s": 0.75,
+          "cue": "otot"
+        },
+        {
+          "type": "icon",
+          "name": "fatlump",
+          "x": 780,
+          "y": 420,
+          "s": 0.85,
+          "cue": "fat"
+        },
+        {
+          "type": "icon",
           "name": "scale",
           "x": 300,
-          "y": 620,
+          "y": 700,
           "s": 1.15,
           "cue": "otot",
           "label": "1.0 KG",
@@ -89,7 +118,7 @@
           "type": "icon",
           "name": "scale",
           "x": 780,
-          "y": 620,
+          "y": 700,
           "s": 1.15,
           "cue": "fat",
           "label": "1.0 KG",
@@ -99,7 +128,7 @@
           "type": "pill",
           "text": "dua-dua satu kilo",
           "x": 540,
-          "y": 950,
+          "y": 1000,
           "bg": "yellow",
           "size": 46,
           "cue": "dua-dua"
@@ -122,44 +151,54 @@
       ],
       "items": [
         {
-          "type": "block",
-          "text": "OTOT",
-          "x": 300,
-          "y": 660,
-          "w": 220,
-          "color": "#e8576b",
-          "cue": "otot",
-          "size": 52,
-          "ink": "white",
-          "sub": "1 kg"
+          "type": "icon",
+          "name": "muscle",
+          "x": 290,
+          "y": 650,
+          "s": 1.15,
+          "cue": "otot"
+        },
+        {
+          "type": "pill",
+          "text": "1 kg otot",
+          "x": 290,
+          "y": 830,
+          "bg": "red",
+          "size": 36,
+          "cue": "otot"
         },
         {
           "type": "pill",
           "text": "lebih padat",
-          "x": 300,
-          "y": 880,
-          "bg": "white",
-          "size": 36,
+          "x": 290,
+          "y": 940,
+          "size": 34,
           "cue": "padat"
         },
         {
-          "type": "block",
-          "text": "FAT",
-          "x": 760,
+          "type": "icon",
+          "name": "fatlump",
+          "x": 770,
           "y": 640,
-          "w": 310,
-          "color": "yellow",
-          "cue": "fat",
-          "size": 52,
-          "sub": "1 kg"
+          "s": 1.55,
+          "cue": "fat"
+        },
+        {
+          "type": "pill",
+          "text": "1 kg fat",
+          "x": 770,
+          "y": 830,
+          "bg": "yellow",
+          "size": 36,
+          "cue": "fat"
         },
         {
           "type": "pill",
           "text": "±18% lebih besar",
-          "x": 760,
-          "y": 880,
+          "x": 770,
+          "y": 940,
           "bg": "yellow",
-          "size": 36,
+          "size": 34,
           "cue": "lapan"
         }
       ]
@@ -335,13 +374,11 @@
           "y": 700
         },
         {
-          "type": "block",
-          "text": "1 KG",
+          "type": "icon",
+          "name": "muscle",
           "x": 540,
-          "y": 690,
-          "w": 220,
-          "color": "yellow",
-          "size": 56,
+          "y": 700,
+          "s": 1.2,
           "float": true
         },
         {

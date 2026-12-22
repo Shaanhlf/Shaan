@@ -412,6 +412,32 @@
       ctx.fillStyle = '#c9ced9'; ctx.beginPath(); ctx.arc(0, 10, 50, 0, 7); ctx.fill(); ctx.fillStyle = '#4f8cff'; ctx.beginPath(); ctx.arc(0, 10, 32, 0, 7); ctx.fill();
       ctx.fillStyle = 'rgba(255,255,255,0.6)'; ctx.beginPath(); ctx.arc(-10, 0, 9, 0, 7); ctx.fill(); ctx.fillStyle = COL.yellow; ctx.fillRect(65, -45, 24, 14);
     },
+    muscle(ctx) {
+      // a chunk of lean muscle: deep red, smooth, with fibre lines and a thin silver sheath
+      shadow(ctx, 26, 12, 0.35);
+      ctx.fillStyle = '#b8323f'; ctx.beginPath(); ctx.moveTo(-95, -40);
+      ctx.bezierCurveTo(-80, -95, 60, -100, 100, -50); ctx.bezierCurveTo(125, -10, 115, 60, 80, 85);
+      ctx.bezierCurveTo(30, 110, -60, 105, -95, 70); ctx.bezierCurveTo(-120, 40, -115, -10, -95, -40); ctx.fill(); noShadow(ctx);
+      ctx.save(); ctx.clip();
+      ctx.fillStyle = '#d9475a'; ctx.beginPath(); ctx.ellipse(-10, -20, 95, 55, -0.15, 0, 7); ctx.fill();
+      ctx.strokeStyle = 'rgba(120,20,35,0.55)'; ctx.lineWidth = 4; ctx.lineCap = 'round';
+      for (let i = -6; i <= 6; i++) { ctx.beginPath(); ctx.moveTo(-120, i * 18 - 10); ctx.bezierCurveTo(-40, i * 18 - 30, 40, i * 18 + 10, 130, i * 18 - 15); ctx.stroke(); }
+      ctx.strokeStyle = 'rgba(255,255,255,0.35)'; ctx.lineWidth = 3;
+      for (let i = -3; i <= 3; i++) { ctx.beginPath(); ctx.moveTo(-90, i * 30 - 5); ctx.bezierCurveTo(-30, i * 30 - 22, 30, i * 30 + 8, 95, i * 30 - 12); ctx.stroke(); }
+      ctx.restore();
+      ctx.fillStyle = 'rgba(255,255,255,0.35)'; ctx.beginPath(); ctx.ellipse(-50, -50, 26, 10, -0.3, 0, 7); ctx.fill();
+    },
+    fatlump(ctx) {
+      // a lump of body fat: pale yellow, bumpy, made of many round fat cells
+      shadow(ctx, 26, 12, 0.3);
+      const B = [[-70, -40, 55], [0, -65, 58], [70, -40, 55], [-90, 20, 52], [-20, 5, 62], [55, 15, 60], [95, 40, 45], [-55, 70, 50], [15, 75, 55], [-100, -10, 40]];
+      ctx.fillStyle = '#f2cf6b'; B.forEach(([x, y, r]) => { ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); }); noShadow(ctx);
+      B.forEach(([x, y, r], i) => {
+        const g = ctx.createRadialGradient(x - r * 0.35, y - r * 0.35, 2, x, y, r); g.addColorStop(0, '#fff3c4'); g.addColorStop(1, i % 2 ? '#f0c95a' : '#e9bd48');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r * 0.92, 0, 7); ctx.fill();
+        ctx.strokeStyle = 'rgba(190,140,40,0.45)'; ctx.lineWidth = 3; ctx.stroke();
+      });
+    },
     check(ctx) { badge(ctx, COL.green, (c) => { c.beginPath(); c.moveTo(-22, 2); c.lineTo(-6, 18); c.lineTo(24, -16); c.stroke(); }); },
     cross(ctx) { badge(ctx, COL.red, (c) => { c.beginPath(); c.moveTo(-17, -17); c.lineTo(17, 17); c.moveTo(17, -17); c.lineTo(-17, 17); c.stroke(); }); },
     question(ctx) { badge(ctx, COL.red, (c) => { c.fillStyle = '#fff'; c.font = `900 52px ${FONT}`; c.textAlign = 'center'; c.fillText('?', 0, 19); }); },
