@@ -1,0 +1,356 @@
+{
+  "audio": "audio/voice.mp3",
+  "words": "audio/words.json",
+  "handle": "@shaan_fittrainer",
+  "tail": 3.2,
+  "scenes": [
+    {
+      "bg": [
+        "#2b1d3f",
+        "#6a3a55"
+      ],
+      "titles": [
+        {
+          "text": "OTOT LEBIH BERAT DARI FAT?",
+          "cue": "ramai",
+          "size": 56
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 700,
+          "r": 320,
+          "cue": "ramai"
+        },
+        {
+          "type": "block",
+          "text": "OTOT",
+          "x": 320,
+          "y": 720,
+          "w": 220,
+          "color": "#e8576b",
+          "cue": "otot",
+          "size": 52,
+          "ink": "white"
+        },
+        {
+          "type": "block",
+          "text": "FAT",
+          "x": 760,
+          "y": 700,
+          "w": 280,
+          "color": "yellow",
+          "cue": "fat",
+          "size": 52
+        },
+        {
+          "type": "icon",
+          "name": "question",
+          "x": 540,
+          "y": 470,
+          "s": 1.4,
+          "cue": "betul"
+        }
+      ]
+    },
+    {
+      "cue": "satu",
+      "bg": [
+        "#14203a",
+        "#2c4466"
+      ],
+      "titles": [
+        {
+          "text": "1 KG OTOT vs 1 KG FAT",
+          "cue": "satu",
+          "size": 62
+        },
+        {
+          "text": "SAMA BERAT",
+          "cue": "dua-dua",
+          "style": "green",
+          "size": 70
+        }
+      ],
+      "items": [
+        {
+          "type": "icon",
+          "name": "scale",
+          "x": 300,
+          "y": 620,
+          "s": 1.15,
+          "cue": "otot",
+          "label": "1.0 KG",
+          "labelColor": "green"
+        },
+        {
+          "type": "icon",
+          "name": "scale",
+          "x": 780,
+          "y": 620,
+          "s": 1.15,
+          "cue": "fat",
+          "label": "1.0 KG",
+          "labelColor": "green"
+        },
+        {
+          "type": "pill",
+          "text": "dua-dua satu kilo",
+          "x": 540,
+          "y": 950,
+          "bg": "yellow",
+          "size": 46,
+          "cue": "dua-dua"
+        }
+      ]
+    },
+    {
+      "cue": "yang",
+      "bg": [
+        "#13302b",
+        "#2d5a46"
+      ],
+      "titles": [
+        {
+          "text": "YANG BEZA: SAIZ",
+          "cue": "yang",
+          "style": "yellow",
+          "size": 76
+        }
+      ],
+      "items": [
+        {
+          "type": "block",
+          "text": "OTOT",
+          "x": 300,
+          "y": 660,
+          "w": 220,
+          "color": "#e8576b",
+          "cue": "otot",
+          "size": 52,
+          "ink": "white",
+          "sub": "1 kg"
+        },
+        {
+          "type": "pill",
+          "text": "lebih padat",
+          "x": 300,
+          "y": 880,
+          "bg": "white",
+          "size": 36,
+          "cue": "padat"
+        },
+        {
+          "type": "block",
+          "text": "FAT",
+          "x": 760,
+          "y": 640,
+          "w": 310,
+          "color": "yellow",
+          "cue": "fat",
+          "size": 52,
+          "sub": "1 kg"
+        },
+        {
+          "type": "pill",
+          "text": "±18% lebih besar",
+          "x": 760,
+          "y": 880,
+          "bg": "yellow",
+          "size": 36,
+          "cue": "lapan"
+        }
+      ]
+    },
+    {
+      "cue": "sebab",
+      "bg": [
+        "#2a1a1e",
+        "#7a4434"
+      ],
+      "titles": [
+        {
+          "text": "BERAT SAMA, NAMPAK SLIM",
+          "cue": "sebab",
+          "style": "yellow",
+          "size": 60
+        }
+      ],
+      "items": [
+        {
+          "type": "icon",
+          "name": "belly",
+          "x": 290,
+          "y": 620,
+          "s": 1.1,
+          "cue": "berat"
+        },
+        {
+          "type": "arrow",
+          "x": 450,
+          "y": 620,
+          "len": 150,
+          "cue": "nampak"
+        },
+        {
+          "type": "icon",
+          "name": "slim",
+          "x": 790,
+          "y": 620,
+          "s": 1.1,
+          "cue": "slim"
+        },
+        {
+          "type": "card",
+          "text": "Baju longgar",
+          "x": 540,
+          "y": 950,
+          "w": 640,
+          "icon": "check",
+          "cue": "baju",
+          "anim": "slide"
+        },
+        {
+          "type": "card",
+          "text": "Pinggang kecil",
+          "x": 540,
+          "y": 1070,
+          "w": 640,
+          "icon": "check",
+          "cue": "pinggang",
+          "anim": "slide"
+        },
+        {
+          "type": "pill",
+          "text": "tapi scale tak gerak",
+          "x": 540,
+          "y": 1185,
+          "bg": "red",
+          "size": 38,
+          "cue": "scale"
+        }
+      ]
+    },
+    {
+      "cue": "so",
+      "bg": [
+        "#2b1d3f",
+        "#6a3a55"
+      ],
+      "titles": [
+        {
+          "text": "JANGAN STRESS TENGOK SCALE JE",
+          "cue": "jangan",
+          "style": "red",
+          "size": 46
+        },
+        {
+          "text": "SCALE TAK TUNJUK SEMUA CERITA",
+          "cue": "tunjuk",
+          "style": "yellow",
+          "size": 50
+        }
+      ],
+      "items": [
+        {
+          "type": "icon",
+          "name": "scale",
+          "x": 540,
+          "y": 540,
+          "s": 1.15,
+          "cue": "so",
+          "label": "??"
+        },
+        {
+          "type": "icon",
+          "name": "tape",
+          "x": 250,
+          "y": 880,
+          "s": 0.75,
+          "cue": "lilit"
+        },
+        {
+          "type": "pill",
+          "text": "lilit pinggang",
+          "x": 230,
+          "y": 1040,
+          "bg": "white",
+          "size": 30,
+          "cue": "lilit"
+        },
+        {
+          "type": "icon",
+          "name": "camera",
+          "x": 540,
+          "y": 880,
+          "s": 0.8,
+          "cue": "gambar"
+        },
+        {
+          "type": "pill",
+          "text": "gambar progress",
+          "x": 540,
+          "y": 1040,
+          "bg": "white",
+          "size": 30,
+          "cue": "gambar"
+        },
+        {
+          "type": "icon",
+          "name": "shirt",
+          "x": 850,
+          "y": 880,
+          "s": 0.8,
+          "cue": "baju"
+        },
+        {
+          "type": "pill",
+          "text": "baju you",
+          "x": 850,
+          "y": 1040,
+          "bg": "white",
+          "size": 30,
+          "cue": "baju"
+        }
+      ]
+    },
+    {
+      "after": "end",
+      "bg": [
+        "#3a2347",
+        "#b0605a"
+      ],
+      "titles": [
+        {
+          "text": "Follow untuk tips lagi",
+          "size": 70
+        }
+      ],
+      "items": [
+        {
+          "type": "sunburst",
+          "x": 540,
+          "y": 700
+        },
+        {
+          "type": "block",
+          "text": "1 KG",
+          "x": 540,
+          "y": 690,
+          "w": 220,
+          "color": "yellow",
+          "size": 56,
+          "float": true
+        },
+        {
+          "type": "handle",
+          "x": 540,
+          "y": 1110,
+          "delay": 0.3
+        }
+      ]
+    }
+  ]
+}

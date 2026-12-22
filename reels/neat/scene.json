@@ -1,0 +1,458 @@
+{
+  "audio": "audio/voice.mp3",
+  "words": "audio/words.json",
+  "handle": "@shaan_fittrainer",
+  "tail": 3.2,
+  "scenes": [
+    {
+      "bg": [
+        "#2b1d3f",
+        "#6a3a55"
+      ],
+      "titles": [
+        {
+          "text": "MAKAN BANYAK, TAK GEMUK?",
+          "cue": "kawan",
+          "size": 60
+        },
+        {
+          "text": "SELALUNYA, BUKAN",
+          "cue": "bukan",
+          "style": "red",
+          "size": 62
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 680,
+          "r": 320,
+          "cue": "kawan"
+        },
+        {
+          "type": "icon",
+          "name": "slim",
+          "x": 540,
+          "y": 680,
+          "s": 1.7,
+          "cue": "kawan"
+        },
+        {
+          "type": "icon",
+          "name": "plate",
+          "x": 820,
+          "y": 500,
+          "s": 0.7,
+          "cue": "makan"
+        },
+        {
+          "type": "icon",
+          "name": "question",
+          "x": 280,
+          "y": 470,
+          "s": 1.3,
+          "cue": "gemuk"
+        },
+        {
+          "type": "pill",
+          "text": "metabolisme laju ke?",
+          "x": 540,
+          "y": 1120,
+          "bg": "white",
+          "size": 42,
+          "cue": "metabolisme"
+        }
+      ]
+    },
+    {
+      "cue": "rahsia",
+      "bg": [
+        "#14203a",
+        "#2c4466"
+      ],
+      "titles": [
+        {
+          "text": "RAHSIA DIA: NEAT",
+          "cue": "rahsia",
+          "style": "yellow",
+          "size": 80
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 620,
+          "r": 320,
+          "cue": "neat",
+          "color": "rgba(255,122,61,0.35)"
+        },
+        {
+          "type": "icon",
+          "name": "fire",
+          "x": 540,
+          "y": 620,
+          "s": 1.7,
+          "cue": "neat",
+          "float": true
+        },
+        {
+          "type": "pill",
+          "text": "kalori dibakar bila bergerak",
+          "x": 540,
+          "y": 920,
+          "bg": "yellow",
+          "size": 40,
+          "cue": "bergerak"
+        },
+        {
+          "type": "pill",
+          "text": "bukan bila bersenam",
+          "x": 540,
+          "y": 1035,
+          "bg": "white",
+          "size": 40,
+          "cue": "bersenam"
+        }
+      ]
+    },
+    {
+      "cue": "jalan",
+      "bg": [
+        "#13302b",
+        "#2d5a46"
+      ],
+      "titles": [
+        {
+          "text": "SEMUA NI KIRA",
+          "cue": "jalan",
+          "style": "green",
+          "size": 76
+        }
+      ],
+      "items": [
+        {
+          "type": "card",
+          "text": "Jalan pergi parking",
+          "x": 540,
+          "y": 520,
+          "w": 720,
+          "icon": "check",
+          "cue": "parking",
+          "anim": "slide"
+        },
+        {
+          "type": "card",
+          "text": "Naik tangga",
+          "x": 540,
+          "y": 650,
+          "w": 720,
+          "icon": "check",
+          "cue": "tangga",
+          "anim": "slide"
+        },
+        {
+          "type": "card",
+          "text": "Kemas rumah",
+          "x": 540,
+          "y": 780,
+          "w": 720,
+          "icon": "check",
+          "cue": "kemas",
+          "anim": "slide"
+        },
+        {
+          "type": "card",
+          "text": "Goyang kaki pun kira",
+          "x": 540,
+          "y": 910,
+          "w": 720,
+          "icon": "check",
+          "cue": "goyang",
+          "anim": "slide"
+        },
+        {
+          "type": "icon",
+          "name": "shoe",
+          "x": 540,
+          "y": 1110,
+          "s": 0.8,
+          "cue": "kira"
+        }
+      ]
+    },
+    {
+      "cue": "kajian",
+      "bg": [
+        "#14203a",
+        "#2c4466"
+      ],
+      "titles": [
+        {
+          "text": "KAJIAN TUNJUK",
+          "cue": "kajian",
+          "size": 72
+        }
+      ],
+      "items": [
+        {
+          "type": "icon",
+          "name": "slim",
+          "x": 300,
+          "y": 600,
+          "s": 1.0,
+          "cue": "beza"
+        },
+        {
+          "type": "icon",
+          "name": "belly",
+          "x": 780,
+          "y": 600,
+          "s": 1.0,
+          "cue": "antara"
+        },
+        {
+          "type": "text",
+          "text": "2,000",
+          "x": 540,
+          "y": 930,
+          "size": 140,
+          "color": "yellow",
+          "cue": "sampai",
+          "count": {
+            "from": 0,
+            "to": 2000,
+            "dur": 1.0,
+            "sep": true
+          }
+        },
+        {
+          "type": "pill",
+          "text": "kalori sehari beza NEAT",
+          "x": 540,
+          "y": 1080,
+          "bg": "white",
+          "size": 40,
+          "cue": "kalori"
+        }
+      ]
+    },
+    {
+      "cue": "duduk",
+      "bg": [
+        "#2a1a1e",
+        "#7a3a3e"
+      ],
+      "titles": [
+        {
+          "text": "DUDUK JE vs AKTIF",
+          "cue": "duduk",
+          "style": "yellow",
+          "size": 72
+        }
+      ],
+      "items": [
+        {
+          "type": "icon",
+          "name": "laptop",
+          "x": 290,
+          "y": 640,
+          "s": 1.0,
+          "cue": "laptop"
+        },
+        {
+          "type": "pill",
+          "text": "bakar sikit",
+          "x": 290,
+          "y": 860,
+          "bg": "red",
+          "size": 40,
+          "cue": "bakar"
+        },
+        {
+          "type": "icon",
+          "name": "shoe",
+          "x": 790,
+          "y": 640,
+          "s": 1.1,
+          "cue": "aktif",
+          "anim": "slide"
+        },
+        {
+          "type": "pill",
+          "text": "bakar lebih",
+          "x": 790,
+          "y": 860,
+          "bg": "green",
+          "size": 40,
+          "cue": "aktif",
+          "delay": 0.3
+        }
+      ]
+    },
+    {
+      "cue": "so",
+      "bg": [
+        "#2b1d3f",
+        "#6a3a55"
+      ],
+      "titles": [
+        {
+          "text": "NAK BOOST NEAT?",
+          "cue": "so",
+          "style": "yellow",
+          "size": 76
+        }
+      ],
+      "items": [
+        {
+          "type": "icon",
+          "name": "shoe",
+          "x": 290,
+          "y": 520,
+          "s": 0.85,
+          "cue": "target"
+        },
+        {
+          "type": "pill",
+          "text": "8,000 langkah sehari",
+          "x": 290,
+          "y": 680,
+          "bg": "white",
+          "size": 30,
+          "cue": "langkah"
+        },
+        {
+          "type": "icon",
+          "name": "stairs",
+          "x": 790,
+          "y": 520,
+          "s": 0.85,
+          "cue": "naik"
+        },
+        {
+          "type": "pill",
+          "text": "naik tangga",
+          "x": 790,
+          "y": 680,
+          "bg": "white",
+          "size": 30,
+          "cue": "tangga"
+        },
+        {
+          "type": "icon",
+          "name": "phone",
+          "x": 290,
+          "y": 880,
+          "s": 0.85,
+          "cue": "jalan"
+        },
+        {
+          "type": "pill",
+          "text": "jalan masa call",
+          "x": 290,
+          "y": 1040,
+          "bg": "white",
+          "size": 30,
+          "cue": "call"
+        },
+        {
+          "type": "icon",
+          "name": "clock",
+          "x": 790,
+          "y": 880,
+          "s": 0.85,
+          "cue": "berdiri"
+        },
+        {
+          "type": "pill",
+          "text": "berdiri tiap 1 jam",
+          "x": 790,
+          "y": 1040,
+          "bg": "white",
+          "size": 30,
+          "cue": "setiap"
+        }
+      ]
+    },
+    {
+      "cue": "benda",
+      "bg": [
+        "#13302b",
+        "#2d5a46"
+      ],
+      "titles": [
+        {
+          "text": "BENDA KECIL, EFFECT BESAR",
+          "cue": "benda",
+          "style": "green",
+          "size": 56
+        }
+      ],
+      "items": [
+        {
+          "type": "glow",
+          "x": 540,
+          "y": 660,
+          "r": 320,
+          "cue": "benda",
+          "color": "rgba(255,122,61,0.35)"
+        },
+        {
+          "type": "icon",
+          "name": "fire",
+          "x": 540,
+          "y": 660,
+          "s": 1.9,
+          "cue": "benda",
+          "float": true
+        },
+        {
+          "type": "pill",
+          "text": "buat hari-hari",
+          "x": 540,
+          "y": 1040,
+          "bg": "yellow",
+          "size": 46,
+          "cue": "hari-hari"
+        }
+      ]
+    },
+    {
+      "after": "end",
+      "bg": [
+        "#3a2347",
+        "#b0605a"
+      ],
+      "titles": [
+        {
+          "text": "Follow untuk tips lagi",
+          "size": 70
+        }
+      ],
+      "items": [
+        {
+          "type": "sunburst",
+          "x": 540,
+          "y": 700
+        },
+        {
+          "type": "icon",
+          "name": "shoe",
+          "x": 540,
+          "y": 700,
+          "s": 1.3,
+          "cue": null,
+          "float": true
+        },
+        {
+          "type": "handle",
+          "x": 540,
+          "y": 1110,
+          "delay": 0.3
+        }
+      ]
+    }
+  ]
+}
