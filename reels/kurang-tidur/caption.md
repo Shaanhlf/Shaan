@@ -19,7 +19,7 @@ Kajian tunjuk, orang yang kurang tidur makan lebih kurang 385 kcal extra esoknya
 4️⃣ No kopi lepas pukul 3 petang
 5️⃣ Bilik gelap & sejuk
 
-Nak sleep routine checklist yang simple? Comment "TIDUR", saya send kat you 💌
+Nak tahu lebih lanjut pasal program coaching turun berat badan saya? Comment "MEAL PLAN", saya send kat you 💌
 
 #tidur #fatloss #turunberat #dietmalaysia #sleep #healthylifestyle #shaanfittrainer
 ```
@@ -32,7 +32,7 @@ KURANG TIDUR = GEMUK?
 
 ## Pinned comment
 ```
-Comment "TIDUR" untuk free sleep routine checklist 😴 Saya send terus dalam DM.
+Nak turun berat dengan coach? Comment "MEAL PLAN", saya send info program terus dalam DM 💌
 ```
 
 ## Hook A/B
@@ -41,21 +41,20 @@ A: Tidur 5 jam je, tapi esok lapar gila?
 B: Diet dah betul, tapi berat tak turun? Cuba check tidur you.
 ```
 
-## DM reply (untuk yang comment TIDUR)
+## DM reply (untuk yang comment MEAL PLAN)
 ```
-Hi! Ni sleep routine checklist yang simple 😴
+Hi! Terima kasih comment 😊
 
-🌙 Tetapkan waktu tidur & bangun sama setiap hari (weekend pun).
-🌙 Target 7-9 jam tidur.
-☕ Kopi / teh / energy drink stop lepas pukul 3 petang.
-🍽️ Makan malam habis 2-3 jam sebelum tidur.
-📱 Off phone & laptop 30 minit sebelum tidur. Ganti dengan baca buku / stretching.
-💡 Malapkan lampu 1 jam sebelum tidur.
-❄️ Bilik gelap, sejuk (lebih kurang 24-26°C), senyap.
-☀️ Pagi, kena cahaya matahari 10 minit.
-🚶 Jalan kaki siang hari, senang tidur malam.
+Ni sample meal plan simple untuk turun berat:
+🍳 Pagi: 2 telur + roti wholemeal + kopi O kurang gula
+🍗 Tengah hari: nasi suku pinggan + ayam/ikan + sayur separuh pinggan
+🍎 Snek: buah atau yogurt
+🐟 Malam: protein + sayur, nasi sikit atau skip
+💧 Air 2-3 liter, tidur 7-9 jam
 
-Nak saya tengokkan routine & plan makan you? Reply "NAK" 😊
+Dalam program coaching saya, you dapat meal plan ikut berat, kerja & makanan kegemaran you, plus saya check progress setiap minggu.
+
+Nak saya terangkan pakej & cara join? Reply "NAK" 😊
 ```
 
 ## Fact notes
