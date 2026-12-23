@@ -62,3 +62,7 @@ Every topic: detailed and informative, more animation, a cartoon character in mo
 - `thought`: white thought bubble with `icon` (+`is` scale) and/or `text`; `w`, `h`, `tail` left|right.
 - New icons: chocolate, donut, calendar (`mark`: list of dot indexes 0..19 to colour), coffee, bed, brain, hormone (`color`).
 - Keep items clear of y 1220-1320 where the watermark drifts, and of the captions at y 1420.
+- More items: `cubes` (sugar cubes popping one by one: `n`, `cols`, `size`, `dur`; cubes past `limit` turn red at `markCue`), `line` (line chart drawn left to right: `pts` [[x,y]...] relative, `w`, `h`, `dur`, `xlabel`, `ylabel`, `color`; overlay two for "weight vs fat").
+- More icons: tehtarik, boba, spoon, nasilemak, lemon, oil.
+- Cue trap: a scene cue is searched forward from the previous scene's start, so a common word ("nak", "kalau", "tiga") can match too early and skip a scene. Pick a word that only appears once, then use `lead` / negative `delay` to start earlier. Item cues are searched from the scene's first word, so a cue word spoken before the scene start never fires.
+- Default CTA now (Shaan, 23 Dec): "Nak tahu lebih lanjut pasal program coaching turun berat badan saya? Comment meal plan, saya send kat you." End card title COMMENT "MEAL PLAN", subline "info program coaching, terus dalam DM".

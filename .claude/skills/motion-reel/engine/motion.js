@@ -494,6 +494,51 @@
       hex(-40, 0); hex(32, -42); hex(32, 42); noShadow(ctx);
       ctx.fillStyle = '#fff'; [[-110, 0], [100, -80], [100, 80]].forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x, y, 14, 0, 7); ctx.fill(); });
     },
+    tehtarik(ctx) {
+      shadow(ctx, 20, 8, 0.3);
+      ctx.fillStyle = 'rgba(255,255,255,0.35)'; ctx.beginPath(); ctx.moveTo(-80, -130); ctx.lineTo(80, -130); ctx.lineTo(62, 130); ctx.lineTo(-62, 130); ctx.closePath(); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = '#c98a4b'; ctx.beginPath(); ctx.moveTo(-74, -70); ctx.lineTo(74, -70); ctx.lineTo(62, 125); ctx.lineTo(-62, 125); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#f5e2c4'; ctx.beginPath(); ctx.moveTo(-78, -112); ctx.lineTo(78, -112); ctx.lineTo(75, -70); ctx.lineTo(-75, -70); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#fff4e2'; [[-50, -112], [-15, -118], [25, -114], [58, -110]].forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x, y, 18, 0, 7); ctx.fill(); });
+      ctx.fillStyle = 'rgba(255,255,255,0.35)'; rr(ctx, -60, -60, 16, 160, 8); ctx.fill();
+    },
+    boba(ctx) {
+      ctx.fillStyle = '#ff7aa8'; rr(ctx, 10, -230, 22, 120, 10); ctx.fill();
+      shadow(ctx, 20, 8, 0.3); ctx.fillStyle = '#f2f2f7'; ctx.beginPath(); ctx.ellipse(0, -128, 92, 26, 0, 0, 7); ctx.fill();
+      ctx.fillStyle = 'rgba(255,255,255,0.4)'; ctx.beginPath(); ctx.moveTo(-86, -120); ctx.lineTo(86, -120); ctx.lineTo(66, 140); ctx.lineTo(-66, 140); ctx.closePath(); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = '#d9a47a'; ctx.beginPath(); ctx.moveTo(-82, -95); ctx.lineTo(82, -95); ctx.lineTo(66, 136); ctx.lineTo(-66, 136); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#3a2418'; for (let i = 0; i < 14; i++) { const x = -52 + (i % 5) * 26 + (Math.floor(i / 5) % 2) * 12, y = 118 - Math.floor(i / 5) * 24; ctx.beginPath(); ctx.arc(x, y, 12, 0, 7); ctx.fill(); }
+      ctx.fillStyle = '#7c5cd6'; rr(ctx, -70, -40, 140, 50, 12); ctx.fill(); ctx.fillStyle = '#fff'; ctx.font = `900 28px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('BOBA', 0, -14);
+    },
+    spoon(ctx, _f, it = {}) {
+      // teaspoon heaped with sugar
+      ctx.rotate(-0.5); shadow(ctx, 14, 6, 0.3);
+      ctx.fillStyle = '#c9d1e0'; rr(ctx, 30, -10, 170, 20, 10); ctx.fill();
+      ctx.beginPath(); ctx.ellipse(-20, 0, 60, 40, 0, 0, 7); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.ellipse(-20, -10, 54, 30, 0, Math.PI, 0); ctx.fill();
+      ctx.fillStyle = '#e8ecf3'; for (let i = 0; i < 9; i++) { ctx.fillRect(-60 + i * 10, -22 - (i % 3) * 6, 7, 7); }
+    },
+    nasilemak(ctx) {
+      shadow(ctx, 22, 8, 0.3); ctx.fillStyle = '#3f9b48'; ctx.beginPath(); ctx.ellipse(0, 20, 190, 110, 0, 0, 7); ctx.fill(); noShadow(ctx);
+      ctx.strokeStyle = '#2e7a37'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(-170, 20); ctx.lineTo(170, 20); ctx.stroke();
+      ctx.fillStyle = '#fbfaf4'; ctx.beginPath(); ctx.arc(-30, 0, 80, Math.PI, 0); ctx.lineTo(50, 30); ctx.lineTo(-110, 30); ctx.fill();
+      ctx.fillStyle = '#c4361e'; ctx.beginPath(); ctx.ellipse(80, -10, 50, 30, 0, 0, 7); ctx.fill();
+      ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.ellipse(70, 55, 40, 26, 0, 0, 7); ctx.fill(); ctx.fillStyle = '#ffc53d'; ctx.beginPath(); ctx.arc(70, 55, 14, 0, 7); ctx.fill();
+      ctx.fillStyle = '#d9a35c'; [[-110, 60], [-90, 70], [-70, 62], [-100, 80]].forEach(([x, y]) => { ctx.beginPath(); ctx.ellipse(x, y, 10, 7, 0.4, 0, 7); ctx.fill(); });
+      ctx.fillStyle = '#9fd36a'; [[-20, 70], [10, 75]].forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x, y, 16, 0, 7); ctx.fill(); });
+    },
+    oil(ctx) {
+      shadow(ctx, 18, 6, 0.3); ctx.fillStyle = 'rgba(255,214,80,0.85)';
+      ctx.beginPath(); ctx.moveTo(-30, -150); ctx.lineTo(30, -150); ctx.lineTo(30, -90); ctx.quadraticCurveTo(80, -60, 80, 0); ctx.lineTo(80, 130); ctx.quadraticCurveTo(80, 150, 60, 150); ctx.lineTo(-60, 150); ctx.quadraticCurveTo(-80, 150, -80, 130); ctx.lineTo(-80, 0); ctx.quadraticCurveTo(-80, -60, -30, -90); ctx.closePath(); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = '#2ec27e'; rr(ctx, -36, -190, 72, 44, 10); ctx.fill();
+      ctx.fillStyle = '#fff'; rr(ctx, -62, 10, 124, 80, 14); ctx.fill(); ctx.fillStyle = '#c98a1a'; ctx.font = `900 34px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('OIL', 0, 52);
+      ctx.fillStyle = 'rgba(255,255,255,0.4)'; rr(ctx, -64, -20, 14, 140, 7); ctx.fill();
+    },
+    lemon(ctx) {
+      shadow(ctx, 18, 6, 0.3); ctx.fillStyle = '#ffd23f'; ctx.beginPath(); ctx.arc(0, 0, 90, 0, 7); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = '#fff6c9'; ctx.beginPath(); ctx.arc(0, 0, 74, 0, 7); ctx.fill();
+      ctx.fillStyle = '#ffe36b'; for (let i = 0; i < 8; i++) { ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, 66, i * Math.PI / 4 + 0.08, (i + 1) * Math.PI / 4 - 0.08); ctx.closePath(); ctx.fill(); }
+    },
     check(ctx) { badge(ctx, COL.green, (c) => { c.beginPath(); c.moveTo(-22, 2); c.lineTo(-6, 18); c.lineTo(24, -16); c.stroke(); }); },
     cross(ctx) { badge(ctx, COL.red, (c) => { c.beginPath(); c.moveTo(-17, -17); c.lineTo(17, 17); c.moveTo(17, -17); c.lineTo(-17, 17); c.stroke(); }); },
     question(ctx) { badge(ctx, COL.red, (c) => { c.fillStyle = '#fff'; c.font = `900 52px ${FONT}`; c.textAlign = 'center'; c.fillText('?', 0, 19); }); },
@@ -736,6 +781,35 @@
       ctx.textBaseline = 'middle';
       if (it.label) { ctx.textAlign = 'left'; ctx.fillStyle = '#fff'; ctx.font = `900 ${it.size || 38}px ${FONT}`; ctx.fillText(it.label, -w / 2, -h / 2 - 34); }
       if (it.value) { ctx.textAlign = 'right'; ctx.fillStyle = c; ctx.font = `900 ${it.size || 38}px ${FONT}`; ctx.fillText(it.value, w / 2, -h / 2 - 34); }
+    },
+    line(ctx, it, t, lt) {
+      // a line chart drawn left to right: pts [[x, y], ...] relative to the item, axis box w x h
+      const w = it.w || 800, h = it.h || 400, pts = it.pts || [], p = easeOut(lt / (it.dur || 2));
+      ctx.strokeStyle = 'rgba(255,255,255,0.25)'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(-w / 2, -h / 2); ctx.lineTo(-w / 2, h / 2); ctx.lineTo(w / 2, h / 2); ctx.stroke();
+      if (it.xlabel) { ctx.fillStyle = 'rgba(255,255,255,0.6)'; ctx.font = `800 28px ${FONT}`; ctx.textAlign = 'right'; ctx.fillText(it.xlabel, w / 2, h / 2 + 40); }
+      if (it.ylabel) { ctx.fillStyle = 'rgba(255,255,255,0.6)'; ctx.font = `800 28px ${FONT}`; ctx.textAlign = 'left'; ctx.fillText(it.ylabel, -w / 2 + 12, -h / 2 + 4); }
+      const n = pts.length - 1; if (n < 1) return; const upto = p * n;
+      ctx.strokeStyle = col(it.color || 'yellow'); ctx.lineWidth = 12; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; shadow(ctx, 12, 4, 0.3);
+      ctx.beginPath(); ctx.moveTo(pts[0][0], pts[0][1]); let last = pts[0];
+      for (let i = 1; i <= n; i++) { if (i - 1 >= upto) break; const k = Math.min(1, upto - (i - 1)); const x = lerp(pts[i - 1][0], pts[i][0], k), y = lerp(pts[i - 1][1], pts[i][1], k); ctx.lineTo(x, y); last = [x, y]; }
+      ctx.stroke(); noShadow(ctx);
+      ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(last[0], last[1], 14, 0, 7); ctx.fill();
+    },
+    cubes(ctx, it, t, lt) {
+      // sugar cubes popping in one by one: it.n, it.cols, it.size, it.dur; cubes past it.limit turn red at markCue
+      const n = it.n || 6, cols = it.cols || 6, sz = it.size || 48, gap = sz * 0.28, dur = it.dur || 1.5;
+      const rows = Math.ceil(n / cols), W2 = cols * sz + (cols - 1) * gap, H2 = rows * sz + (rows - 1) * gap;
+      const red = it.limit != null && it.markT != null && t >= it.markT ? easeOut((t - it.markT) / 0.4) : 0;
+      for (let i = 0; i < n; i++) {
+        const ti = (i / n) * dur, k = (lt - ti) / 0.25; if (k <= 0) continue;
+        const sc = 0.4 + 0.6 * easeBack(Math.min(1, k));
+        const x = -W2 / 2 + (i % cols) * (sz + gap) + sz / 2, y = -H2 / 2 + Math.floor(i / cols) * (sz + gap) + sz / 2;
+        ctx.save(); ctx.translate(x, y); ctx.scale(sc, sc);
+        const over = it.limit != null && i >= it.limit;
+        shadow(ctx, 8, 3, 0.25); ctx.fillStyle = over && red ? `rgba(239,62,92,${0.25 + 0.75 * red})` : '#ffffff'; rr(ctx, -sz / 2, -sz / 2, sz, sz, sz * 0.18); ctx.fill(); noShadow(ctx);
+        if (!(over && red > 0.5)) { ctx.fillStyle = 'rgba(29,35,64,0.12)'; rr(ctx, -sz / 2, sz * 0.12, sz, sz * 0.38, sz * 0.15); ctx.fill(); }
+        ctx.restore();
+      }
     },
     num(ctx, it) {
       shadow(ctx, 16, 6, 0.3); ctx.fillStyle = col(it.bg || 'yellow'); ctx.beginPath(); ctx.arc(0, 0, it.r || 56, 0, 7); ctx.fill(); noShadow(ctx);
