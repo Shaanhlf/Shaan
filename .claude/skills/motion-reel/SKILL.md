@@ -5,7 +5,7 @@ description: Make a flat motion-graphics explainer reel (dark gradient scenes, c
 
 # Motion Reel
 
-**Language (Shaan's choice):** write the script and screen text in relaxed rojak, Malay mixed with everyday English ("Relax. Itu bukan fat.", "First, water.", "jangan judge progress you"), not formal Bahasa baku. Keep it easy to follow. No "Komen X, saya DM" call to action unless Shaan asks; end on the `after: "end"` handle card ("Follow untuk tips lagi"). Use "liver" rather than "hati" for the organ.
+**Language (Shaan's choice):** write the script and screen text in relaxed rojak, Malay mixed with everyday English ("Relax. Itu bukan fat.", "First, water.", "jangan judge progress you"), not formal Bahasa baku. Keep it easy to follow. Default ending: no DM call to action. When Shaan asks for one (e.g. "Comment MEAL PLAN" for a free meal plan), say it in rojak, show it on a CTA scene and the end card, and write the DM reply in caption.md. Otherwise end on the `after: "end"` handle card ("Follow untuk tips lagi"). Use "liver" rather than "hati" for the organ.
 
 Same voice, script and caption rules as the `whiteboard-reel` skill (relaxed voice settings, flow `a12hx84RO8JIVJTKLJE6`, caption.md with DM reply). Only the look differs. The TTS result already returns word timings, so save them to `audio/words.json` as `{"words":[{text,type:"word",start,end}]}` and skip the transcription step.
 
@@ -34,6 +34,8 @@ Item types (all take `x, y, s, cue, delay`, optional `float: true`, `anim: "slid
 |---|---|
 | `icon` | `name`: shaker, kidney, kidneys, milk, chicken, egg, paper, doctor, drop, peedrop, glass, check, cross, question, belly, slim, organs, fatblobs, heart, tape, soda, shoe, dumbbell, plate, moon, situp, scale (`label`, `labelColor`), rice, salt, chart |
 | `num` | numbered badge: `text`, `r`, `bg` |
+| `bar` | progress bar: `w`, `label`, `value`, `fill` (0..1), optional `fill2` for a range, `color`, `dur` |
+| `block` | soft cube: `w`, `color`, `text`, `sub`, `ink` |
 | `glow` | `r`, `color` (rgba) soft halo behind the main icon |
 | `pill` | `text`, `bg` (white, yellow, red, green, or hex), `size` |
 | `card` | answer row: `text`, `w`, `icon` (q, check, x), `markCue` + `mark: "x"` turns it into a struck-out wrong answer |

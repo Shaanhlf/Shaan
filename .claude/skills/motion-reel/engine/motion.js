@@ -544,6 +544,20 @@
       textFit(ctx, it.text || '', w - 30, it.size || 48); ctx.fillText(it.text || '', 0, it.sub ? -10 : 6);
       if (it.sub) { ctx.font = `800 ${Math.round((it.size || 48) * 0.55)}px ${FONT}`; ctx.fillText(it.sub, 0, 38); }
     },
+    bar(ctx, it, t, lt) {
+      // horizontal bar that fills from 0 to it.fill (0..1), optionally range it.fill2; label on the left, value text on the right
+      const w = it.w || 560, h = it.h || 56, p = easeOut(lt / (it.dur || 1.0));
+      ctx.fillStyle = 'rgba(255,255,255,0.12)'; rr(ctx, -w / 2, -h / 2, w, h, h / 2); ctx.fill();
+      const c = col(it.color || 'yellow');
+      if (it.fill2 != null) {
+        const a = -w / 2 + w * it.fill, b = -w / 2 + w * (it.fill + (it.fill2 - it.fill) * p);
+        ctx.fillStyle = c; rr(ctx, -w / 2, -h / 2, Math.max(h, w * it.fill), h, h / 2); ctx.fill();
+        ctx.globalAlpha *= 0.8; rr(ctx, a - h / 2, -h / 2, Math.max(h, b - a + h / 2), h, h / 2); ctx.fill(); ctx.globalAlpha /= 0.8;
+      } else { ctx.fillStyle = c; rr(ctx, -w / 2, -h / 2, Math.max(h, w * it.fill * p), h, h / 2); ctx.fill(); }
+      ctx.textBaseline = 'middle';
+      if (it.label) { ctx.textAlign = 'left'; ctx.fillStyle = '#fff'; ctx.font = `900 ${it.size || 38}px ${FONT}`; ctx.fillText(it.label, -w / 2, -h / 2 - 34); }
+      if (it.value) { ctx.textAlign = 'right'; ctx.fillStyle = c; ctx.font = `900 ${it.size || 38}px ${FONT}`; ctx.fillText(it.value, w / 2, -h / 2 - 34); }
+    },
     num(ctx, it) {
       shadow(ctx, 16, 6, 0.3); ctx.fillStyle = col(it.bg || 'yellow'); ctx.beginPath(); ctx.arc(0, 0, it.r || 56, 0, 7); ctx.fill(); noShadow(ctx);
       ctx.fillStyle = COL.ink; ctx.font = `900 ${(it.r || 56) * 1.15}px ${FONT}`; ctx.textBaseline = 'middle'; ctx.fillText(it.text, 0, 4);
