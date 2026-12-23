@@ -1,0 +1,775 @@
+{
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "tail": 3.4,
+ "progress": true,
+ "zoom": 0.035,
+ "scenes": [
+  {
+   "bg": [
+    "#0f1530",
+    "#2a2f6a"
+   ],
+   "titles": [
+    {
+     "text": "TIDUR 5 JAM JE?",
+     "cue": "tidur",
+     "size": 76
+    },
+    {
+     "text": "ESOK LAPAR GILA?",
+     "cue": "lapar",
+     "style": "red",
+     "size": 72
+    },
+    {
+     "text": "BUKAN KEBETULAN",
+     "cue": "kebetulan",
+     "style": "yellow",
+     "size": 72
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 380,
+     "y": 820,
+     "r": 320,
+     "cue": "tidur",
+     "color": "rgba(124,92,214,0.4)"
+    },
+    {
+     "type": "person",
+     "gender": "man",
+     "x": 380,
+     "y": 880,
+     "s": 1.25,
+     "cue": "tidur",
+     "expr": "sleepy",
+     "exprs": [
+      {
+       "cue": "lapar",
+       "expr": "shock"
+      }
+     ],
+     "poses": [
+      {
+       "cue": "lapar",
+       "pose": "belly"
+      }
+     ],
+     "shakeCue": "gila"
+    },
+    {
+     "type": "icon",
+     "name": "moon",
+     "x": 830,
+     "y": 440,
+     "s": 0.75,
+     "cue": "tidur",
+     "float": true
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "x": 830,
+     "y": 760,
+     "s": 0.75,
+     "cue": "lima",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "5 jam",
+     "x": 830,
+     "y": 930,
+     "cue": "jam",
+     "size": 46,
+     "bg": "red",
+     "burst": true
+    },
+    {
+     "type": "thought",
+     "x": 760,
+     "y": 1090,
+     "w": 250,
+     "h": 190,
+     "icon": "donut",
+     "is": 0.6,
+     "tail": "left",
+     "cue": "lapar",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "bila",
+   "bg": [
+    "#2b1d3f",
+    "#6a3a55"
+   ],
+   "titles": [
+    {
+     "text": "2 HORMON LAPAR JADI KACAU",
+     "cue": "bila",
+     "size": 58,
+     "style": "yellow"
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 700,
+     "r": 330,
+     "cue": "bila"
+    },
+    {
+     "type": "icon",
+     "name": "brain",
+     "x": 540,
+     "y": 700,
+     "s": 1.2,
+     "cue": "kurang",
+     "pulse": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "hormone",
+     "x": 250,
+     "y": 520,
+     "s": 0.7,
+     "cue": "dua",
+     "color": "red",
+     "float": true,
+     "shakeCue": "kacau"
+    },
+    {
+     "type": "icon",
+     "name": "hormone",
+     "x": 830,
+     "y": 520,
+     "s": 0.7,
+     "cue": "dua",
+     "delay": 0.2,
+     "color": "green",
+     "float": true,
+     "shakeCue": "kacau"
+    },
+    {
+     "type": "pill",
+     "text": "kurang tidur",
+     "x": 540,
+     "y": 1000,
+     "cue": "tidur",
+     "size": 44,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "cue": "ghrelin",
+   "bg": [
+    "#14203a",
+    "#2c4466"
+   ],
+   "titles": [
+    {
+     "text": "GHRELIN VS LEPTIN",
+     "cue": "ghrelin",
+     "size": 72
+    }
+   ],
+   "items": [
+    {
+     "type": "block",
+     "x": 280,
+     "y": 560,
+     "w": 380,
+     "color": "red",
+     "text": "GHRELIN",
+     "sub": "signal lapar",
+     "size": 56,
+     "ink": "white",
+     "cue": "ghrelin",
+     "burst": true
+    },
+    {
+     "type": "arrow",
+     "x": 280,
+     "y": 1110,
+     "len": 160,
+     "angle": -1.5708,
+     "color": "red",
+     "cue": "naik"
+    },
+    {
+     "type": "pill",
+     "text": "NAIK",
+     "x": 280,
+     "y": 850,
+     "cue": "naik",
+     "size": 52,
+     "bg": "red",
+     "burst": true
+    },
+    {
+     "type": "block",
+     "x": 800,
+     "y": 560,
+     "w": 380,
+     "color": "green",
+     "text": "LEPTIN",
+     "sub": "signal kenyang",
+     "size": 56,
+     "ink": "white",
+     "cue": "leptin",
+     "burst": true
+    },
+    {
+     "type": "arrow",
+     "x": 800,
+     "y": 930,
+     "len": 160,
+     "angle": 1.5708,
+     "color": "green",
+     "cue": "turun"
+    },
+    {
+     "type": "pill",
+     "text": "TURUN",
+     "x": 800,
+     "y": 850,
+     "cue": "turun",
+     "size": 52,
+     "bg": "green",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "jadi",
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "LAPAR LEBIH, LAMBAT KENYANG",
+     "cue": "jadi",
+     "size": 56
+    },
+    {
+     "text": "OTAK CRAVING",
+     "cue": "otak",
+     "style": "red",
+     "size": 72
+    }
+   ],
+   "items": [
+    {
+     "type": "bar",
+     "x": 540,
+     "y": 420,
+     "w": 860,
+     "h": 56,
+     "label": "Rasa lapar",
+     "value": "tinggi",
+     "fill": 0.9,
+     "color": "red",
+     "cue": "lapar"
+    },
+    {
+     "type": "bar",
+     "x": 540,
+     "y": 580,
+     "w": 860,
+     "h": 56,
+     "label": "Rasa kenyang",
+     "value": "lambat",
+     "fill": 0.3,
+     "color": "green",
+     "cue": "kenyang",
+     "dur": 1.8
+    },
+    {
+     "type": "glow",
+     "x": 300,
+     "y": 900,
+     "r": 260,
+     "cue": "jadi"
+    },
+    {
+     "type": "person",
+     "gender": "man",
+     "x": 300,
+     "y": 960,
+     "s": 1.0,
+     "cue": "jadi",
+     "expr": "worried",
+     "pose": "belly",
+     "exprs": [
+      {
+       "cue": "otak",
+       "expr": "yum"
+      }
+     ],
+     "poses": [
+      {
+       "cue": "otak",
+       "pose": "hold"
+      }
+     ]
+    },
+    {
+     "type": "thought",
+     "x": 760,
+     "y": 850,
+     "w": 300,
+     "h": 220,
+     "icon": "donut",
+     "is": 0.6,
+     "tail": "left",
+     "cue": "manis",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "chicken",
+     "x": 760,
+     "y": 1100,
+     "s": 0.6,
+     "cue": "berminyak",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "manis & berminyak",
+     "x": 760,
+     "y": 1210,
+     "cue": "berminyak",
+     "delay": 0.2,
+     "size": 34,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "cue": "kajian",
+   "bg": [
+    "#14203a",
+    "#2c4466"
+   ],
+   "titles": [
+    {
+     "text": "KAJIAN TUNJUK",
+     "cue": "kajian",
+     "size": 72
+    },
+    {
+     "text": "SEMINGGU = HAMPIR 2,700",
+     "cue": "seminggu",
+     "style": "red",
+     "size": 60
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "+385",
+     "x": 540,
+     "y": 440,
+     "size": 150,
+     "color": "yellow",
+     "cue": "tiga",
+     "count": {
+      "from": 0,
+      "to": 385,
+      "dur": 1.6,
+      "prefix": "+",
+      "suffix": " kcal"
+     }
+    },
+    {
+     "type": "pill",
+     "text": "extra sehari bila kurang tidur",
+     "x": 540,
+     "y": 600,
+     "cue": "extra",
+     "size": 38,
+     "bg": "white"
+    },
+    {
+     "type": "icon",
+     "name": "calendar",
+     "x": 300,
+     "y": 860,
+     "s": 0.8,
+     "cue": "seminggu",
+     "mark": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "burst": true
+    },
+    {
+     "type": "text",
+     "text": "2,700",
+     "x": 720,
+     "y": 820,
+     "size": 100,
+     "color": "red",
+     "cue": "dua",
+     "count": {
+      "from": 0,
+      "to": 2700,
+      "dur": 1.4,
+      "sep": true,
+      "prefix": "≈"
+     }
+    },
+    {
+     "type": "pill",
+     "text": "kcal seminggu",
+     "x": 720,
+     "y": 960,
+     "cue": "ribu",
+     "size": 38,
+     "bg": "red",
+     "delay": 0.6
+    }
+   ]
+  },
+  {
+   "cue": "lagi",
+   "bg": [
+    "#2b1d3f",
+    "#6a3a55"
+   ],
+   "titles": [
+    {
+     "text": "PENAT = KURANG GERAK",
+     "cue": "lagi",
+     "size": 64,
+     "style": "yellow"
+    },
+    {
+     "text": "NEAT PUN JATUH",
+     "cue": "neat",
+     "style": "red",
+     "size": 72
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 330,
+     "y": 820,
+     "r": 300,
+     "cue": "lagi"
+    },
+    {
+     "type": "person",
+     "gender": "man",
+     "x": 330,
+     "y": 880,
+     "s": 1.2,
+     "cue": "lagi",
+     "expr": "sleepy",
+     "pose": "down",
+     "poses": [
+      {
+       "cue": "penat",
+       "pose": "head"
+      }
+     ]
+    },
+    {
+     "type": "icon",
+     "name": "shoe",
+     "x": 800,
+     "y": 560,
+     "s": 0.8,
+     "cue": "bergerak",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 900,
+     "y": 480,
+     "s": 0.55,
+     "cue": "bergerak",
+     "delay": 0.3,
+     "burst": true
+    },
+    {
+     "type": "bar",
+     "x": 780,
+     "y": 900,
+     "w": 440,
+     "h": 56,
+     "label": "NEAT",
+     "value": "jatuh",
+     "fill": 0.2,
+     "color": "red",
+     "cue": "neat"
+    },
+    {
+     "type": "arrow",
+     "x": 780,
+     "y": 980,
+     "len": 150,
+     "angle": 1.5708,
+     "color": "red",
+     "cue": "jatuh"
+    }
+   ]
+  },
+  {
+   "cue": "so",
+   "bg": [
+    "#0f1530",
+    "#2a2f6a"
+   ],
+   "titles": [
+    {
+     "text": "5 CARA TIDUR LEBIH BAIK",
+     "cue": "so",
+     "style": "yellow",
+     "size": 60
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "bed",
+     "x": 150,
+     "y": 400,
+     "s": 0.38,
+     "cue": "target",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Target tidur 7-9 jam",
+     "x": 640,
+     "y": 400,
+     "w": 740,
+     "h": 110,
+     "icon": "check",
+     "cue": "target",
+     "anim": "slide"
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "x": 150,
+     "y": 570,
+     "s": 0.45,
+     "cue": "tidur",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Tidur & bangun waktu sama",
+     "x": 640,
+     "y": 570,
+     "w": 740,
+     "h": 110,
+     "icon": "check",
+     "cue": "tidur",
+     "anim": "slide"
+    },
+    {
+     "type": "icon",
+     "name": "phone",
+     "x": 150,
+     "y": 740,
+     "s": 0.45,
+     "cue": "off",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Off phone 30 min sebelum tidur",
+     "x": 640,
+     "y": 740,
+     "w": 740,
+     "h": 110,
+     "icon": "check",
+     "cue": "off",
+     "anim": "slide"
+    },
+    {
+     "type": "icon",
+     "name": "coffee",
+     "x": 150,
+     "y": 910,
+     "s": 0.45,
+     "cue": "kurangkan",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "No kopi lepas pukul 3 petang",
+     "x": 640,
+     "y": 910,
+     "w": 740,
+     "h": 110,
+     "icon": "check",
+     "cue": "kurangkan",
+     "anim": "slide"
+    },
+    {
+     "type": "icon",
+     "name": "moon",
+     "x": 150,
+     "y": 1080,
+     "s": 0.45,
+     "cue": "bilik",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Bilik gelap & sejuk",
+     "x": 640,
+     "y": 1080,
+     "w": 740,
+     "h": 110,
+     "icon": "check",
+     "cue": "bilik",
+     "anim": "slide"
+    }
+   ]
+  },
+  {
+   "cue": "nak",
+   "lead": 0.2,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "FREE SLEEP CHECKLIST",
+     "cue": "nak",
+     "style": "yellow",
+     "size": 80
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 600,
+     "y": 640,
+     "cue": "nak"
+    },
+    {
+     "type": "icon",
+     "name": "paper",
+     "x": 600,
+     "y": 640,
+     "s": 1.15,
+     "cue": "checklist",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "moon",
+     "x": 840,
+     "y": 460,
+     "s": 0.45,
+     "cue": "sleep",
+     "float": true
+    },
+    {
+     "type": "person",
+     "gender": "man",
+     "x": 210,
+     "y": 900,
+     "s": 0.85,
+     "cue": "nak",
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "type": "pill",
+     "text": "sleep routine yang simple",
+     "x": 600,
+     "y": 900,
+     "cue": "simple",
+     "size": 36,
+     "bg": "white"
+    },
+    {
+     "type": "pill",
+     "text": "COMMENT \"TIDUR\"",
+     "x": 540,
+     "y": 1040,
+     "cue": "comment",
+     "size": 60,
+     "bg": "yellow",
+     "burst": true,
+     "pulse": true
+    },
+    {
+     "type": "pill",
+     "text": "saya send kat you",
+     "x": 540,
+     "y": 1165,
+     "cue": "send",
+     "size": 38,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "after": "end",
+   "gap": 0.5,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "COMMENT \"TIDUR\"",
+     "style": "yellow",
+     "size": 84
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 540,
+     "y": 680
+    },
+    {
+     "type": "person",
+     "gender": "man",
+     "x": 540,
+     "y": 760,
+     "s": 0.95,
+     "cue": null,
+     "pose": "wave",
+     "expr": "happy"
+    },
+    {
+     "type": "handle",
+     "x": 540,
+     "y": 1130,
+     "delay": 0.2,
+     "text": "free sleep checklist, terus dalam DM"
+    }
+   ]
+  }
+ ]
+}

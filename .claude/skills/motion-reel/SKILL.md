@@ -48,3 +48,17 @@ Item types (all take `x, y, s, cue, delay`, optional `float: true`, `anim: "slid
 New icons go in `ICONS` in `engine/motion.js` (drawn around 0,0, about 200 px tall). `reels/protein-shake/scene.json` is the full example.
 
 Check stills from every scene before the full render: items missing at their word usually mean a cue that matched elsewhere.
+
+## A+ standard (Shaan's standing ask)
+Every topic: detailed and informative, more animation, a cartoon character in most scenes. If the topic is about women (period, pregnancy, etc.), the character is a woman in hijab. End with a free-value CTA ("Comment X, saya send kat you") plus the DM reply in caption.md.
+
+## Animation extras
+- Top level `"progress": true` draws a thin yellow progress bar; `"zoom": 0.035` gives every scene a slow camera push (a scene's own `zoom` wins).
+- Any item: `burst: true` (sparkles when it appears), `pulse: true` (gentle breathing scale), `shakeCue` (+`shakeDelay`) shakes it on a word, `to: {x, y, cue, dur}` moves it on a word, `flipX: true` mirrors it.
+- `person`: cartoon character, origin at the hips, about 500 px tall at s 1 (head top about y-300, feet y+200).
+  `gender` "woman" (default, with hijab; `hijab: false` shows hair) or "man"; colours `top`, `bottom`, `scarf`, `skin`.
+  `pose` down | wave | point | hips | belly | head | hold | shrug; `expr` happy | sad | worried | shock | sleepy | yum | angry; `belly` 0..1.
+  Change them on cue with `poses: [{cue, pose}]`, `exprs: [{cue, expr}]`, `bellys: [{cue, belly}]` (blends smoothly). It blinks and breathes by itself.
+- `thought`: white thought bubble with `icon` (+`is` scale) and/or `text`; `w`, `h`, `tail` left|right.
+- New icons: chocolate, donut, calendar (`mark`: list of dot indexes 0..19 to colour), coffee, bed, brain, hormone (`color`).
+- Keep items clear of y 1220-1320 where the watermark drifts, and of the captions at y 1420.

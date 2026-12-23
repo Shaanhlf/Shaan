@@ -1,0 +1,1002 @@
+{
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "tail": 3.4,
+ "progress": true,
+ "zoom": 0.035,
+ "scenes": [
+  {
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "SEMINGGU SEBELUM PERIOD",
+     "cue": "seminggu",
+     "size": 62
+    },
+    {
+     "text": "DIET GAGAL?",
+     "cue": "gagal",
+     "style": "red",
+     "size": 70
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 380,
+     "y": 800,
+     "r": 330,
+     "cue": "seminggu"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "x": 380,
+     "y": 860,
+     "s": 1.25,
+     "cue": "seminggu",
+     "pose": "down",
+     "expr": "happy",
+     "exprs": [
+      {
+       "cue": "naik",
+       "expr": "shock"
+      },
+      {
+       "cue": "gagal",
+       "expr": "sad"
+      }
+     ],
+     "poses": [
+      {
+       "cue": "naik",
+       "pose": "head"
+      }
+     ],
+     "shakeCue": "gagal"
+    },
+    {
+     "type": "icon",
+     "name": "calendar",
+     "x": 830,
+     "y": 470,
+     "s": 0.7,
+     "cue": "seminggu",
+     "mark": [
+      16,
+      17,
+      18,
+      19
+     ],
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "scale",
+     "x": 830,
+     "y": 850,
+     "s": 0.95,
+     "cue": "timbang",
+     "label": "+1 KG",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "scale",
+     "x": 830,
+     "y": 850,
+     "s": 0.95,
+     "cue": "dua",
+     "label": "+2 KG",
+     "shakeCue": "kilo"
+    },
+    {
+     "type": "arrow",
+     "x": 830,
+     "y": 1090,
+     "len": 130,
+     "angle": -1.5708,
+     "color": "red",
+     "cue": "dua"
+    }
+   ]
+  },
+  {
+   "cue": "relax",
+   "bg": [
+    "#14203a",
+    "#2c4466"
+   ],
+   "titles": [
+    {
+     "text": "RELAX...",
+     "cue": "relax",
+     "size": 72
+    },
+    {
+     "text": "BUKAN FAT. ITU HORMON.",
+     "cue": "hormon",
+     "style": "green",
+     "size": 60
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 320,
+     "y": 820,
+     "r": 300,
+     "cue": "relax",
+     "color": "rgba(46,194,126,0.35)"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "x": 320,
+     "y": 870,
+     "s": 1.2,
+     "cue": "relax",
+     "pose": "hips",
+     "expr": "happy",
+     "poses": [
+      {
+       "cue": "hormon",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "type": "icon",
+     "name": "fatlump",
+     "x": 790,
+     "y": 560,
+     "s": 0.75,
+     "cue": "bukan",
+     "dimCue": "hormon"
+    },
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 880,
+     "y": 470,
+     "s": 0.6,
+     "cue": "fat",
+     "burst": true,
+     "dimCue": "hormon"
+    },
+    {
+     "type": "icon",
+     "name": "hormone",
+     "x": 780,
+     "y": 900,
+     "s": 0.85,
+     "cue": "hormon",
+     "color": "pink",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "hormone",
+     "x": 950,
+     "y": 1060,
+     "s": 0.45,
+     "cue": "hormon",
+     "delay": 0.25,
+     "color": "yellow",
+     "float": true
+    }
+   ]
+  },
+  {
+   "cue": "masa",
+   "bg": [
+    "#2b1d3f",
+    "#6a3a55"
+   ],
+   "titles": [
+    {
+     "text": "FASA LUTEAL",
+     "cue": "masa",
+     "style": "yellow",
+     "size": 80
+    }
+   ],
+   "items": [
+    {
+     "type": "pill",
+     "text": "Period",
+     "x": 160,
+     "y": 360,
+     "cue": "masa",
+     "size": 30,
+     "bg": "#5a4a72",
+     "color": "white"
+    },
+    {
+     "type": "pill",
+     "text": "Folikular",
+     "x": 390,
+     "y": 360,
+     "cue": "masa",
+     "delay": 0.1,
+     "size": 30,
+     "bg": "#5a4a72",
+     "color": "white"
+    },
+    {
+     "type": "pill",
+     "text": "Ovulasi",
+     "x": 630,
+     "y": 360,
+     "cue": "masa",
+     "delay": 0.2,
+     "size": 30,
+     "bg": "#5a4a72",
+     "color": "white"
+    },
+    {
+     "type": "pill",
+     "text": "Luteal",
+     "x": 870,
+     "y": 360,
+     "cue": "luteal",
+     "size": 40,
+     "bg": "yellow",
+     "burst": true,
+     "pulse": true
+    },
+    {
+     "type": "pill",
+     "text": "PROGESTERONE NAIK",
+     "x": 540,
+     "y": 500,
+     "cue": "progesterone",
+     "size": 44,
+     "bg": "pink",
+     "burst": true
+    },
+    {
+     "type": "glow",
+     "x": 300,
+     "y": 900,
+     "r": 260,
+     "cue": "badan"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "x": 300,
+     "y": 960,
+     "s": 1.0,
+     "cue": "badan",
+     "expr": "worried"
+    },
+    {
+     "type": "icon",
+     "name": "drop",
+     "x": 700,
+     "y": 800,
+     "s": 0.75,
+     "cue": "air",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "salt",
+     "x": 900,
+     "y": 800,
+     "s": 0.7,
+     "cue": "garam",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "flow",
+     "x": 540,
+     "y": 900,
+     "x1": 250,
+     "y1": -40,
+     "x2": -160,
+     "y2": 40,
+     "icon": "drop",
+     "is": 0.22,
+     "n": 5,
+     "cue": "tahan"
+    },
+    {
+     "type": "pill",
+     "text": "badan tahan air + garam",
+     "x": 780,
+     "y": 1020,
+     "cue": "tahan",
+     "size": 34,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "cue": "perut",
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "KEMBUNG. SEMBAP. KETAT.",
+     "cue": "perut",
+     "style": "yellow",
+     "size": 58
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 290,
+     "y": 820,
+     "r": 300,
+     "cue": "perut"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "x": 290,
+     "y": 880,
+     "s": 1.2,
+     "cue": "perut",
+     "expr": "worried",
+     "belly": 0,
+     "bellys": [
+      {
+       "cue": "kembung",
+       "belly": 1
+      }
+     ],
+     "exprs": [
+      {
+       "cue": "seluar",
+       "expr": "sad"
+      }
+     ],
+     "poses": [
+      {
+       "cue": "kembung",
+       "pose": "belly"
+      }
+     ],
+     "shakeCue": "ketat"
+    },
+    {
+     "type": "card",
+     "text": "perut kembung",
+     "x": 770,
+     "y": 540,
+     "w": 500,
+     "h": 110,
+     "icon": "check",
+     "cue": "kembung",
+     "anim": "slide"
+    },
+    {
+     "type": "card",
+     "text": "muka sembap",
+     "x": 770,
+     "y": 700,
+     "w": 500,
+     "h": 110,
+     "icon": "check",
+     "cue": "muka",
+     "anim": "slide"
+    },
+    {
+     "type": "card",
+     "text": "seluar rasa ketat",
+     "x": 770,
+     "y": 860,
+     "w": 500,
+     "h": 110,
+     "icon": "check",
+     "cue": "seluar",
+     "anim": "slide"
+    },
+    {
+     "type": "pill",
+     "text": "ini AIR, bukan lemak",
+     "x": 770,
+     "y": 1040,
+     "cue": "ketat",
+     "delay": 0.3,
+     "size": 40,
+     "bg": "green",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "craving",
+   "bg": [
+    "#2a1a2e",
+    "#7a3b5a"
+   ],
+   "titles": [
+    {
+     "text": "CRAVING NAIK",
+     "cue": "craving",
+     "style": "red",
+     "size": 76
+    },
+    {
+     "text": "ITU NORMAL",
+     "cue": "normal",
+     "style": "green",
+     "size": 76
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 920,
+     "r": 320,
+     "cue": "craving"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "x": 540,
+     "y": 1000,
+     "s": 1.1,
+     "cue": "craving",
+     "pose": "hold",
+     "expr": "yum"
+    },
+    {
+     "type": "thought",
+     "x": 540,
+     "y": 480,
+     "w": 280,
+     "h": 230,
+     "icon": "chocolate",
+     "is": 0.55,
+     "cue": "coklat",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "donut",
+     "x": 170,
+     "y": 640,
+     "s": 0.6,
+     "cue": "manis",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "rice",
+     "x": 910,
+     "y": 640,
+     "s": 0.6,
+     "cue": "carbs",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "check",
+     "x": 880,
+     "y": 1000,
+     "s": 0.8,
+     "cue": "normal",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "kajian",
+   "bg": [
+    "#14203a",
+    "#2c4466"
+   ],
+   "titles": [
+    {
+     "text": "METABOLISME NAIK SIKIT",
+     "cue": "kajian",
+     "size": 58
+    },
+    {
+     "text": "TAPI CRAVING LAGI BESAR",
+     "cue": "tapi",
+     "style": "red",
+     "size": 58
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "fire",
+     "x": 540,
+     "y": 460,
+     "s": 0.75,
+     "cue": "metabolisme",
+     "pulse": true,
+     "burst": true
+    },
+    {
+     "type": "text",
+     "text": "+100-300 kcal",
+     "x": 540,
+     "y": 680,
+     "size": 84,
+     "color": "yellow",
+     "cue": "seratus"
+    },
+    {
+     "type": "pill",
+     "text": "sehari, masa fasa luteal",
+     "x": 540,
+     "y": 800,
+     "cue": "sehari",
+     "size": 34,
+     "bg": "white"
+    },
+    {
+     "type": "bar",
+     "x": 540,
+     "y": 960,
+     "w": 820,
+     "h": 60,
+     "label": "Extra bakar",
+     "value": "+100-300",
+     "fill": 0.2,
+     "fill2": 0.35,
+     "color": "green",
+     "cue": "kalori"
+    },
+    {
+     "type": "bar",
+     "x": 540,
+     "y": 1130,
+     "w": 820,
+     "h": 60,
+     "label": "Extra makan (craving)",
+     "value": "lagi besar",
+     "fill": 0.85,
+     "color": "red",
+     "cue": "besar",
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "cue": "so",
+   "bg": [
+    "#2b1d3f",
+    "#6a3a55"
+   ],
+   "titles": [
+    {
+     "text": "SO APA NAK BUAT?",
+     "cue": "so",
+     "style": "yellow",
+     "size": 72
+    }
+   ],
+   "items": [
+    {
+     "type": "num",
+     "text": "1",
+     "x": 120,
+     "y": 400,
+     "r": 56,
+     "cue": "satu",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "Jangan judge progress minggu ni",
+     "x": 590,
+     "y": 400,
+     "cue": "jangan",
+     "size": 44,
+     "bg": "white"
+    },
+    {
+     "type": "icon",
+     "name": "scale",
+     "x": 330,
+     "y": 640,
+     "s": 0.84,
+     "cue": "timbang",
+     "label": "+2 KG"
+    },
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 450,
+     "y": 560,
+     "s": 0.55,
+     "cue": "judge",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "calendar",
+     "x": 760,
+     "y": 640,
+     "s": 0.81,
+     "cue": "minggu",
+     "mark": [
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "type": "num",
+     "text": "2",
+     "x": 120,
+     "y": 860,
+     "r": 56,
+     "cue": "dua",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "Kurangkan masin & processed",
+     "x": 590,
+     "y": 860,
+     "cue": "kurangkan",
+     "size": 44,
+     "bg": "white"
+    },
+    {
+     "type": "icon",
+     "name": "salt",
+     "x": 330,
+     "y": 1080,
+     "s": 0.81,
+     "cue": "masin",
+     "shakeCue": "masin",
+     "shakeDelay": 0.3
+    },
+    {
+     "type": "icon",
+     "name": "soda",
+     "x": 760,
+     "y": 1080,
+     "s": 0.74,
+     "cue": "processed"
+    },
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 880,
+     "y": 1000,
+     "s": 0.55,
+     "cue": "processed",
+     "delay": 0.3,
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "tiga",
+   "bg": [
+    "#14203a",
+    "#2c4466"
+   ],
+   "titles": [
+    {
+     "text": "KENYANG LAMA, CRAVING TERKAWAL",
+     "cue": "tiga",
+     "style": "yellow",
+     "size": 52
+    }
+   ],
+   "items": [
+    {
+     "type": "num",
+     "text": "3",
+     "x": 120,
+     "y": 400,
+     "r": 56,
+     "cue": "tiga",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "Protein + fiber cukup",
+     "x": 560,
+     "y": 400,
+     "cue": "makan",
+     "size": 44,
+     "bg": "white"
+    },
+    {
+     "type": "icon",
+     "name": "chicken",
+     "x": 280,
+     "y": 640,
+     "s": 0.81,
+     "cue": "protein",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "egg",
+     "x": 500,
+     "y": 640,
+     "s": 0.68,
+     "cue": "protein",
+     "delay": 0.25
+    },
+    {
+     "type": "icon",
+     "name": "plate",
+     "x": 770,
+     "y": 640,
+     "s": 0.81,
+     "cue": "fiber",
+     "burst": true
+    },
+    {
+     "type": "num",
+     "text": "4",
+     "x": 120,
+     "y": 860,
+     "r": 56,
+     "cue": "empat",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "Dark chocolate 2-3 keping",
+     "x": 560,
+     "y": 860,
+     "cue": "dark",
+     "size": 44,
+     "bg": "white"
+    },
+    {
+     "type": "icon",
+     "name": "chocolate",
+     "x": 330,
+     "y": 1080,
+     "s": 0.68,
+     "cue": "dark",
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "icon",
+     "name": "check",
+     "x": 460,
+     "y": 990,
+     "s": 0.55,
+     "cue": "keping",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "1 bar penuh",
+     "x": 770,
+     "y": 1080,
+     "w": 360,
+     "h": 100,
+     "cue": "tak",
+     "markCue": "payah",
+     "mark": "x"
+    }
+   ]
+  },
+  {
+   "cue": "lepas",
+   "bg": [
+    "#0f3a3a",
+    "#2c6e5a"
+   ],
+   "titles": [
+    {
+     "text": "LEPAS PERIOD",
+     "cue": "lepas",
+     "size": 72
+    },
+    {
+     "text": "BERAT TURUN BALIK",
+     "cue": "berat",
+     "style": "green",
+     "size": 72
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 340,
+     "y": 820,
+     "r": 300,
+     "cue": "lepas",
+     "color": "rgba(46,194,126,0.35)"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "x": 340,
+     "y": 880,
+     "s": 1.2,
+     "cue": "lepas",
+     "pose": "down",
+     "expr": "happy",
+     "poses": [
+      {
+       "cue": "berat",
+       "pose": "wave"
+      }
+     ],
+     "burst": true
+    },
+    {
+     "type": "flow",
+     "x": 540,
+     "y": 780,
+     "x1": -120,
+     "y1": 0,
+     "x2": 520,
+     "y2": -80,
+     "icon": "drop",
+     "is": 0.22,
+     "n": 6,
+     "cue": "air"
+    },
+    {
+     "type": "icon",
+     "name": "scale",
+     "x": 820,
+     "y": 560,
+     "s": 0.9,
+     "cue": "berat",
+     "label": "NORMAL",
+     "labelColor": "green",
+     "burst": true
+    },
+    {
+     "type": "arrow",
+     "x": 820,
+     "y": 760,
+     "len": 150,
+     "angle": 1.5708,
+     "color": "green",
+     "cue": "turun"
+    }
+   ]
+  },
+  {
+   "cue": "nak",
+   "lead": 0.2,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "FREE CHECKLIST",
+     "cue": "nak",
+     "style": "yellow",
+     "size": 90
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 600,
+     "y": 640,
+     "cue": "nak"
+    },
+    {
+     "type": "icon",
+     "name": "paper",
+     "x": 600,
+     "y": 640,
+     "s": 1.15,
+     "cue": "checklist",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "chocolate",
+     "x": 840,
+     "y": 470,
+     "s": 0.45,
+     "cue": "craving",
+     "rot": 0.25
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "x": 210,
+     "y": 900,
+     "s": 0.85,
+     "cue": "nak",
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "type": "pill",
+     "text": "cara kawal craving masa period",
+     "x": 600,
+     "y": 900,
+     "cue": "cara",
+     "size": 34,
+     "bg": "white"
+    },
+    {
+     "type": "pill",
+     "text": "COMMENT \"PERIOD\"",
+     "x": 540,
+     "y": 1040,
+     "cue": "comment",
+     "size": 60,
+     "bg": "yellow",
+     "burst": true,
+     "pulse": true
+    },
+    {
+     "type": "pill",
+     "text": "saya send kat you",
+     "x": 540,
+     "y": 1165,
+     "cue": "send",
+     "size": 38,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "after": "end",
+   "gap": 0.5,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "COMMENT \"PERIOD\"",
+     "style": "yellow",
+     "size": 84
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 540,
+     "y": 680
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "x": 540,
+     "y": 760,
+     "s": 0.95,
+     "cue": null,
+     "pose": "wave",
+     "expr": "happy"
+    },
+    {
+     "type": "handle",
+     "x": 540,
+     "y": 1130,
+     "delay": 0.2,
+     "text": "free checklist craving, terus dalam DM"
+    }
+   ]
+  }
+ ]
+}
