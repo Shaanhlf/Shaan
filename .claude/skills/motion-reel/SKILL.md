@@ -66,3 +66,6 @@ Every topic: detailed and informative, more animation, a cartoon character in mo
 - More icons: tehtarik, boba, spoon, nasilemak, lemon, oil.
 - Cue trap: a scene cue is searched forward from the previous scene's start, so a common word ("nak", "kalau", "tiga") can match too early and skip a scene. Pick a word that only appears once, then use `lead` / negative `delay` to start earlier. Item cues are searched from the scene's first word, so a cue word spoken before the scene start never fires.
 - Default CTA now (Shaan, 23 Dec): "Nak tahu lebih lanjut pasal program coaching turun berat badan saya? Comment meal plan, saya send kat you." End card title COMMENT "MEAL PLAN", subline "info program coaching, terus dalam DM".
+- Niche (Shaan, 24 Dec): wanita bekerja 30-an yang susah turun berat. Default character: woman in hijab; vary `top`/`scarf` colours per reel.
+- More items: `wedge` (pie slice `a0`..`a1` in turns from the top, `r`, `color`, `text`; stack a white full wedge under three for a "formula pinggan").
+- More icons: desk, lunchbox, karipap, cake, roticanai, tosai, noodles (`soup: true` for a bowl), bottle, fridge (`open`), chips, apple; tehtarik `tehO: true` draws teh o with lemon.

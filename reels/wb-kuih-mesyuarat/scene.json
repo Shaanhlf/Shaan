@@ -1,0 +1,683 @@
+{
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "tail": 3.4,
+ "progress": true,
+ "zoom": 0.035,
+ "scenes": [
+  {
+   "bg": [
+    "#2a1a14",
+    "#6b4a35"
+   ],
+   "titles": [
+    {
+     "text": "KUIH MESYUARAT",
+     "cue": "kuih",
+     "size": 80
+    },
+    {
+     "text": "SIKIT JE KAN?",
+     "cue": "sikit",
+     "style": "yellow",
+     "size": 76
+    },
+    {
+     "text": "JOM KIRA",
+     "cue": "jom",
+     "style": "red",
+     "size": 80
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "desk",
+     "x": 770,
+     "y": 520,
+     "s": 0.9,
+     "cue": "kuih",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "karipap",
+     "x": 700,
+     "y": 780,
+     "s": 0.55,
+     "cue": "kuih",
+     "delay": 0.3,
+     "float": true
+    },
+    {
+     "type": "icon",
+     "name": "donut",
+     "x": 880,
+     "y": 800,
+     "s": 0.45,
+     "cue": "kuih",
+     "delay": 0.5,
+     "float": true
+    },
+    {
+     "type": "glow",
+     "x": 300,
+     "y": 860,
+     "r": 280,
+     "cue": "kuih"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#ffb347",
+     "x": 300,
+     "y": 920,
+     "s": 1.1,
+     "cue": "kuih",
+     "expr": "yum",
+     "pose": "hold",
+     "exprs": [
+      {
+       "cue": "jom",
+       "expr": "shock"
+      }
+     ],
+     "poses": [
+      {
+       "cue": "jom",
+       "pose": "head"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "satu",
+   "bg": [
+    "#2b1d3f",
+    "#6a3a55"
+   ],
+   "titles": [
+    {
+     "text": "JOM KIRA KALORI",
+     "cue": "satu",
+     "style": "yellow",
+     "size": 72
+    },
+    {
+     "text": "LEBIH DARI 1 MEAL PENUH",
+     "cue": "lebih",
+     "style": "red",
+     "size": 60
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "karipap",
+     "x": 150,
+     "y": 470,
+     "s": 0.62,
+     "cue": "karipap",
+     "burst": true
+    },
+    {
+     "type": "text",
+     "text": "130",
+     "x": 150,
+     "y": 600,
+     "size": 60,
+     "color": "yellow",
+     "cue": "seratus"
+    },
+    {
+     "type": "icon",
+     "name": "donut",
+     "x": 400,
+     "y": 470,
+     "s": 0.6,
+     "cue": "donut",
+     "burst": true
+    },
+    {
+     "type": "text",
+     "text": "250",
+     "x": 400,
+     "y": 600,
+     "size": 60,
+     "color": "yellow",
+     "cue": "dua"
+    },
+    {
+     "type": "icon",
+     "name": "cake",
+     "x": 660,
+     "y": 470,
+     "s": 0.6,
+     "cue": "kek",
+     "burst": true
+    },
+    {
+     "type": "text",
+     "text": "400",
+     "x": 660,
+     "y": 600,
+     "size": 60,
+     "color": "red",
+     "cue": "empat"
+    },
+    {
+     "type": "icon",
+     "name": "tehtarik",
+     "x": 910,
+     "y": 470,
+     "s": 0.5,
+     "cue": "teh",
+     "burst": true
+    },
+    {
+     "type": "text",
+     "text": "180",
+     "x": 910,
+     "y": 600,
+     "size": 60,
+     "color": "yellow",
+     "cue": "lapan"
+    },
+    {
+     "type": "text",
+     "text": "+",
+     "x": 275,
+     "y": 530,
+     "size": 60,
+     "color": "white",
+     "cue": "donut"
+    },
+    {
+     "type": "text",
+     "text": "+",
+     "x": 530,
+     "y": 530,
+     "size": 60,
+     "color": "white",
+     "cue": "kek"
+    },
+    {
+     "type": "text",
+     "text": "+",
+     "x": 785,
+     "y": 530,
+     "size": 60,
+     "color": "white",
+     "cue": "tambah"
+    },
+    {
+     "type": "pill",
+     "text": "1 sesi mesyuarat",
+     "x": 540,
+     "y": 780,
+     "cue": "sesi",
+     "size": 40,
+     "bg": "white"
+    },
+    {
+     "type": "text",
+     "text": "800+ kcal",
+     "x": 540,
+     "y": 920,
+     "size": 120,
+     "color": "red",
+     "cue": "cecah"
+    },
+    {
+     "type": "icon",
+     "name": "plate",
+     "x": 540,
+     "y": 1110,
+     "s": 0.6,
+     "cue": "meal",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "dan",
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "DAN BUKAN SEKALI",
+     "cue": "dan",
+     "style": "yellow",
+     "size": 72
+    }
+   ],
+   "items": [
+    {
+     "type": "pill",
+     "text": "PAGI",
+     "x": 250,
+     "y": 420,
+     "cue": "pagi",
+     "size": 44,
+     "bg": "yellow",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "karipap",
+     "x": 250,
+     "y": 600,
+     "s": 0.6,
+     "cue": "kuih",
+     "float": true
+    },
+    {
+     "type": "pill",
+     "text": "PETANG",
+     "x": 820,
+     "y": 420,
+     "cue": "petang",
+     "size": 44,
+     "bg": "pink",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "cake",
+     "x": 820,
+     "y": 600,
+     "s": 0.6,
+     "cue": "makan",
+     "float": true
+    },
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 930,
+     "r": 220,
+     "cue": "dan"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#ffb347",
+     "x": 540,
+     "y": 960,
+     "s": 0.78,
+     "cue": "dan",
+     "expr": "shock",
+     "shakeCue": "petang",
+     "pose": "head"
+    }
+   ]
+  },
+  {
+   "cue": "tapi",
+   "bg": [
+    "#0f3a3a",
+    "#2c6e5a"
+   ],
+   "titles": [
+    {
+     "text": "TAPI TAK PERLU TOLAK SEMUA",
+     "cue": "tapi",
+     "style": "green",
+     "size": 56
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 320,
+     "y": 860,
+     "r": 280,
+     "cue": "tapi",
+     "color": "rgba(46,194,126,0.35)"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#ffb347",
+     "x": 320,
+     "y": 920,
+     "s": 1.1,
+     "cue": "tapi",
+     "expr": "happy",
+     "pose": "hips"
+    },
+    {
+     "type": "card",
+     "text": "Tolak semua",
+     "x": 790,
+     "y": 640,
+     "w": 440,
+     "h": 110,
+     "cue": "tolak",
+     "markCue": "semua",
+     "mark": "x"
+    },
+    {
+     "type": "card",
+     "text": "Ada plan",
+     "x": 790,
+     "y": 820,
+     "w": 440,
+     "h": 110,
+     "icon": "check",
+     "cue": "semua",
+     "delay": 0.3,
+     "anim": "slide"
+    }
+   ]
+  },
+  {
+   "cue": "satu",
+   "bg": [
+    "#14203a",
+    "#2c4466"
+   ],
+   "titles": [
+    {
+     "text": "5 TIPS KUIH OFFICE",
+     "cue": "satu",
+     "style": "yellow",
+     "size": 72
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "plate",
+     "x": 130,
+     "y": 400,
+     "s": 0.42,
+     "cue": "makan",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Makan dulu sebelum mesyuarat",
+     "x": 650,
+     "y": 400,
+     "w": 720,
+     "h": 110,
+     "icon": "check",
+     "cue": "makan",
+     "anim": "slide"
+    },
+    {
+     "type": "icon",
+     "name": "karipap",
+     "x": 130,
+     "y": 570,
+     "s": 0.4,
+     "cue": "pilih",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Pilih SATU yang paling suka",
+     "x": 650,
+     "y": 570,
+     "w": 720,
+     "h": 110,
+     "icon": "check",
+     "cue": "pilih",
+     "anim": "slide"
+    },
+    {
+     "type": "icon",
+     "name": "coffee",
+     "x": 130,
+     "y": 740,
+     "s": 0.4,
+     "cue": "ambil",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Air kosong / kopi o",
+     "x": 650,
+     "y": 740,
+     "w": 720,
+     "h": 110,
+     "icon": "check",
+     "cue": "ambil",
+     "anim": "slide"
+    },
+    {
+     "type": "icon",
+     "name": "cake",
+     "x": 130,
+     "y": 910,
+     "s": 0.38,
+     "cue": "letak",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Pinggan kecil, bukan dari bekas",
+     "x": 650,
+     "y": 910,
+     "w": 720,
+     "h": 110,
+     "icon": "check",
+     "cue": "letak",
+     "anim": "slide"
+    },
+    {
+     "type": "icon",
+     "name": "cake",
+     "x": 130,
+     "y": 1080,
+     "s": 0.38,
+     "cue": "kek",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Kek birthday: separuh, share",
+     "x": 650,
+     "y": 1080,
+     "w": 720,
+     "h": 110,
+     "icon": "check",
+     "cue": "kek",
+     "anim": "slide"
+    }
+   ]
+  },
+  {
+   "cue": "enjoy",
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "ENJOY, TAPI DENGAN PLAN",
+     "cue": "enjoy",
+     "style": "green",
+     "size": 64
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 820,
+     "r": 330,
+     "cue": "enjoy"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#ffb347",
+     "x": 540,
+     "y": 900,
+     "s": 1.15,
+     "cue": "enjoy",
+     "expr": "yum",
+     "pose": "wave",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "karipap",
+     "x": 230,
+     "y": 520,
+     "s": 0.5,
+     "cue": "enjoy",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "cake",
+     "x": 850,
+     "y": 520,
+     "s": 0.5,
+     "cue": "plan",
+     "float": true,
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "tahu",
+   "lead": 0.4,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "NAK TURUN BERAT?",
+     "cue": "tahu",
+     "delay": -0.25,
+     "style": "yellow",
+     "size": 84
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 600,
+     "y": 640,
+     "cue": "tahu",
+     "delay": -0.25
+    },
+    {
+     "type": "icon",
+     "name": "plate",
+     "x": 600,
+     "y": 640,
+     "s": 1.3,
+     "cue": "program",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "tape",
+     "x": 850,
+     "y": 470,
+     "s": 0.5,
+     "cue": "turun",
+     "rot": 0.25
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#ffb347",
+     "x": 210,
+     "y": 900,
+     "s": 0.85,
+     "cue": "tahu",
+     "delay": -0.25,
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "type": "pill",
+     "text": "program coaching turun berat",
+     "x": 600,
+     "y": 900,
+     "cue": "coaching",
+     "size": 36,
+     "bg": "white"
+    },
+    {
+     "type": "pill",
+     "text": "COMMENT \"MEAL PLAN\"",
+     "x": 540,
+     "y": 1040,
+     "cue": "comment",
+     "size": 58,
+     "bg": "yellow",
+     "burst": true,
+     "pulse": true
+    },
+    {
+     "type": "pill",
+     "text": "saya send kat you",
+     "x": 540,
+     "y": 1165,
+     "cue": "send",
+     "size": 38,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "after": "end",
+   "gap": 0.5,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "COMMENT \"MEAL PLAN\"",
+     "style": "yellow",
+     "size": 84
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 540,
+     "y": 680
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#ffb347",
+     "x": 540,
+     "y": 760,
+     "s": 0.95,
+     "cue": null,
+     "pose": "wave",
+     "expr": "happy"
+    },
+    {
+     "type": "handle",
+     "x": 540,
+     "y": 1130,
+     "delay": 0.2,
+     "text": "info program coaching, terus dalam DM"
+    }
+   ]
+  }
+ ]
+}

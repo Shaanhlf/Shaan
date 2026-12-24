@@ -1,0 +1,918 @@
+{
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "tail": 3.4,
+ "progress": true,
+ "zoom": 0.035,
+ "scenes": [
+  {
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "WANITA BEKERJA, 30-AN",
+     "cue": "wanita",
+     "size": 68
+    },
+    {
+     "text": "KENAPA SUSAH TURUN BERAT?",
+     "cue": "kenapa",
+     "style": "red",
+     "size": 60
+    },
+    {
+     "text": "BUKAN SEBAB YOU MALAS",
+     "cue": "bukan",
+     "style": "green",
+     "size": 64
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "desk",
+     "x": 770,
+     "y": 560,
+     "s": 0.95,
+     "cue": "wanita",
+     "burst": true
+    },
+    {
+     "type": "glow",
+     "x": 320,
+     "y": 860,
+     "r": 280,
+     "cue": "wanita"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#ef7aa1",
+     "x": 320,
+     "y": 900,
+     "s": 1.15,
+     "cue": "wanita",
+     "pose": "wave",
+     "expr": "happy",
+     "poses": [
+      {
+       "cue": "kenapa",
+       "pose": "head"
+      }
+     ],
+     "exprs": [
+      {
+       "cue": "kenapa",
+       "expr": "worried"
+      },
+      {
+       "cue": "bukan",
+       "expr": "happy"
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "30+",
+     "x": 770,
+     "y": 800,
+     "cue": "tiga",
+     "size": 56,
+     "bg": "yellow",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "ni",
+   "bg": [
+    "#2b1d3f",
+    "#6a3a55"
+   ],
+   "titles": [
+    {
+     "text": "5 CABARAN YANG RAMAI TAK PERASAN",
+     "cue": "ni",
+     "style": "yellow",
+     "size": 52
+    }
+   ],
+   "items": [
+    {
+     "type": "num",
+     "text": "1",
+     "x": 160,
+     "y": 520,
+     "r": 62,
+     "cue": "lima",
+     "delay": 0.0,
+     "burst": true
+    },
+    {
+     "type": "num",
+     "text": "2",
+     "x": 350,
+     "y": 520,
+     "r": 62,
+     "cue": "lima",
+     "delay": 0.15,
+     "burst": true
+    },
+    {
+     "type": "num",
+     "text": "3",
+     "x": 540,
+     "y": 520,
+     "r": 62,
+     "cue": "lima",
+     "delay": 0.3,
+     "burst": true
+    },
+    {
+     "type": "num",
+     "text": "4",
+     "x": 730,
+     "y": 520,
+     "r": 62,
+     "cue": "lima",
+     "delay": 0.44999999999999996,
+     "burst": true
+    },
+    {
+     "type": "num",
+     "text": "5",
+     "x": 920,
+     "y": 520,
+     "r": 62,
+     "cue": "lima",
+     "delay": 0.6,
+     "burst": true
+    },
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 900,
+     "r": 260,
+     "cue": "ni"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#ef7aa1",
+     "x": 540,
+     "y": 950,
+     "s": 1.0,
+     "cue": "ni",
+     "pose": "shrug",
+     "expr": "worried"
+    }
+   ]
+  },
+  {
+   "cue": "satu",
+   "bg": [
+    "#14203a",
+    "#2c4466"
+   ],
+   "titles": [
+    {
+     "text": "#1 DUDUK 8-9 JAM",
+     "cue": "satu",
+     "style": "yellow",
+     "size": 76
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "desk",
+     "x": 540,
+     "y": 520,
+     "s": 1.05,
+     "cue": "duduk",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "x": 880,
+     "y": 330,
+     "s": 0.5,
+     "cue": "jam",
+     "burst": true,
+     "shakeCue": "jam",
+     "shakeDelay": 0.3
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#ef7aa1",
+     "x": 290,
+     "y": 960,
+     "s": 0.95,
+     "cue": "satu",
+     "expr": "sleepy",
+     "pose": "hold"
+    },
+    {
+     "type": "icon",
+     "name": "shoe",
+     "x": 760,
+     "y": 850,
+     "s": 0.6,
+     "cue": "langkah",
+     "burst": true
+    },
+    {
+     "type": "text",
+     "text": "< 3,000",
+     "x": 760,
+     "y": 990,
+     "size": 86,
+     "color": "red",
+     "cue": "tiga"
+    },
+    {
+     "type": "pill",
+     "text": "langkah sehari",
+     "x": 760,
+     "y": 1100,
+     "cue": "tiga",
+     "size": 34,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "cue": "dua",
+   "bg": [
+    "#2b1d3f",
+    "#6a3a55"
+   ],
+   "titles": [
+    {
+     "text": "#2 STRESS KERJA",
+     "cue": "dua",
+     "style": "yellow",
+     "size": 80
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 300,
+     "y": 860,
+     "r": 280,
+     "cue": "dua",
+     "color": "rgba(239,62,92,0.35)"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#ef7aa1",
+     "x": 300,
+     "y": 920,
+     "s": 1.1,
+     "cue": "dua",
+     "expr": "angry",
+     "pose": "head",
+     "shakeCue": "stress",
+     "exprs": [
+      {
+       "cue": "craving",
+       "expr": "yum"
+      }
+     ],
+     "poses": [
+      {
+       "cue": "craving",
+       "pose": "hold"
+      }
+     ]
+    },
+    {
+     "type": "icon",
+     "name": "hormone",
+     "x": 790,
+     "y": 470,
+     "s": 0.75,
+     "cue": "hormon",
+     "color": "red",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "CORTISOL NAIK",
+     "x": 790,
+     "y": 640,
+     "cue": "cortisol",
+     "size": 44,
+     "bg": "red",
+     "burst": true
+    },
+    {
+     "type": "thought",
+     "x": 780,
+     "y": 930,
+     "w": 300,
+     "h": 220,
+     "icon": "donut",
+     "is": 0.6,
+     "tail": "left",
+     "cue": "craving",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "craving manis naik",
+     "x": 780,
+     "y": 1120,
+     "cue": "manis",
+     "size": 34,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "cue": "tiga",
+   "bg": [
+    "#2a1a14",
+    "#6b4a35"
+   ],
+   "titles": [
+    {
+     "text": "#3 TAK SEMPAT MASAK",
+     "cue": "tiga",
+     "style": "yellow",
+     "size": 74
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "phone",
+     "x": 200,
+     "y": 520,
+     "s": 0.8,
+     "cue": "grabfood",
+     "burst": true,
+     "rot": -0.15
+    },
+    {
+     "type": "pill",
+     "text": "GrabFood",
+     "x": 200,
+     "y": 700,
+     "cue": "grabfood",
+     "size": 36,
+     "bg": "green"
+    },
+    {
+     "type": "icon",
+     "name": "noodles",
+     "x": 560,
+     "y": 520,
+     "s": 0.75,
+     "cue": "kedai",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "roticanai",
+     "x": 880,
+     "y": 560,
+     "s": 0.55,
+     "cue": "kedai",
+     "delay": 0.3,
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "portion besar",
+     "x": 560,
+     "y": 720,
+     "cue": "portion",
+     "size": 36,
+     "bg": "red",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "oil",
+     "x": 870,
+     "y": 880,
+     "s": 0.55,
+     "cue": "minyak",
+     "burst": true,
+     "shakeCue": "banyak"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#ef7aa1",
+     "x": 420,
+     "y": 1000,
+     "s": 0.75,
+     "cue": "tiga",
+     "expr": "worried",
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "cue": "empat",
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "#4 OFFICE CULTURE",
+     "cue": "empat",
+     "style": "yellow",
+     "size": 76
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "karipap",
+     "x": 200,
+     "y": 560,
+     "s": 0.75,
+     "cue": "kuih",
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "pill",
+     "text": "kuih mesyuarat",
+     "x": 200,
+     "y": 720,
+     "cue": "kuih",
+     "size": 30,
+     "bg": "white"
+    },
+    {
+     "type": "icon",
+     "name": "cake",
+     "x": 540,
+     "y": 540,
+     "s": 0.75,
+     "cue": "birthday",
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "pill",
+     "text": "birthday",
+     "x": 540,
+     "y": 720,
+     "cue": "birthday",
+     "size": 30,
+     "bg": "white"
+    },
+    {
+     "type": "icon",
+     "name": "tehtarik",
+     "x": 880,
+     "y": 540,
+     "s": 0.6,
+     "cue": "teh",
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "pill",
+     "text": "teh tarik petang",
+     "x": 880,
+     "y": 720,
+     "cue": "teh",
+     "size": 30,
+     "bg": "white"
+    },
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 980,
+     "r": 220,
+     "cue": "empat"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#ef7aa1",
+     "x": 540,
+     "y": 1010,
+     "s": 0.78,
+     "cue": "empat",
+     "expr": "yum",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "cue": "lima",
+   "bg": [
+    "#0f1530",
+    "#2a2f6a"
+   ],
+   "titles": [
+    {
+     "text": "#5 PENAT + TIDUR LEWAT",
+     "cue": "lima",
+     "style": "yellow",
+     "size": 70
+    },
+    {
+     "text": "KURANG TIDUR = ESOK LAGI LAPAR",
+     "cue": "kurang",
+     "style": "red",
+     "size": 54
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "moon",
+     "x": 820,
+     "y": 430,
+     "s": 0.7,
+     "cue": "tidur",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "x": 820,
+     "y": 700,
+     "s": 0.6,
+     "cue": "lewat",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "tidur lewat",
+     "x": 820,
+     "y": 860,
+     "cue": "lewat",
+     "size": 36,
+     "bg": "white"
+    },
+    {
+     "type": "glow",
+     "x": 330,
+     "y": 860,
+     "r": 280,
+     "cue": "lima",
+     "color": "rgba(124,92,214,0.4)"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#ef7aa1",
+     "x": 330,
+     "y": 920,
+     "s": 1.1,
+     "cue": "lima",
+     "expr": "sleepy",
+     "pose": "head",
+     "exprs": [
+      {
+       "cue": "lapar",
+       "expr": "worried"
+      }
+     ],
+     "poses": [
+      {
+       "cue": "lapar",
+       "pose": "belly"
+      }
+     ]
+    },
+    {
+     "type": "thought",
+     "x": 800,
+     "y": 1090,
+     "w": 240,
+     "h": 170,
+     "icon": "donut",
+     "is": 0.5,
+     "tail": "left",
+     "cue": "lapar",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "plus",
+   "bg": [
+    "#14203a",
+    "#2c4466"
+   ],
+   "titles": [
+    {
+     "text": "BONUS: LEPAS 30, OTOT BERKURANG",
+     "cue": "plus",
+     "style": "yellow",
+     "size": 54
+    }
+   ],
+   "items": [
+    {
+     "type": "pill",
+     "text": "kalau tak angkat berat",
+     "x": 540,
+     "y": 340,
+     "cue": "kalau",
+     "size": 36,
+     "bg": "white"
+    },
+    {
+     "type": "icon",
+     "name": "muscle",
+     "x": 300,
+     "y": 620,
+     "s": 0.8,
+     "cue": "otot",
+     "burst": true,
+     "dimCue": "berkurang"
+    },
+    {
+     "type": "arrow",
+     "x": 470,
+     "y": 620,
+     "len": 150,
+     "color": "red",
+     "cue": "berkurang"
+    },
+    {
+     "type": "icon",
+     "name": "muscle",
+     "x": 780,
+     "y": 620,
+     "s": 0.45,
+     "cue": "berkurang",
+     "delay": 0.3
+    },
+    {
+     "type": "bar",
+     "x": 540,
+     "y": 900,
+     "w": 820,
+     "h": 56,
+     "label": "Kalori yang badan bakar",
+     "value": "kurang",
+     "fill": 0.45,
+     "color": "red",
+     "cue": "bakar"
+    },
+    {
+     "type": "icon",
+     "name": "dumbbell",
+     "x": 540,
+     "y": 1090,
+     "s": 0.65,
+     "cue": "angkat",
+     "burst": true,
+     "float": true
+    }
+   ]
+  },
+  {
+   "cue": "tengok",
+   "bg": [
+    "#0f3a3a",
+    "#2c6e5a"
+   ],
+   "titles": [
+    {
+     "text": "BUKAN YOU YANG LEMAH",
+     "cue": "tengok",
+     "style": "green",
+     "size": 64
+    },
+    {
+     "text": "SISTEM HARIAN YANG TAK SET",
+     "cue": "sistem",
+     "style": "yellow",
+     "size": 58
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 300,
+     "y": 860,
+     "r": 280,
+     "cue": "tengok",
+     "color": "rgba(46,194,126,0.35)"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#ef7aa1",
+     "x": 300,
+     "y": 920,
+     "s": 1.1,
+     "cue": "tengok",
+     "expr": "happy",
+     "pose": "hips",
+     "poses": [
+      {
+       "cue": "senang",
+       "pose": "wave"
+      }
+     ],
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Sistem makan",
+     "x": 780,
+     "y": 560,
+     "w": 460,
+     "h": 110,
+     "icon": "check",
+     "cue": "bila",
+     "anim": "slide"
+    },
+    {
+     "type": "card",
+     "text": "Sistem gerak",
+     "x": 780,
+     "y": 710,
+     "w": 460,
+     "h": 110,
+     "icon": "check",
+     "cue": "bila",
+     "delay": 0.4,
+     "anim": "slide"
+    },
+    {
+     "type": "card",
+     "text": "Sistem tidur",
+     "x": 780,
+     "y": 860,
+     "w": 460,
+     "h": 110,
+     "icon": "check",
+     "cue": "bila",
+     "delay": 0.8,
+     "anim": "slide"
+    },
+    {
+     "type": "pill",
+     "text": "= turun berat lagi senang",
+     "x": 780,
+     "y": 1020,
+     "cue": "senang",
+     "size": 36,
+     "bg": "green",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "tahu",
+   "lead": 0.4,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "NAK TURUN BERAT?",
+     "cue": "tahu",
+     "delay": -0.25,
+     "style": "yellow",
+     "size": 84
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 600,
+     "y": 640,
+     "cue": "tahu",
+     "delay": -0.25
+    },
+    {
+     "type": "icon",
+     "name": "plate",
+     "x": 600,
+     "y": 640,
+     "s": 1.3,
+     "cue": "program",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "tape",
+     "x": 850,
+     "y": 470,
+     "s": 0.5,
+     "cue": "turun",
+     "rot": 0.25
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#ef7aa1",
+     "x": 210,
+     "y": 900,
+     "s": 0.85,
+     "cue": "tahu",
+     "delay": -0.25,
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "type": "pill",
+     "text": "program coaching turun berat",
+     "x": 600,
+     "y": 900,
+     "cue": "coaching",
+     "size": 36,
+     "bg": "white"
+    },
+    {
+     "type": "pill",
+     "text": "COMMENT \"MEAL PLAN\"",
+     "x": 540,
+     "y": 1040,
+     "cue": "comment",
+     "size": 58,
+     "bg": "yellow",
+     "burst": true,
+     "pulse": true
+    },
+    {
+     "type": "pill",
+     "text": "saya send kat you",
+     "x": 540,
+     "y": 1165,
+     "cue": "send",
+     "size": 38,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "after": "end",
+   "gap": 0.5,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "COMMENT \"MEAL PLAN\"",
+     "style": "yellow",
+     "size": 84
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 540,
+     "y": 680
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#ef7aa1",
+     "x": 540,
+     "y": 760,
+     "s": 0.95,
+     "cue": null,
+     "pose": "wave",
+     "expr": "happy"
+    },
+    {
+     "type": "handle",
+     "x": 540,
+     "y": 1130,
+     "delay": 0.2,
+     "text": "info program coaching, terus dalam DM"
+    }
+   ]
+  }
+ ]
+}
