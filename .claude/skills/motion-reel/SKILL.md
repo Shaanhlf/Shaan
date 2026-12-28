@@ -69,3 +69,6 @@ Every topic: detailed and informative, more animation, a cartoon character in mo
 - Niche (Shaan, 24 Dec): wanita bekerja 30-an yang susah turun berat. Default character: woman in hijab; vary `top`/`scarf` colours per reel.
 - More items: `wedge` (pie slice `a0`..`a1` in turns from the top, `r`, `color`, `text`; stack a white full wedge under three for a "formula pinggan").
 - More icons: desk, lunchbox, karipap, cake, roticanai, tosai, noodles (`soup: true` for a bowl), bottle, fridge (`open`), chips, apple; tehtarik `tehO: true` draws teh o with lemon.
+- More icons: cup (`kind`: americano | latte | caramel | frappe), ring, nugget, tyre (`flat: true`), kid, tauhu, fish, oats, veg (frozen bag), bread, can (tuna), biscuit.
+- Exercise loops on a `person`: `ex: "squat" | "march" | "push"` (with `speed`; push leans toward a `wall` item placed ~260px to the right at s 1). `pants: true` draws two legs instead of the skirt (automatic with `ex`). `bridge` item: lying woman doing a glute bridge (`top`, `scarf`, `bottom`, `speed`). `wall` item: `h`.
+- Card icons only render check (others show "?"); to show a "no" card use `markCue` + `mark: "x"`.

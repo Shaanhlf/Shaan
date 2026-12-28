@@ -1,0 +1,965 @@
+{
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "tail": 3.4,
+ "progress": true,
+ "zoom": 0.035,
+ "scenes": [
+  {
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "LEPAS KAHWIN",
+     "cue": "lepas",
+     "size": 84
+    },
+    {
+     "text": "BERAT NAIK 5 KG?",
+     "cue": "naik",
+     "style": "yellow",
+     "size": 76
+    },
+    {
+     "text": "YOU TAK SORANG",
+     "cue": "sorang",
+     "style": "green",
+     "size": 70
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 860,
+     "r": 340,
+     "cue": "lepas"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#ef7aa1",
+     "scarf": "#7c5cd6",
+     "x": 360,
+     "y": 920,
+     "s": 1.0,
+     "cue": "lepas",
+     "expr": "happy",
+     "pose": "wave",
+     "exprs": [
+      {
+       "cue": "naik",
+       "expr": "shock"
+      }
+     ],
+     "poses": [
+      {
+       "cue": "naik",
+       "pose": "head"
+      }
+     ],
+     "bellys": [
+      {
+       "cue": "naik",
+       "belly": 0.8
+      }
+     ]
+    },
+    {
+     "type": "person",
+     "gender": "man",
+     "top": "#4f8cff",
+     "bottom": "#2b3150",
+     "x": 730,
+     "y": 920,
+     "s": 1.0,
+     "cue": "lepas",
+     "delay": 0.2,
+     "expr": "happy",
+     "pose": "wave",
+     "exprs": [
+      {
+       "cue": "naik",
+       "expr": "shock"
+      }
+     ],
+     "bellys": [
+      {
+       "cue": "naik",
+       "belly": 0.8
+      }
+     ]
+    },
+    {
+     "type": "icon",
+     "name": "ring",
+     "x": 540,
+     "y": 470,
+     "s": 0.55,
+     "cue": "kahwin",
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 400,
+     "y": 450,
+     "s": 0.3,
+     "cue": "kahwin",
+     "delay": 0.3,
+     "float": true
+    },
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 690,
+     "y": 450,
+     "s": 0.3,
+     "cue": "kahwin",
+     "delay": 0.4,
+     "float": true
+    },
+    {
+     "type": "icon",
+     "name": "scale",
+     "x": 880,
+     "y": 560,
+     "s": 0.45,
+     "cue": "kilo",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "+5 kg",
+     "x": 880,
+     "y": 700,
+     "cue": "kilo",
+     "size": 44,
+     "bg": "red",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "ramai pasangan alami ni",
+     "x": 540,
+     "y": 1150,
+     "cue": "pasangan",
+     "size": 40,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "cue": "satu",
+   "bg": [
+    "#14203a",
+    "#2c4466"
+   ],
+   "titles": [
+    {
+     "text": "#1 PORTION IKUT SUAMI",
+     "cue": "satu",
+     "style": "yellow",
+     "size": 68
+    }
+   ],
+   "items": [
+    {
+     "type": "person",
+     "gender": "man",
+     "top": "#4f8cff",
+     "bottom": "#2b3150",
+     "x": 280,
+     "y": 800,
+     "s": 0.85,
+     "cue": "satu",
+     "expr": "yum",
+     "pose": "hold"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#ef7aa1",
+     "scarf": "#7c5cd6",
+     "x": 780,
+     "y": 800,
+     "s": 0.85,
+     "cue": "you",
+     "expr": "yum",
+     "pose": "hold"
+    },
+    {
+     "type": "icon",
+     "name": "nasilemak",
+     "x": 280,
+     "y": 430,
+     "s": 0.5,
+     "cue": "sepinggan",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "nasilemak",
+     "x": 780,
+     "y": 430,
+     "s": 0.5,
+     "cue": "you",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "sepinggan penuh",
+     "x": 280,
+     "y": 950,
+     "cue": "penuh",
+     "size": 36,
+     "bg": "white"
+    },
+    {
+     "type": "pill",
+     "text": "sama banyak",
+     "x": 780,
+     "y": 950,
+     "cue": "sama.",
+     "size": 36,
+     "bg": "red"
+    },
+    {
+     "type": "bar",
+     "x": 540,
+     "y": 1050,
+     "w": 860,
+     "h": 50,
+     "label": "Keperluan kalori suami",
+     "value": "lebih tinggi",
+     "fill": 0.85,
+     "color": "#4f8cff",
+     "cue": "keperluan"
+    },
+    {
+     "type": "bar",
+     "x": 540,
+     "y": 1170,
+     "w": 860,
+     "h": 50,
+     "label": "Keperluan kalori wanita",
+     "value": "lebih rendah",
+     "fill": 0.65,
+     "color": "pink",
+     "cue": "rendah"
+    }
+   ]
+  },
+  {
+   "cue": "dua",
+   "bg": [
+    "#0f1530",
+    "#2a2f6a"
+   ],
+   "titles": [
+    {
+     "text": "#2 MAKAN MALAM LEWAT",
+     "cue": "dua",
+     "style": "yellow",
+     "size": 66
+    },
+    {
+     "text": "TERUS DEPAN TV",
+     "cue": "terus",
+     "style": "red",
+     "size": 64
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "moon",
+     "x": 850,
+     "y": 440,
+     "s": 0.6,
+     "cue": "malam",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "x": 230,
+     "y": 440,
+     "s": 0.5,
+     "cue": "lewat",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "10 malam",
+     "x": 230,
+     "y": 580,
+     "cue": "lewat",
+     "size": 36,
+     "bg": "white"
+    },
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 880,
+     "r": 300,
+     "cue": "dua"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#ef7aa1",
+     "scarf": "#7c5cd6",
+     "x": 420,
+     "y": 920,
+     "s": 0.95,
+     "cue": "dua",
+     "expr": "yum",
+     "pose": "hold",
+     "exprs": [
+      {
+       "cue": "duduk",
+       "expr": "sleepy"
+      }
+     ],
+     "poses": [
+      {
+       "cue": "duduk",
+       "pose": "down"
+      }
+     ]
+    },
+    {
+     "type": "person",
+     "gender": "man",
+     "top": "#4f8cff",
+     "bottom": "#2b3150",
+     "x": 700,
+     "y": 920,
+     "s": 0.95,
+     "cue": "dua",
+     "delay": 0.2,
+     "expr": "yum",
+     "pose": "hold",
+     "exprs": [
+      {
+       "cue": "duduk",
+       "expr": "sleepy"
+      }
+     ],
+     "poses": [
+      {
+       "cue": "duduk",
+       "pose": "down"
+      }
+     ]
+    },
+    {
+     "type": "icon",
+     "name": "laptop",
+     "x": 540,
+     "y": 470,
+     "s": 0.5,
+     "cue": "tv.",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "TV",
+     "x": 540,
+     "y": 570,
+     "cue": "tv.",
+     "size": 36,
+     "bg": "yellow"
+    }
+   ]
+  },
+  {
+   "cue": "tiga",
+   "bg": [
+    "#2b1d3f",
+    "#6a3a55"
+   ],
+   "titles": [
+    {
+     "text": "#3 DATE = MESTI MAKAN",
+     "cue": "tiga",
+     "style": "yellow",
+     "size": 68
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 980,
+     "r": 260,
+     "cue": "tiga"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#ef7aa1",
+     "scarf": "#7c5cd6",
+     "x": 400,
+     "y": 1000,
+     "s": 0.8,
+     "cue": "tiga",
+     "expr": "happy",
+     "pose": "hold"
+    },
+    {
+     "type": "person",
+     "gender": "man",
+     "top": "#4f8cff",
+     "bottom": "#2b3150",
+     "x": 690,
+     "y": 1000,
+     "s": 0.8,
+     "cue": "tiga",
+     "delay": 0.2,
+     "expr": "happy",
+     "pose": "hold"
+    },
+    {
+     "type": "icon",
+     "name": "cake",
+     "x": 210,
+     "y": 500,
+     "s": 0.55,
+     "cue": "supper",
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "pill",
+     "text": "supper",
+     "x": 210,
+     "y": 640,
+     "cue": "supper",
+     "size": 38,
+     "bg": "white"
+    },
+    {
+     "type": "icon",
+     "name": "donut",
+     "x": 540,
+     "y": 500,
+     "s": 0.5,
+     "cue": "dessert",
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "pill",
+     "text": "dessert",
+     "x": 540,
+     "y": 640,
+     "cue": "dessert",
+     "size": 38,
+     "bg": "white"
+    },
+    {
+     "type": "icon",
+     "name": "boba",
+     "x": 870,
+     "y": 500,
+     "s": 0.5,
+     "cue": "minuman",
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "pill",
+     "text": "minuman manis",
+     "x": 870,
+     "y": 640,
+     "cue": "manis",
+     "size": 36,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "cue": "empat",
+   "bg": [
+    "#0f3a3a",
+    "#2c6e5a"
+   ],
+   "titles": [
+    {
+     "text": "#4 \"DAH SETTLE\"",
+     "cue": "empat",
+     "style": "yellow",
+     "size": 72
+    },
+    {
+     "text": "TAK ADA PRESSURE",
+     "cue": "pressure",
+     "style": "red",
+     "size": 62
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 320,
+     "y": 880,
+     "r": 280,
+     "cue": "empat"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#ef7aa1",
+     "scarf": "#7c5cd6",
+     "x": 320,
+     "y": 920,
+     "s": 1.05,
+     "cue": "empat",
+     "expr": "happy",
+     "pose": "shrug",
+     "belly": 0.5
+    },
+    {
+     "type": "thought",
+     "x": 780,
+     "y": 560,
+     "w": 320,
+     "h": 240,
+     "icon": "ring",
+     "is": 0.45,
+     "tail": "left",
+     "cue": "settle",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "tak payah jaga badan dah",
+     "x": 760,
+     "y": 820,
+     "cue": "jaga",
+     "size": 34,
+     "bg": "white"
+    },
+    {
+     "type": "icon",
+     "name": "tape",
+     "x": 780,
+     "y": 1000,
+     "s": 0.5,
+     "cue": "badan.",
+     "rot": 0.2
+    },
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 880,
+     "y": 940,
+     "s": 0.4,
+     "cue": "badan.",
+     "delay": 0.3,
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "lima",
+   "bg": [
+    "#2a1a14",
+    "#6b4a35"
+   ],
+   "titles": [
+    {
+     "text": "#5 RUTIN BERUBAH",
+     "cue": "lima",
+     "style": "yellow",
+     "size": 72
+    }
+   ],
+   "items": [
+    {
+     "type": "card",
+     "text": "Dulu: pergi gym",
+     "x": 650,
+     "y": 520,
+     "w": 680,
+     "h": 110,
+     "cue": "dulu",
+     "markCue": "sekarang",
+     "mark": "x"
+    },
+    {
+     "type": "icon",
+     "name": "dumbbell",
+     "x": 160,
+     "y": 520,
+     "s": 0.6,
+     "cue": "gym"
+    },
+    {
+     "type": "card",
+     "text": "Sekarang: urus rumah",
+     "x": 650,
+     "y": 690,
+     "w": 680,
+     "h": 110,
+     "icon": "check",
+     "cue": "sekarang",
+     "anim": "slide"
+    },
+    {
+     "type": "icon",
+     "name": "fridge",
+     "x": 160,
+     "y": 690,
+     "s": 0.45,
+     "cue": "urus"
+    },
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 1000,
+     "r": 220,
+     "cue": "sibuk"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#ef7aa1",
+     "scarf": "#7c5cd6",
+     "x": 540,
+     "y": 1030,
+     "s": 0.75,
+     "cue": "sibuk",
+     "expr": "worried",
+     "pose": "head",
+     "shakeCue": "rumah."
+    }
+   ]
+  },
+  {
+   "cue": "apa",
+   "bg": [
+    "#0f3a3a",
+    "#2c6e5a"
+   ],
+   "titles": [
+    {
+     "text": "SO APA NAK BUAT?",
+     "cue": "apa",
+     "style": "yellow",
+     "size": 72
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "plate",
+     "x": 130,
+     "y": 420,
+     "s": 0.5,
+     "cue": "ambil",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Pinggan lebih kecil dari suami",
+     "x": 650,
+     "y": 420,
+     "w": 720,
+     "h": 110,
+     "icon": "check",
+     "cue": "ambil",
+     "anim": "slide"
+    },
+    {
+     "type": "icon",
+     "name": "shoe",
+     "x": 130,
+     "y": 600,
+     "s": 0.55,
+     "cue": "jalan",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Date aktif: jalan lepas makan",
+     "x": 650,
+     "y": 600,
+     "w": 720,
+     "h": 110,
+     "icon": "check",
+     "cue": "jadikan",
+     "anim": "slide"
+    },
+    {
+     "type": "icon",
+     "name": "spoon",
+     "x": 130,
+     "y": 780,
+     "s": 0.55,
+     "cue": "masak",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Masak sama-sama, menu ringan",
+     "x": 650,
+     "y": 780,
+     "w": 720,
+     "h": 110,
+     "icon": "check",
+     "cue": "masak",
+     "anim": "slide"
+    },
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 130,
+     "y": 960,
+     "s": 0.5,
+     "cue": "goal",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Set goal sebagai pasangan",
+     "x": 650,
+     "y": 960,
+     "w": 720,
+     "h": 110,
+     "icon": "check",
+     "cue": "goal",
+     "anim": "slide"
+    },
+    {
+     "type": "pill",
+     "text": "bukan sorang-sorang",
+     "x": 650,
+     "y": 1090,
+     "cue": "bukan",
+     "size": 36,
+     "bg": "green"
+    }
+   ]
+  },
+  {
+   "cue": "sihat",
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "SIHAT SAMA-SAMA",
+     "cue": "sihat",
+     "style": "green",
+     "size": 76
+    },
+    {
+     "text": "LAGI SENANG KONSISTEN",
+     "cue": "senang",
+     "style": "yellow",
+     "size": 64
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 540,
+     "y": 820,
+     "cue": "sihat"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#ef7aa1",
+     "scarf": "#7c5cd6",
+     "x": 390,
+     "y": 920,
+     "s": 1.0,
+     "cue": "sihat",
+     "expr": "happy",
+     "pose": "wave",
+     "burst": true
+    },
+    {
+     "type": "person",
+     "gender": "man",
+     "top": "#4f8cff",
+     "bottom": "#2b3150",
+     "x": 700,
+     "y": 920,
+     "s": 1.0,
+     "cue": "sihat",
+     "delay": 0.2,
+     "expr": "happy",
+     "pose": "wave"
+    },
+    {
+     "type": "icon",
+     "name": "heart",
+     "x": 545,
+     "y": 480,
+     "s": 0.45,
+     "cue": "sama",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "shoe",
+     "x": 250,
+     "y": 500,
+     "s": 0.4,
+     "cue": "konsisten",
+     "float": true
+    },
+    {
+     "type": "icon",
+     "name": "plate",
+     "x": 840,
+     "y": 500,
+     "s": 0.4,
+     "cue": "konsisten",
+     "float": true,
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "cue": "tahu",
+   "lead": 0.4,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "NAK TURUN BERAT?",
+     "cue": "tahu",
+     "delay": -0.25,
+     "style": "yellow",
+     "size": 84
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 600,
+     "y": 640,
+     "cue": "tahu",
+     "delay": -0.25
+    },
+    {
+     "type": "icon",
+     "name": "plate",
+     "x": 600,
+     "y": 640,
+     "s": 1.3,
+     "cue": "program",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "tape",
+     "x": 850,
+     "y": 470,
+     "s": 0.5,
+     "cue": "turun",
+     "rot": 0.25
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#ef7aa1",
+     "scarf": "#7c5cd6",
+     "x": 210,
+     "y": 900,
+     "s": 0.85,
+     "cue": "tahu",
+     "delay": -0.25,
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "type": "pill",
+     "text": "program coaching turun berat",
+     "x": 600,
+     "y": 900,
+     "cue": "coaching",
+     "size": 36,
+     "bg": "white"
+    },
+    {
+     "type": "pill",
+     "text": "COMMENT \"MEAL PLAN\"",
+     "x": 540,
+     "y": 1040,
+     "cue": "comment",
+     "size": 58,
+     "bg": "yellow",
+     "burst": true,
+     "pulse": true
+    },
+    {
+     "type": "pill",
+     "text": "saya send kat you",
+     "x": 540,
+     "y": 1165,
+     "cue": "send",
+     "size": 38,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "after": "end",
+   "gap": 0.5,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "COMMENT \"MEAL PLAN\"",
+     "style": "yellow",
+     "size": 84
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 540,
+     "y": 680
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#ef7aa1",
+     "scarf": "#7c5cd6",
+     "x": 540,
+     "y": 760,
+     "s": 0.95,
+     "cue": null,
+     "pose": "wave",
+     "expr": "happy"
+    },
+    {
+     "type": "handle",
+     "x": 540,
+     "y": 1130,
+     "delay": 0.2,
+     "text": "info program coaching, terus dalam DM"
+    }
+   ]
+  }
+ ]
+}

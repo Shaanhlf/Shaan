@@ -1,0 +1,847 @@
+{
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "tail": 3.4,
+ "progress": true,
+ "zoom": 0.035,
+ "scenes": [
+  {
+   "bg": [
+    "#14203a",
+    "#2c4466"
+   ],
+   "titles": [
+    {
+     "text": "TAKDE MASA PERGI GYM?",
+     "cue": "takde",
+     "size": 70
+    },
+    {
+     "text": "15 MINIT DI RUMAH",
+     "cue": "lima",
+     "style": "yellow",
+     "size": 80
+    },
+    {
+     "text": "CUKUP UNTUK MULA",
+     "cue": "cukup",
+     "style": "green",
+     "size": 72
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 330,
+     "y": 900,
+     "r": 280,
+     "cue": "takde"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#4f8cff",
+     "bottom": "#7c5cd6",
+     "x": 330,
+     "y": 950,
+     "s": 1.05,
+     "cue": "takde",
+     "expr": "worried",
+     "pose": "head",
+     "exprs": [
+      {
+       "cue": "lima",
+       "expr": "happy"
+      }
+     ],
+     "poses": [
+      {
+       "cue": "lima",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "type": "icon",
+     "name": "dumbbell",
+     "x": 800,
+     "y": 500,
+     "s": 0.6,
+     "cue": "gym",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 900,
+     "y": 430,
+     "s": 0.45,
+     "cue": "gym",
+     "delay": 0.3,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "clock",
+     "x": 800,
+     "y": 820,
+     "s": 0.7,
+     "cue": "minit",
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "pill",
+     "text": "15 min",
+     "x": 800,
+     "y": 1000,
+     "cue": "minit",
+     "size": 50,
+     "bg": "yellow",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "buat",
+   "bg": [
+    "#2b1d3f",
+    "#6a3a55"
+   ],
+   "titles": [
+    {
+     "text": "4 GERAKAN, FORMAT SENANG",
+     "cue": "buat",
+     "style": "yellow",
+     "size": 62
+    }
+   ],
+   "items": [
+    {
+     "type": "bar",
+     "x": 540,
+     "y": 500,
+     "w": 860,
+     "h": 70,
+     "label": "BUAT",
+     "value": "40 saat",
+     "fill": 0.67,
+     "color": "green",
+     "cue": "puluh",
+     "dur": 1.2
+    },
+    {
+     "type": "bar",
+     "x": 540,
+     "y": 660,
+     "w": 860,
+     "h": 70,
+     "label": "REHAT",
+     "value": "20 saat",
+     "fill": 0.33,
+     "color": "#4f8cff",
+     "cue": "rehat,",
+     "dur": 0.8
+    },
+    {
+     "type": "pill",
+     "text": "x 3 PUSINGAN",
+     "x": 540,
+     "y": 840,
+     "cue": "ulang",
+     "size": 64,
+     "bg": "yellow",
+     "burst": true,
+     "pulse": true
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#4f8cff",
+     "bottom": "#7c5cd6",
+     "x": 300,
+     "y": 1080,
+     "s": 0.5,
+     "cue": "empat",
+     "ex": "squat"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#4f8cff",
+     "bottom": "#7c5cd6",
+     "x": 780,
+     "y": 1080,
+     "s": 0.5,
+     "cue": "empat",
+     "ex": "march"
+    }
+   ]
+  },
+  {
+   "cue": "satu",
+   "bg": [
+    "#0f3a3a",
+    "#2c6e5a"
+   ],
+   "titles": [
+    {
+     "text": "#1 SQUAT",
+     "cue": "satu",
+     "style": "yellow",
+     "size": 84
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 360,
+     "y": 880,
+     "r": 300,
+     "cue": "satu"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#4f8cff",
+     "bottom": "#7c5cd6",
+     "x": 360,
+     "y": 900,
+     "s": 1.15,
+     "cue": "satu",
+     "ex": "squat",
+     "speed": 2.6,
+     "expr": "happy"
+    },
+    {
+     "type": "pill",
+     "text": "macam nak duduk kerusi",
+     "x": 780,
+     "y": 520,
+     "cue": "kerusi",
+     "size": 36,
+     "bg": "white",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "turun... bangun",
+     "x": 780,
+     "y": 640,
+     "cue": "bangun",
+     "size": 40,
+     "bg": "green",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "muscle",
+     "x": 790,
+     "y": 860,
+     "s": 0.5,
+     "cue": "kuatkan",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "peha + punggung",
+     "x": 790,
+     "y": 1040,
+     "cue": "peha",
+     "size": 40,
+     "bg": "yellow",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "dua",
+   "bg": [
+    "#2a1a14",
+    "#6b4a35"
+   ],
+   "titles": [
+    {
+     "text": "#2 PUSH UP DINDING",
+     "cue": "dua",
+     "style": "yellow",
+     "size": 74
+    }
+   ],
+   "items": [
+    {
+     "type": "wall",
+     "x": 610,
+     "y": 800,
+     "h": 620,
+     "cue": "dua"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#4f8cff",
+     "bottom": "#7c5cd6",
+     "x": 330,
+     "y": 930,
+     "s": 1.05,
+     "cue": "dua",
+     "ex": "push",
+     "speed": 2.4,
+     "expr": "happy"
+    },
+    {
+     "type": "pill",
+     "text": "tangan kat dinding",
+     "x": 830,
+     "y": 520,
+     "cue": "tangan",
+     "size": 34,
+     "bg": "white",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "turun naik perlahan",
+     "x": 830,
+     "y": 1100,
+     "cue": "perlahan",
+     "size": 34,
+     "bg": "green",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "tiga",
+   "bg": [
+    "#0f1530",
+    "#2a2f6a"
+   ],
+   "titles": [
+    {
+     "text": "#3 GLUTE BRIDGE",
+     "cue": "tiga",
+     "style": "yellow",
+     "size": 78
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 800,
+     "r": 320,
+     "cue": "tiga"
+    },
+    {
+     "type": "bridge",
+     "x": 540,
+     "y": 780,
+     "s": 1.4,
+     "cue": "tiga",
+     "top": "#2ec27e",
+     "scarf": "#4f8cff",
+     "bottom": "#7c5cd6"
+    },
+    {
+     "type": "pill",
+     "text": "1. baring",
+     "x": 190,
+     "y": 1040,
+     "cue": "baring",
+     "size": 36,
+     "bg": "white",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "2. angkat pinggul",
+     "x": 530,
+     "y": 1040,
+     "cue": "angkat",
+     "size": 36,
+     "bg": "yellow",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "3. tahan",
+     "x": 870,
+     "y": 1040,
+     "cue": "tahan",
+     "size": 36,
+     "bg": "green",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "empat",
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "#4 MARCH TEMPAT SAMA",
+     "cue": "empat",
+     "style": "yellow",
+     "size": 70
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 360,
+     "y": 880,
+     "r": 300,
+     "cue": "empat"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#4f8cff",
+     "bottom": "#7c5cd6",
+     "x": 360,
+     "y": 900,
+     "s": 1.15,
+     "cue": "empat",
+     "ex": "march",
+     "speed": 5,
+     "expr": "happy"
+    },
+    {
+     "type": "pill",
+     "text": "lutut tinggi",
+     "x": 800,
+     "y": 620,
+     "cue": "lutut",
+     "size": 44,
+     "bg": "white",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "ayun tangan",
+     "x": 800,
+     "y": 780,
+     "cue": "ayun",
+     "size": 44,
+     "bg": "green",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "fire",
+     "x": 800,
+     "y": 980,
+     "s": 0.45,
+     "cue": "tangan.",
+     "burst": true,
+     "float": true
+    }
+   ]
+  },
+  {
+   "cue": "total",
+   "bg": [
+    "#0f3a3a",
+    "#2c6e5a"
+   ],
+   "titles": [
+    {
+     "text": "TOTAL MASA",
+     "cue": "total",
+     "style": "yellow",
+     "size": 76
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "12 min",
+     "x": 300,
+     "y": 480,
+     "size": 96,
+     "color": "white",
+     "cue": "dua"
+    },
+    {
+     "type": "text",
+     "text": "+ 3 min",
+     "x": 760,
+     "y": 480,
+     "size": 80,
+     "color": "white",
+     "cue": "warm"
+    },
+    {
+     "type": "pill",
+     "text": "warm up",
+     "x": 760,
+     "y": 580,
+     "cue": "warm",
+     "size": 36,
+     "bg": "white"
+    },
+    {
+     "type": "text",
+     "text": "= 15 MINIT",
+     "x": 540,
+     "y": 720,
+     "size": 120,
+     "color": "green",
+     "cue": "jadi"
+    },
+    {
+     "type": "icon",
+     "name": "calendar",
+     "x": 540,
+     "y": 1000,
+     "s": 0.7,
+     "cue": "kali",
+     "mark": [
+      0,
+      2,
+      4
+     ],
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "3x seminggu",
+     "x": 540,
+     "y": 1160,
+     "cue": "seminggu.",
+     "size": 46,
+     "bg": "yellow",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "bila",
+   "bg": [
+    "#2b1d3f",
+    "#6a3a55"
+   ],
+   "titles": [
+    {
+     "text": "DAH SENANG? NAIK LEVEL",
+     "cue": "bila",
+     "style": "yellow",
+     "size": 64
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 340,
+     "y": 880,
+     "r": 300,
+     "cue": "bila"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#4f8cff",
+     "bottom": "#7c5cd6",
+     "x": 340,
+     "y": 900,
+     "s": 1.1,
+     "cue": "bila",
+     "ex": "squat",
+     "speed": 2.6,
+     "expr": "happy"
+    },
+    {
+     "type": "icon",
+     "name": "bottle",
+     "x": 800,
+     "y": 560,
+     "s": 0.6,
+     "cue": "botol",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "botol air",
+     "x": 800,
+     "y": 750,
+     "cue": "botol",
+     "size": 40,
+     "bg": "white"
+    },
+    {
+     "type": "icon",
+     "name": "dumbbell",
+     "x": 800,
+     "y": 920,
+     "s": 0.6,
+     "cue": "dumbbell",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "atau dumbbell",
+     "x": 800,
+     "y": 1060,
+     "cue": "dumbbell",
+     "size": 40,
+     "bg": "green"
+    }
+   ]
+  },
+  {
+   "cue": "otot",
+   "bg": [
+    "#2a1a14",
+    "#6b4a35"
+   ],
+   "titles": [
+    {
+     "text": "OTOT KUAT = BAKAR LEBIH",
+     "cue": "otot",
+     "style": "green",
+     "size": 64
+    },
+    {
+     "text": "WALAUPUN MASA REHAT",
+     "cue": "walaupun",
+     "style": "yellow",
+     "size": 64
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "muscle",
+     "x": 300,
+     "y": 560,
+     "s": 0.75,
+     "cue": "otot",
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "arrow",
+     "x": 480,
+     "y": 560,
+     "len": 150,
+     "color": "yellow",
+     "cue": "bakar"
+    },
+    {
+     "type": "icon",
+     "name": "fire",
+     "x": 780,
+     "y": 560,
+     "s": 0.7,
+     "cue": "bakar",
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "pill",
+     "text": "+ kalori",
+     "x": 780,
+     "y": 760,
+     "cue": "kalori,",
+     "size": 44,
+     "bg": "yellow"
+    },
+    {
+     "type": "icon",
+     "name": "bed",
+     "x": 540,
+     "y": 1000,
+     "s": 0.75,
+     "cue": "rehat.",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "save",
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "SAVE VIDEO NI",
+     "cue": "save",
+     "style": "yellow",
+     "size": 80
+    },
+    {
+     "text": "CUBA MALAM NI!",
+     "cue": "cuba",
+     "style": "green",
+     "size": 80
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 540,
+     "y": 820,
+     "cue": "save"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#4f8cff",
+     "bottom": "#7c5cd6",
+     "x": 540,
+     "y": 920,
+     "s": 1.15,
+     "cue": "save",
+     "ex": "march",
+     "speed": 5,
+     "expr": "happy",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "tahu",
+   "lead": 0.4,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "NAK TURUN BERAT?",
+     "cue": "tahu",
+     "delay": -0.25,
+     "style": "yellow",
+     "size": 84
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 600,
+     "y": 640,
+     "cue": "tahu",
+     "delay": -0.25
+    },
+    {
+     "type": "icon",
+     "name": "plate",
+     "x": 600,
+     "y": 640,
+     "s": 1.3,
+     "cue": "program",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "tape",
+     "x": 850,
+     "y": 470,
+     "s": 0.5,
+     "cue": "turun",
+     "rot": 0.25
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#4f8cff",
+     "bottom": "#7c5cd6",
+     "x": 210,
+     "y": 900,
+     "s": 0.85,
+     "cue": "tahu",
+     "delay": -0.25,
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "type": "pill",
+     "text": "program coaching turun berat",
+     "x": 600,
+     "y": 900,
+     "cue": "coaching",
+     "size": 36,
+     "bg": "white"
+    },
+    {
+     "type": "pill",
+     "text": "COMMENT \"MEAL PLAN\"",
+     "x": 540,
+     "y": 1040,
+     "cue": "comment",
+     "size": 58,
+     "bg": "yellow",
+     "burst": true,
+     "pulse": true
+    },
+    {
+     "type": "pill",
+     "text": "saya send kat you",
+     "x": 540,
+     "y": 1165,
+     "cue": "send",
+     "size": 38,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "after": "end",
+   "gap": 0.5,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "COMMENT \"MEAL PLAN\"",
+     "style": "yellow",
+     "size": 84
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 540,
+     "y": 680
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#2ec27e",
+     "scarf": "#4f8cff",
+     "bottom": "#7c5cd6",
+     "x": 540,
+     "y": 760,
+     "s": 0.95,
+     "cue": null,
+     "pose": "wave",
+     "expr": "happy"
+    },
+    {
+     "type": "handle",
+     "x": 540,
+     "y": 1130,
+     "delay": 0.2,
+     "text": "info program coaching, terus dalam DM"
+    }
+   ]
+  }
+ ]
+}

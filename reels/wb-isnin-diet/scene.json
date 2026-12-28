@@ -1,0 +1,849 @@
+{
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "tail": 3.4,
+ "progress": true,
+ "zoom": 0.035,
+ "scenes": [
+  {
+   "bg": [
+    "#2b1d3f",
+    "#6a3a55"
+   ],
+   "titles": [
+    {
+     "text": "\"ISNIN NANTI START DIET\"",
+     "cue": "isnin",
+     "size": 66
+    },
+    {
+     "text": "PERNAH CAKAP?",
+     "cue": "pernah",
+     "style": "yellow",
+     "size": 80
+    }
+   ],
+   "items": [
+    {
+     "type": "glow",
+     "x": 330,
+     "y": 900,
+     "r": 280,
+     "cue": "isnin"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#2ec27e",
+     "x": 330,
+     "y": 950,
+     "s": 1.05,
+     "cue": "isnin",
+     "expr": "happy",
+     "pose": "point",
+     "exprs": [
+      {
+       "cue": "pernah",
+       "expr": "worried"
+      }
+     ],
+     "poses": [
+      {
+       "cue": "pernah",
+       "pose": "head"
+      }
+     ]
+    },
+    {
+     "type": "thought",
+     "x": 790,
+     "y": 620,
+     "w": 320,
+     "h": 260,
+     "icon": "calendar",
+     "is": 0.5,
+     "tail": "left",
+     "cue": "isnin",
+     "delay": 0.3,
+     "burst": true,
+     "mark": [
+      0
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "ISNIN",
+     "x": 790,
+     "y": 820,
+     "cue": "start",
+     "size": 48,
+     "bg": "yellow",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "namanya",
+   "lead": 0.4,
+   "bg": [
+    "#0f1530",
+    "#2a2f6a"
+   ],
+   "titles": [
+    {
+     "text": "ALL OR NOTHING MINDSET",
+     "cue": "all",
+     "style": "red",
+     "size": 64
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "donut",
+     "x": 220,
+     "y": 480,
+     "s": 0.6,
+     "cue": "donut",
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "pill",
+     "text": "1 donut",
+     "x": 220,
+     "y": 640,
+     "cue": "donut",
+     "size": 40,
+     "bg": "white"
+    },
+    {
+     "type": "arrow",
+     "x": 380,
+     "y": 500,
+     "len": 200,
+     "color": "yellow",
+     "cue": "terus"
+    },
+    {
+     "type": "pill",
+     "text": "\"hari ni dah rosak\"",
+     "x": 780,
+     "y": 500,
+     "cue": "rosak",
+     "size": 40,
+     "bg": "red",
+     "burst": true
+    },
+    {
+     "type": "glow",
+     "x": 300,
+     "y": 960,
+     "r": 240,
+     "cue": "terus"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#2ec27e",
+     "x": 300,
+     "y": 1000,
+     "s": 0.85,
+     "cue": "terus",
+     "expr": "sad",
+     "pose": "head",
+     "exprs": [
+      {
+       "cue": "makan",
+       "expr": "yum"
+      }
+     ],
+     "poses": [
+      {
+       "cue": "makan",
+       "pose": "hold"
+      }
+     ]
+    },
+    {
+     "type": "icon",
+     "name": "cake",
+     "x": 680,
+     "y": 800,
+     "s": 0.45,
+     "cue": "semua",
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "icon",
+     "name": "chips",
+     "x": 880,
+     "y": 800,
+     "s": 0.45,
+     "cue": "semua",
+     "delay": 0.15,
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "icon",
+     "name": "boba",
+     "x": 680,
+     "y": 1020,
+     "s": 0.42,
+     "cue": "semua",
+     "delay": 0.3,
+     "burst": true,
+     "float": true
+    },
+    {
+     "type": "icon",
+     "name": "chocolate",
+     "x": 880,
+     "y": 1020,
+     "s": 0.42,
+     "cue": "semua",
+     "delay": 0.45,
+     "burst": true,
+     "float": true
+    }
+   ]
+  },
+  {
+   "cue": "tunggu",
+   "lead": 0.3,
+   "bg": [
+    "#2a1a14",
+    "#6b4a35"
+   ],
+   "titles": [
+    {
+     "text": "KITARAN YANG BIASA",
+     "cue": "tunggu",
+     "style": "yellow",
+     "size": 70
+    }
+   ],
+   "items": [
+    {
+     "type": "pill",
+     "text": "ISNIN: start ketat",
+     "x": 540,
+     "y": 440,
+     "cue": "ketat",
+     "size": 46,
+     "bg": "green",
+     "burst": true
+    },
+    {
+     "type": "arrow",
+     "x": 700,
+     "y": 500,
+     "len": 230,
+     "angle": 1.0,
+     "color": "yellow",
+     "cue": "rabu"
+    },
+    {
+     "type": "pill",
+     "text": "RABU: give up",
+     "x": 820,
+     "y": 800,
+     "cue": "rabu",
+     "size": 46,
+     "bg": "red",
+     "burst": true
+    },
+    {
+     "type": "arrow",
+     "x": 690,
+     "y": 860,
+     "len": 300,
+     "angle": 3.1416,
+     "color": "yellow",
+     "cue": "give"
+    },
+    {
+     "type": "pill",
+     "text": "makan je semua",
+     "x": 260,
+     "y": 800,
+     "cue": "ulang",
+     "size": 44,
+     "bg": "white",
+     "burst": true
+    },
+    {
+     "type": "arrow",
+     "x": 290,
+     "y": 730,
+     "len": 230,
+     "angle": -1.0,
+     "color": "yellow",
+     "cue": "ulang",
+     "delay": 0.3
+    },
+    {
+     "type": "pill",
+     "text": "ULANG",
+     "x": 540,
+     "y": 650,
+     "cue": "ulang",
+     "size": 56,
+     "bg": "yellow",
+     "delay": 0.5,
+     "pulse": true
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#2ec27e",
+     "x": 540,
+     "y": 1080,
+     "s": 0.55,
+     "cue": "ulang",
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "cue": "masalahnya",
+   "bg": [
+    "#0f3a3a",
+    "#2c6e5a"
+   ],
+   "titles": [
+    {
+     "text": "MASALAH SEBENAR",
+     "cue": "masalahnya",
+     "style": "yellow",
+     "size": 72
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "donut",
+     "x": 150,
+     "y": 520,
+     "s": 0.5,
+     "cue": "meal",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "1 meal TAK rosakkan progress",
+     "x": 620,
+     "y": 520,
+     "w": 700,
+     "h": 120,
+     "icon": "check",
+     "cue": "meal",
+     "anim": "slide"
+    },
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 150,
+     "y": 760,
+     "s": 0.55,
+     "cue": "give",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "GIVE UP = yang rosakkan",
+     "x": 620,
+     "y": 760,
+     "cue": "give",
+     "size": 48,
+     "bg": "red",
+     "burst": true,
+     "pulse": true
+    },
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 1060,
+     "r": 200,
+     "cue": "give"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#2ec27e",
+     "x": 540,
+     "y": 1090,
+     "s": 0.6,
+     "cue": "masalahnya",
+     "expr": "worried",
+     "pose": "head"
+    }
+   ]
+  },
+  {
+   "cue": "cuba",
+   "bg": [
+    "#14203a",
+    "#2c4466"
+   ],
+   "titles": [
+    {
+     "text": "CUBA FIKIR MACAM NI",
+     "cue": "cuba",
+     "style": "yellow",
+     "size": 68
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "tyre",
+     "x": 300,
+     "y": 620,
+     "s": 0.95,
+     "cue": "tayar",
+     "flat": true,
+     "burst": true,
+     "shakeCue": "pancit"
+    },
+    {
+     "type": "pill",
+     "text": "1 tayar pancit",
+     "x": 300,
+     "y": 820,
+     "cue": "pancit",
+     "size": 40,
+     "bg": "red"
+    },
+    {
+     "type": "icon",
+     "name": "tyre",
+     "x": 800,
+     "y": 460,
+     "s": 0.5,
+     "cue": "pancitkan",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "tyre",
+     "x": 800,
+     "y": 680,
+     "s": 0.5,
+     "cue": "pancitkan",
+     "delay": 0.15,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "tyre",
+     "x": 800,
+     "y": 900,
+     "s": 0.5,
+     "cue": "pancitkan",
+     "delay": 0.3,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "cross",
+     "x": 900,
+     "y": 400,
+     "s": 0.4,
+     "cue": "tiga",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "tak pancitkan 3 lagi kan?",
+     "x": 540,
+     "y": 1090,
+     "cue": "kan?",
+     "size": 44,
+     "bg": "white",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "so",
+   "bg": [
+    "#0f3a3a",
+    "#2c6e5a"
+   ],
+   "titles": [
+    {
+     "text": "TERLEBIH MAKAN? OKAY.",
+     "cue": "so",
+     "style": "yellow",
+     "size": 64
+    }
+   ],
+   "items": [
+    {
+     "type": "icon",
+     "name": "cake",
+     "x": 200,
+     "y": 470,
+     "s": 0.5,
+     "cue": "terlebih",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "terlebih",
+     "x": 200,
+     "y": 610,
+     "cue": "terlebih",
+     "size": 38,
+     "bg": "red"
+    },
+    {
+     "type": "arrow",
+     "x": 360,
+     "y": 480,
+     "len": 260,
+     "color": "yellow",
+     "cue": "meal"
+    },
+    {
+     "type": "icon",
+     "name": "plate",
+     "x": 820,
+     "y": 470,
+     "s": 0.55,
+     "cue": "seterusnya",
+     "burst": true
+    },
+    {
+     "type": "pill",
+     "text": "meal seterusnya: normal",
+     "x": 780,
+     "y": 630,
+     "cue": "normal",
+     "size": 38,
+     "bg": "green",
+     "burst": true
+    },
+    {
+     "type": "card",
+     "text": "Tunggu Isnin",
+     "x": 540,
+     "y": 820,
+     "w": 640,
+     "h": 110,
+     "cue": "tunggu",
+     "markCue": "isnin",
+     "mark": "x",
+     "anim": "slide"
+    },
+    {
+     "type": "card",
+     "text": "Skip makan (denda diri)",
+     "x": 540,
+     "y": 980,
+     "w": 640,
+     "h": 110,
+     "cue": "denda",
+     "markCue": "skip",
+     "mark": "x",
+     "anim": "slide"
+    }
+   ]
+  },
+  {
+   "cue": "target",
+   "bg": [
+    "#2b1d3f",
+    "#6a3a55"
+   ],
+   "titles": [
+    {
+     "text": "TARGET 80%, BUKAN 100%",
+     "cue": "target",
+     "style": "yellow",
+     "size": 64
+    }
+   ],
+   "items": [
+    {
+     "type": "wedge",
+     "x": 540,
+     "y": 600,
+     "r": 230,
+     "a0": 0,
+     "a1": 1,
+     "color": "rgba(255,255,255,0.18)",
+     "cue": "target"
+    },
+    {
+     "type": "wedge",
+     "x": 540,
+     "y": 600,
+     "r": 230,
+     "a0": 0,
+     "a1": 0.8,
+     "color": "green",
+     "text": "80%",
+     "size": 70,
+     "cue": "lapan"
+    },
+    {
+     "type": "pill",
+     "text": "cukup bagus!",
+     "x": 540,
+     "y": 880,
+     "cue": "seratus",
+     "size": 40,
+     "bg": "white",
+     "burst": true
+    },
+    {
+     "type": "line",
+     "x": 540,
+     "y": 1070,
+     "w": 820,
+     "h": 230,
+     "pts": [
+      [
+       -380,
+       -90
+      ],
+      [
+       -300,
+       -60
+      ],
+      [
+       -240,
+       -80
+      ],
+      [
+       -160,
+       -30
+      ],
+      [
+       -90,
+       -50
+      ],
+      [
+       -10,
+       0
+      ],
+      [
+       60,
+       -20
+      ],
+      [
+       140,
+       30
+      ],
+      [
+       210,
+       10
+      ],
+      [
+       290,
+       60
+      ],
+      [
+       380,
+       80
+      ]
+     ],
+     "color": "yellow",
+     "cue": "kira",
+     "dur": 3.0,
+     "ylabel": "berat",
+     "xlabel": "kira ikut MINGGU, bukan hari"
+    }
+   ]
+  },
+  {
+   "cue": "konsisten",
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "KONSISTEN BIASA-BIASA",
+     "cue": "konsisten",
+     "style": "green",
+     "size": 66
+    },
+    {
+     "text": "> PERFECT SEKEJAP",
+     "cue": "kalahkan",
+     "style": "yellow",
+     "size": 72
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 540,
+     "y": 820,
+     "cue": "konsisten"
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#2ec27e",
+     "x": 540,
+     "y": 920,
+     "s": 1.1,
+     "cue": "konsisten",
+     "expr": "happy",
+     "pose": "wave",
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "check",
+     "x": 820,
+     "y": 560,
+     "s": 0.6,
+     "cue": "kalahkan",
+     "burst": true
+    }
+   ]
+  },
+  {
+   "cue": "tahu",
+   "lead": 0.4,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "NAK TURUN BERAT?",
+     "cue": "tahu",
+     "delay": -0.25,
+     "style": "yellow",
+     "size": 84
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 600,
+     "y": 640,
+     "cue": "tahu",
+     "delay": -0.25
+    },
+    {
+     "type": "icon",
+     "name": "plate",
+     "x": 600,
+     "y": 640,
+     "s": 1.3,
+     "cue": "program",
+     "float": true,
+     "burst": true
+    },
+    {
+     "type": "icon",
+     "name": "tape",
+     "x": 850,
+     "y": 470,
+     "s": 0.5,
+     "cue": "turun",
+     "rot": 0.25
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#2ec27e",
+     "x": 210,
+     "y": 900,
+     "s": 0.85,
+     "cue": "tahu",
+     "delay": -0.25,
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "type": "pill",
+     "text": "program coaching turun berat",
+     "x": 600,
+     "y": 900,
+     "cue": "coaching",
+     "size": 36,
+     "bg": "white"
+    },
+    {
+     "type": "pill",
+     "text": "COMMENT \"MEAL PLAN\"",
+     "x": 540,
+     "y": 1040,
+     "cue": "comment",
+     "size": 58,
+     "bg": "yellow",
+     "burst": true,
+     "pulse": true
+    },
+    {
+     "type": "pill",
+     "text": "saya send kat you",
+     "x": 540,
+     "y": 1165,
+     "cue": "send",
+     "size": 38,
+     "bg": "white"
+    }
+   ]
+  },
+  {
+   "after": "end",
+   "gap": 0.5,
+   "bg": [
+    "#3a2347",
+    "#b0605a"
+   ],
+   "titles": [
+    {
+     "text": "COMMENT \"MEAL PLAN\"",
+     "style": "yellow",
+     "size": 84
+    }
+   ],
+   "items": [
+    {
+     "type": "sunburst",
+     "x": 540,
+     "y": 680
+    },
+    {
+     "type": "person",
+     "gender": "woman",
+     "top": "#7c5cd6",
+     "scarf": "#2ec27e",
+     "x": 540,
+     "y": 760,
+     "s": 0.95,
+     "cue": null,
+     "pose": "wave",
+     "expr": "happy"
+    },
+    {
+     "type": "handle",
+     "x": 540,
+     "y": 1130,
+     "delay": 0.2,
+     "text": "info program coaching, terus dalam DM"
+    }
+   ]
+  }
+ ]
+}
