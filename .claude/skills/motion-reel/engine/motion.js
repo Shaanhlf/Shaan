@@ -714,6 +714,21 @@
       shadow(ctx, 20, 8, 0.3); ctx.fillStyle = '#d9a05b'; ctx.beginPath(); ctx.arc(-40, 10, 80, 0, 7); ctx.fill(); ctx.beginPath(); ctx.arc(60, -20, 70, 0, 7); ctx.fill(); noShadow(ctx);
       ctx.fillStyle = '#5a3420'; [[-70, -10], [-30, 40], [-10, -20], [-60, 50], [40, -40], [80, 0], [60, -60]].forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x, y, 10, 0, 7); ctx.fill(); });
     },
+    pants(ctx, _f, it = {}) {
+      // work trousers with belt; it.loose shows a gap at the waist
+      shadow(ctx, 20, 8, 0.3); ctx.fillStyle = '#3a4a78';
+      ctx.beginPath(); ctx.moveTo(-100, -110); ctx.lineTo(100, -110); ctx.lineTo(115, 150); ctx.lineTo(18, 150); ctx.lineTo(0, -10); ctx.lineTo(-18, 150); ctx.lineTo(-115, 150); ctx.closePath(); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = '#5b3a24'; ctx.fillRect(-104, -130, 208, 30);
+      ctx.fillStyle = '#ffd23f'; rr(ctx, -22, -136, 44, 42, 6); ctx.fill(); ctx.fillStyle = '#5b3a24'; ctx.fillRect(-12, -126, 24, 22);
+      ctx.fillStyle = '#2b2233'; for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.arc(45 + i * 16, -115, 4, 0, 7); ctx.fill(); }
+      if (it.loose) { ctx.strokeStyle = '#2ec27e'; ctx.lineWidth = 8; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-150, -115); ctx.lineTo(-120, -115); ctx.moveTo(120, -115); ctx.lineTo(150, -115); ctx.moveTo(-150, -135); ctx.lineTo(-130, -150); ctx.moveTo(150, -135); ctx.lineTo(130, -150); ctx.stroke(); }
+    },
+    watch(ctx) {
+      shadow(ctx, 20, 8, 0.3); ctx.fillStyle = '#4f8cff'; rr(ctx, -40, -150, 80, 300, 26); ctx.fill(); noShadow(ctx);
+      ctx.fillStyle = '#c9ced8'; ctx.beginPath(); ctx.arc(0, 0, 78, 0, 7); ctx.fill();
+      ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(0, 0, 64, 0, 7); ctx.fill();
+      ctx.strokeStyle = '#2b3150'; ctx.lineWidth = 8; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -40); ctx.moveTo(0, 0); ctx.lineTo(30, 14); ctx.stroke();
+    },
     check(ctx) { badge(ctx, COL.green, (c) => { c.beginPath(); c.moveTo(-22, 2); c.lineTo(-6, 18); c.lineTo(24, -16); c.stroke(); }); },
     cross(ctx) { badge(ctx, COL.red, (c) => { c.beginPath(); c.moveTo(-17, -17); c.lineTo(17, 17); c.moveTo(17, -17); c.lineTo(-17, 17); c.stroke(); }); },
     question(ctx) { badge(ctx, COL.red, (c) => { c.fillStyle = '#fff'; c.font = `900 52px ${FONT}`; c.textAlign = 'center'; c.fillText('?', 0, 19); }); },
