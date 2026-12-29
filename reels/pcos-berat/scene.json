@@ -1,0 +1,459 @@
+{
+ "theme": "gold",
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "sig": "Shaan Fit Trainer",
+ "tail": 3.0,
+ "scenes": [
+  {
+   "img": "img/p1.jpg",
+   "imgY": 40,
+   "tag": "Tanda",
+   "titles": [
+    {
+     "kicker": "Period tak teratur",
+     "text": "Berat susah turun",
+     "cue": "period"
+    },
+    {
+     "kicker": "Mungkin ni",
+     "text": "PCOS",
+     "style": "gold",
+     "cue": "mungkin",
+     "size": 140
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "period tak teratur",
+     "x": 300,
+     "y": 470,
+     "cue": "period",
+     "size": 32,
+     "outline": true
+    },
+    {
+     "type": "gtag",
+     "text": "berat susah turun",
+     "x": 780,
+     "y": 470,
+     "cue": "berat",
+     "size": 32,
+     "outline": true
+    },
+    {
+     "type": "gtag",
+     "text": "jerawat",
+     "x": 300,
+     "y": 570,
+     "cue": "jerawat",
+     "size": 32,
+     "outline": true
+    },
+    {
+     "type": "gtag",
+     "text": "rambut gugur",
+     "x": 780,
+     "y": 570,
+     "cue": "rambut",
+     "size": 32,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "lebih",
+   "tag": "Fakta",
+   "titles": [
+    {
+     "kicker": "Lebih kurang",
+     "text": "1 dalam 10 wanita",
+     "style": "gold",
+     "cue": "lebih"
+    }
+   ],
+   "items": [
+    {
+     "type": "gdots",
+     "x": 540,
+     "y": 780,
+     "cue": "satu",
+     "n": 10,
+     "cols": 5,
+     "hi": 1,
+     "gapX": 170,
+     "gapY": 210,
+     "markCue": "wanita",
+     "anim": "fade"
+    },
+    {
+     "type": "gtag",
+     "text": "ramai tak tahu pun",
+     "x": 540,
+     "y": 1130,
+     "cue": "ramai",
+     "size": 40,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "masalah",
+   "lead": 1.0,
+   "img": "img/p2.jpg",
+   "imgY": 60,
+   "tag": "Hormon",
+   "titles": [
+    {
+     "kicker": "PCOS ni",
+     "text": "Masalah hormon",
+     "cue": "masalah"
+    },
+    {
+     "kicker": "Ramai juga ada",
+     "text": "Rintangan insulin",
+     "style": "gold",
+     "cue": "rintangan"
+    }
+   ],
+   "items": []
+  },
+  {
+   "cue": "bila",
+   "img": "img/p3.jpg",
+   "imgY": 60,
+   "tag": "Insulin",
+   "titles": [
+    {
+     "kicker": "Bila insulin tinggi",
+     "text": "Lemak senang simpan",
+     "cue": "bila"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "simpan lemak ↑",
+     "x": 300,
+     "y": 470,
+     "cue": "simpan",
+     "size": 36
+    },
+    {
+     "type": "gtag",
+     "text": "terutama perut",
+     "x": 780,
+     "y": 470,
+     "cue": "perut",
+     "size": 36,
+     "outline": true
+    },
+    {
+     "type": "gtag",
+     "text": "craving gula ↑",
+     "x": 540,
+     "y": 580,
+     "cue": "craving",
+     "size": 36
+    },
+    {
+     "type": "gtag",
+     "text": "sebab tu diet biasa rasa tak jalan",
+     "x": 540,
+     "y": 1250,
+     "cue": "sebab",
+     "size": 32,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "tapi",
+   "tag": "Berita baik",
+   "titles": [
+    {
+     "kicker": "Berita baik",
+     "text": "Turun 5–10% je",
+     "style": "gold",
+     "cue": "tapi"
+    }
+   ],
+   "items": [
+    {
+     "type": "gring",
+     "x": 540,
+     "y": 760,
+     "cue": "lima",
+     "pct": 0.1,
+     "r": 200,
+     "text": "5–10%",
+     "sub": "berat badan",
+     "dur": 1.4,
+     "anim": "fade"
+    },
+    {
+     "type": "gtag",
+     "text": "period lebih teratur",
+     "x": 540,
+     "y": 1060,
+     "cue": "period",
+     "size": 36,
+     "outline": true
+    },
+    {
+     "type": "gtag",
+     "text": "insulin lebih baik",
+     "x": 540,
+     "y": 1170,
+     "cue": "insulin",
+     "size": 36,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "kalau",
+   "tag": "Contoh",
+   "titles": [
+    {
+     "kicker": "Kalau berat you 70 kg",
+     "text": "Baru 3.5 kg",
+     "style": "gold",
+     "cue": "kalau"
+    }
+   ],
+   "items": [
+    {
+     "type": "gcount",
+     "x": 540,
+     "y": 700,
+     "cue": "tiga",
+     "anim": "fade",
+     "from": 70,
+     "to": 66.5,
+     "decimals": 1,
+     "suffix": " kg",
+     "size": 170,
+     "label": "sasaran pertama",
+     "dur": 1.6
+    },
+    {
+     "type": "gtag",
+     "text": "−3.5 kg je",
+     "x": 540,
+     "y": 940,
+     "cue": "setengah",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "cue": "jadi",
+   "img": "img/p5.jpg",
+   "imgY": 80,
+   "imgDim": 0.3,
+   "tag": "Fokus 1-2",
+   "titles": [
+    {
+     "kicker": "Jadi apa nak fokus?",
+     "text": "4 langkah",
+     "cue": "jadi"
+    },
+    {
+     "kicker": "#1",
+     "text": "Protein + sayur",
+     "style": "gold",
+     "cue": "satu"
+    },
+    {
+     "kicker": "#2",
+     "text": "Kurang air manis",
+     "style": "gold",
+     "cue": "dua"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "gula darah lebih stabil",
+     "x": 540,
+     "y": 470,
+     "cue": "supaya",
+     "size": 34,
+     "outline": true,
+     "hideCue": "dua"
+    },
+    {
+     "type": "gtag",
+     "text": "& karbohidrat halus",
+     "x": 540,
+     "y": 470,
+     "cue": "karbohidrat",
+     "size": 34,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "tiga",
+   "img": "img/p4.jpg",
+   "imgY": 60,
+   "tag": "Fokus 3-4",
+   "titles": [
+    {
+     "kicker": "#3",
+     "text": "Angkat berat",
+     "style": "gold",
+     "cue": "tiga"
+    },
+    {
+     "kicker": "#4",
+     "text": "Tidur & urus stres",
+     "style": "gold",
+     "cue": "empat"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "2–3x seminggu",
+     "x": 540,
+     "y": 470,
+     "cue": "dua",
+     "size": 36,
+     "hideCue": "empat"
+    },
+    {
+     "type": "gtag",
+     "text": "otot bantu badan guna gula",
+     "x": 540,
+     "y": 580,
+     "cue": "otot",
+     "size": 32,
+     "outline": true,
+     "hideCue": "empat"
+    },
+    {
+     "type": "gtag",
+     "text": "tidur cukup",
+     "x": 380,
+     "y": 470,
+     "cue": "tidur",
+     "size": 36,
+     "outline": true
+    },
+    {
+     "type": "gtag",
+     "text": "kurang stres",
+     "x": 720,
+     "y": 470,
+     "cue": "urus",
+     "size": 36,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "paling",
+   "lead": 0.4,
+   "img": "img/p6.jpg",
+   "imgY": 60,
+   "tag": "Penting",
+   "titles": [
+    {
+     "kicker": "Paling penting",
+     "text": "Jumpa doktor",
+     "cue": "paling"
+    },
+    {
+     "kicker": "You bukan malas",
+     "text": "Perlu strategi lain",
+     "style": "gold",
+     "cue": "bukan"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "untuk diagnosis yang betul",
+     "x": 540,
+     "y": 470,
+     "cue": "diagnosis",
+     "size": 34,
+     "outline": true,
+     "hideCue": "bukan"
+    }
+   ]
+  },
+  {
+   "cue": "tahu",
+   "lead": 0.4,
+   "img": "img/p4.jpg",
+   "imgDim": 0.6,
+   "tag": "Start",
+   "titles": [
+    {
+     "kicker": "Nak turun berat?",
+     "text": "Coaching saya",
+     "cue": "tahu"
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 800,
+     "cue": "comment",
+     "anim": "fade",
+     "w": 600,
+     "h": 300,
+     "label": "comment",
+     "big": "MEAL PLAN",
+     "bigSize": 96,
+     "bigY": 10,
+     "pulse": true
+    },
+    {
+     "type": "gtag",
+     "text": "saya send kat you",
+     "x": 540,
+     "y": 1030,
+     "cue": "send",
+     "size": 36,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "after": "end",
+   "gap": 0.4,
+   "img": "img/p4.jpg",
+   "imgDim": 0.6,
+   "tag": "Start",
+   "titles": [
+    {
+     "kicker": "Comment",
+     "text": "Meal plan",
+     "style": "gold",
+     "size": 110
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 820,
+     "cue": null,
+     "anim": "fade",
+     "w": 760,
+     "h": 240,
+     "title": "@shaan_fittrainer",
+     "tsize": 52,
+     "sub": "info program coaching, terus dalam DM"
+    }
+   ]
+  }
+ ]
+}

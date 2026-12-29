@@ -14,7 +14,7 @@
   const GOLD = '#e9b44c', GOLD2 = '#ffd27a', IMGS = {};
   async function preload(scene) {
     const list = new Set();
-    for (const sc of scene.scenes || []) if (sc.img) list.add(sc.img);
+    for (const sc of scene.scenes || []) { if (sc.img) list.add(sc.img); for (const it of sc.items || []) if (it.src) list.add(it.src); }
     await Promise.all([...list].map((src) => new Promise((res) => { const im = new Image(); im.onload = () => { IMGS[src] = im; res(); }; im.onerror = () => res(); im.src = src; })));
   }
   const gold = () => S && S.scene.theme === 'gold';
@@ -128,6 +128,15 @@
       const g = ctx.createRadialGradient(W / 2, H * 0.45, 40, W / 2, H * 0.45, H * 0.7);
       g.addColorStop(0, 'rgba(120,80,30,0.28)'); g.addColorStop(0.5, 'rgba(40,28,12,0.15)'); g.addColorStop(1, 'rgba(0,0,0,0)');
       ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    }
+    // vignette + gold light sweep on each scene start
+    const vg = ctx.createRadialGradient(W / 2, H * 0.5, H * 0.3, W / 2, H * 0.5, H * 0.75); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.55)');
+    ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+    const sw = (t - sc.start) / 0.9;
+    if (sw > 0 && sw < 1 && sc.start > 0.1) {
+      const x = -400 + sw * (W + 800), lg = ctx.createLinearGradient(x - 220, 0, x + 220, 0);
+      lg.addColorStop(0, 'rgba(255,210,122,0)'); lg.addColorStop(0.5, `rgba(255,210,122,${0.16 * Math.sin(sw * Math.PI)})`); lg.addColorStop(1, 'rgba(255,210,122,0)');
+      ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.fillStyle = lg; ctx.translate(W / 2, H / 2); ctx.rotate(0.25); ctx.translate(-W / 2, -H / 2); ctx.fillRect(-400, -400, W + 800, H + 800); ctx.restore();
     }
     // drifting gold dust
     for (const st of S.stars) {
@@ -1182,6 +1191,73 @@
       ctx.shadowColor = 'rgba(233,180,76,0.55)'; ctx.shadowBlur = 40;
       ctx.filter = it.natural ? 'none' : 'grayscale(1) sepia(1) saturate(3.2) brightness(1.15)';
       const f = ICONS[it.name]; if (f) f(ctx, false, it); ctx.filter = 'none'; noShadow(ctx);
+    },
+    gcount(ctx, it, t, lt) {
+      // number counting up: it.from, it.to, it.dur, it.prefix, it.suffix, it.decimals, it.size, it.label (small under)
+      const k = easeOut(clamp(lt / (it.dur || 1.2))), v = lerp(it.from || 0, it.to, k);
+      const txt = (it.prefix || '') + v.toFixed(it.decimals || 0) + (it.suffix || '');
+      const sz = it.size || 170; ctx.font = `900 ${sz}px ${FONT}`; ctx.textBaseline = 'middle';
+      ctx.shadowColor = 'rgba(233,180,76,0.85)'; ctx.shadowBlur = 40; ctx.fillStyle = it.color || GOLD2; ctx.fillText(txt, 0, 0); noShadow(ctx);
+      if (it.label) { ctx.font = `800 ${it.lsize || 34}px ${FONT}`; ctx.fillStyle = 'rgba(255,255,255,0.8)'; ctx.fillText(it.label.toUpperCase(), 0, sz * 0.62 + 10); }
+    },
+    gbars(ctx, it, t, lt) {
+      // horizontal comparison bars: it.bars [{label, value, text, hi}], it.max, it.w, it.bh, it.gap, it.dur
+      const bars = it.bars || [], w = it.w || 820, bh = it.bh || 70, gap = it.gap || 70, max = it.max || Math.max(...bars.map((b) => b.value));
+      const tot = bars.length * (bh + gap) - gap; ctx.textBaseline = 'alphabetic';
+      bars.forEach((b, i) => {
+        const y = -tot / 2 + i * (bh + gap), k = easeOut(clamp((lt - i * 0.35) / (it.dur || 0.9)));
+        ctx.textAlign = 'left'; ctx.font = `800 32px ${FONT}`; ctx.fillStyle = b.hi ? GOLD2 : 'rgba(255,255,255,0.75)'; ctx.fillText(b.label.toUpperCase(), -w / 2, y - 14);
+        ctx.fillStyle = 'rgba(255,255,255,0.08)'; rr(ctx, -w / 2, y, w, bh, bh / 2); ctx.fill();
+        const bw = Math.max(bh, w * (b.value / max) * k);
+        if (b.hi) { const g = ctx.createLinearGradient(-w / 2, 0, -w / 2 + bw, 0); g.addColorStop(0, '#b9822c'); g.addColorStop(1, GOLD2); ctx.fillStyle = g; ctx.shadowColor = 'rgba(233,180,76,0.7)'; ctx.shadowBlur = 24; }
+        else ctx.fillStyle = 'rgba(255,255,255,0.35)';
+        rr(ctx, -w / 2, y, bw, bh, bh / 2); ctx.fill(); noShadow(ctx);
+        if (k > 0.5) { ctx.globalAlpha *= (k - 0.5) * 2; ctx.font = `900 ${bh * 0.5}px ${FONT}`; const inside = bw > 200; ctx.textAlign = inside ? 'right' : 'left'; ctx.fillStyle = b.hi && inside ? '#16120c' : '#fff'; ctx.fillText(b.text || String(b.value), inside ? -w / 2 + bw - 24 : -w / 2 + bw + 20, y + bh * 0.68); ctx.globalAlpha /= (k - 0.5) * 2 || 1; }
+      });
+    },
+    gring(ctx, it, t, lt) {
+      // progress ring: it.pct (0-1), it.r, it.text (centre), it.sub, it.dur
+      const r = it.r || 190, k = easeOut(clamp(lt / (it.dur || 1.2))), a0 = -Math.PI / 2;
+      ctx.lineCap = 'round'; ctx.lineWidth = it.lw || 30; ctx.strokeStyle = 'rgba(255,255,255,0.1)'; ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.stroke();
+      ctx.strokeStyle = GOLD; ctx.shadowColor = 'rgba(233,180,76,0.9)'; ctx.shadowBlur = 26; ctx.beginPath(); ctx.arc(0, 0, r, a0, a0 + Math.PI * 2 * (it.pct || 0.5) * k); ctx.stroke(); noShadow(ctx);
+      ctx.textBaseline = 'middle'; if (it.text) { ctx.fillStyle = GOLD2; textFit(ctx, it.text, r * 1.5, it.size || 110); ctx.fillText(it.text, 0, it.sub ? -16 : 0); }
+      if (it.sub) { ctx.fillStyle = 'rgba(255,255,255,0.75)'; ctx.font = `800 30px ${FONT}`; ctx.fillText(it.sub.toUpperCase(), 0, 58); }
+    },
+    gdots(ctx, it, t, lt) {
+      // a row/grid of little hijab figures, it.hi of them light up gold: it.n, it.cols, it.hi, it.gapX, it.gapY
+      const n = it.n || 10, cols = it.cols || 5, gx = it.gapX || 150, gy = it.gapY || 190, rows = Math.ceil(n / cols), hiT = it.markT ?? (it.t + 1.0);
+      for (let i = 0; i < n; i++) {
+        const k = easeBack(clamp((lt - i * 0.07) / 0.35)); if (k <= 0) continue;
+        const x = (i % cols - (cols - 1) / 2) * gx, y = (Math.floor(i / cols) - (rows - 1) / 2) * gy, hi = i < (it.hi || 1) && t >= hiT;
+        ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+        if (hi) { ctx.shadowColor = 'rgba(233,180,76,0.95)'; ctx.shadowBlur = 34; }
+        ctx.fillStyle = hi ? GOLD2 : 'rgba(255,255,255,0.28)';
+        ctx.beginPath(); ctx.arc(0, -40, 30, 0, 7); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(-34, -30); ctx.quadraticCurveTo(0, -95, 34, -30); ctx.lineTo(48, 70); ctx.quadraticCurveTo(0, 82, -48, 70); ctx.closePath(); ctx.fill();
+        noShadow(ctx); ctx.fillStyle = hi ? '#3a2a10' : 'rgba(7,6,5,0.55)'; ctx.beginPath(); ctx.ellipse(0, -38, 17, 20, 0, 0, 7); ctx.fill();
+        ctx.restore();
+      }
+    },
+    gphoto(ctx, it, t, lt) {
+      // framed inset photo (cover-cropped) with gold border + optional chip label: it.src, it.w, it.h, it.label, it.zoom
+      const im = IMGS[it.src], w = it.w || 420, h = it.h || 560;
+      ctx.save(); ctx.shadowColor = 'rgba(0,0,0,0.7)'; ctx.shadowBlur = 40; ctx.fillStyle = '#0c0a08'; rr(ctx, -w / 2, -h / 2, w, h, 22); ctx.fill(); noShadow(ctx);
+      rr(ctx, -w / 2, -h / 2, w, h, 22); ctx.clip();
+      if (im) { const z = 1.04 + (it.zoom ?? 0.06) * clamp(lt / 6), sc0 = Math.max(w / im.width, h / im.height) * z, iw = im.width * sc0, ih = im.height * sc0; ctx.drawImage(im, -iw / 2 + (it.ox || 0), -ih / 2 + (it.oy || 0), iw, ih); }
+      if (it.dim) { ctx.fillStyle = `rgba(7,6,5,${it.dim})`; ctx.fillRect(-w / 2, -h / 2, w, h); }
+      const g = ctx.createLinearGradient(0, h * 0.1, 0, h / 2); g.addColorStop(0, 'rgba(7,6,5,0)'); g.addColorStop(1, 'rgba(7,6,5,0.85)'); ctx.fillStyle = g; ctx.fillRect(-w / 2, -h / 2, w, h);
+      ctx.restore();
+      ctx.strokeStyle = it.grey ? 'rgba(255,255,255,0.35)' : GOLD; ctx.lineWidth = 3; rr(ctx, -w / 2, -h / 2, w, h, 22); ctx.stroke();
+      if (it.label) { ctx.font = `900 ${it.lsize || 36}px ${FONT}`; ctx.textBaseline = 'middle'; ctx.fillStyle = it.grey ? '#fff' : GOLD2; ctx.fillText(it.label.toUpperCase(), 0, h / 2 - 44); }
+      if (it.badge) { ctx.font = `900 30px ${FONT}`; const bw = ctx.measureText(it.badge.toUpperCase()).width + 36; ctx.fillStyle = it.grey ? 'rgba(239,62,92,0.95)' : GOLD; rr(ctx, -bw / 2, -h / 2 - 24, bw, 50, 10); ctx.fill(); ctx.fillStyle = it.grey ? '#fff' : '#16120c'; ctx.textBaseline = 'middle'; ctx.fillText(it.badge.toUpperCase(), 0, -h / 2 + 1); }
+    },
+    gline(ctx, it, t, lt) {
+      // animated gold divider / arrow: it.w, it.arrow
+      const w = it.w || 300, k = easeOut(clamp(lt / 0.6));
+      ctx.strokeStyle = GOLD; ctx.lineWidth = it.lw || 6; ctx.lineCap = 'round'; ctx.shadowColor = 'rgba(233,180,76,0.8)'; ctx.shadowBlur = 16;
+      ctx.beginPath(); ctx.moveTo(-w / 2, 0); ctx.lineTo(-w / 2 + w * k, 0); ctx.stroke();
+      if (it.arrow && k > 0.9) { ctx.beginPath(); ctx.moveTo(w / 2 - 26, -20); ctx.lineTo(w / 2, 0); ctx.lineTo(w / 2 - 26, 20); ctx.stroke(); }
+      noShadow(ctx);
     },
     handle(ctx, it) {
       shadow(ctx, 24, 8, 0.35); ctx.fillStyle = '#fff'; rr(ctx, -330, -80, 660, 160, 40); ctx.fill(); noShadow(ctx);
