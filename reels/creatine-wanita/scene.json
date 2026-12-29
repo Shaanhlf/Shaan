@@ -1,0 +1,357 @@
+{
+ "theme": "gold",
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "sig": "Shaan Fit Trainer",
+ "tail": 3.0,
+ "scenes": [
+  {
+   "img": "img/c1.jpg",
+   "imgY": 40,
+   "tag": "Creatine",
+   "titles": [
+    {
+     "kicker": "Creatine",
+     "text": "Bukan untuk lelaki je",
+     "cue": "creatine"
+    },
+    {
+     "kicker": "Wanita pun",
+     "text": "Dapat benefit",
+     "style": "gold",
+     "cue": "actually"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "bukan untuk sado je",
+     "x": 540,
+     "y": 470,
+     "cue": "sado",
+     "size": 38,
+     "outline": true,
+     "hideCue": "actually"
+    }
+   ]
+  },
+  {
+   "cue": "bahan",
+   "lead": 0.8,
+   "img": "img/c3.jpg",
+   "imgY": 60,
+   "tag": "Apa tu?",
+   "titles": [
+    {
+     "kicker": "Bahan semula jadi",
+     "text": "Kebanyakan dalam otot",
+     "cue": "bahan"
+    },
+    {
+     "kicker": "Bantu otot hasilkan",
+     "text": "Tenaga",
+     "style": "gold",
+     "cue": "hasilkan",
+     "size": 110
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "daging",
+     "x": 380,
+     "y": 470,
+     "cue": "daging",
+     "size": 36,
+     "outline": true,
+     "hideCue": "hasilkan"
+    },
+    {
+     "type": "gtag",
+     "text": "ikan",
+     "x": 700,
+     "y": 470,
+     "cue": "ikan",
+     "size": 36,
+     "outline": true,
+     "hideCue": "hasilkan"
+    },
+    {
+     "type": "gtag",
+     "text": "gerakan laju & berat",
+     "x": 540,
+     "y": 470,
+     "cue": "gerakan",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "cue": "bila",
+   "tag": "Kajian",
+   "titles": [
+    {
+     "kicker": "Creatine + angkat berat",
+     "text": "Kekuatan naik lebih",
+     "style": "gold",
+     "cue": "bila"
+    }
+   ],
+   "items": [
+    {
+     "type": "gbars",
+     "x": 540,
+     "y": 700,
+     "cue": "kekuatan",
+     "w": 860,
+     "bh": 80,
+     "gap": 110,
+     "max": 1.5,
+     "bars": [
+      {
+       "label": "angkat berat je",
+       "value": 1,
+       "text": "kuat"
+      },
+      {
+       "label": "angkat berat + creatine",
+       "value": 1.4,
+       "text": "lebih kuat",
+       "hi": true
+      }
+     ],
+     "anim": "fade"
+    },
+    {
+     "type": "gtag",
+     "text": "tulang",
+     "x": 400,
+     "y": 1000,
+     "cue": "tulang",
+     "size": 34,
+     "outline": true
+    },
+    {
+     "type": "gtag",
+     "text": "otak",
+     "x": 680,
+     "y": 1000,
+     "cue": "otak",
+     "size": 34,
+     "outline": true
+    },
+    {
+     "type": "gtag",
+     "text": "tengah dikaji",
+     "x": 540,
+     "y": 1100,
+     "cue": "kaji",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "cue": "tapi",
+   "img": "img/c4.jpg",
+   "imgY": 80,
+   "imgDim": 0.3,
+   "tag": "Mitos",
+   "titles": [
+    {
+     "kicker": "Tapi ada",
+     "text": "3 mitos",
+     "style": "gold",
+     "cue": "tapi",
+     "size": 110
+    },
+    {
+     "kicker": "Mitos #1",
+     "text": "Creatine = steroid",
+     "cue": "satu"
+    },
+    {
+     "kicker": "Mitos #2",
+     "text": "Badan jadi besar",
+     "cue": "dua"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "✗ bukan hormon",
+     "x": 540,
+     "y": 480,
+     "cue": "bukan",
+     "size": 40,
+     "hideCue": "dua"
+    },
+    {
+     "type": "gtag",
+     "text": "✗ hormon wanita lain",
+     "x": 540,
+     "y": 480,
+     "cue": "sebab",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "cue": "gemuk",
+   "lead": 1.5,
+   "img": "img/c2.jpg",
+   "imgY": 80,
+   "tag": "Mitos",
+   "titles": [
+    {
+     "kicker": "Mitos #3",
+     "text": "Creatine buat gemuk",
+     "cue": "gemuk",
+     "delay": -1.3
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "minggu pertama berat naik sikit",
+     "x": 540,
+     "y": 470,
+     "cue": "minggu",
+     "size": 34,
+     "outline": true
+    },
+    {
+     "type": "gtag",
+     "text": "✗ air dalam otot, bukan lemak",
+     "x": 540,
+     "y": 580,
+     "cue": "air",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "cue": "dos",
+   "img": "img/c5.jpg",
+   "imgY": 80,
+   "tag": "Dos",
+   "titles": [
+    {
+     "kicker": "Dos biasa",
+     "text": "3–5 g sehari",
+     "style": "gold",
+     "cue": "dos",
+     "size": 110
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "creatine monohydrate",
+     "x": 540,
+     "y": 480,
+     "cue": "monohydrate",
+     "size": 36
+    },
+    {
+     "type": "gtag",
+     "text": "ada masalah buah pinggang? tanya doktor",
+     "x": 540,
+     "y": 590,
+     "cue": "kalau",
+     "size": 30,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "ingat",
+   "img": "img/c4.jpg",
+   "imgY": 80,
+   "imgDim": 0.2,
+   "tag": "Ingat",
+   "titles": [
+    {
+     "kicker": "Ingat",
+     "text": "Creatine bukan magic",
+     "cue": "ingat"
+    },
+    {
+     "kicker": "Tetap kena",
+     "text": "Angkat berat + protein",
+     "style": "gold",
+     "cue": "tetap"
+    }
+   ],
+   "items": []
+  },
+  {
+   "cue": "tahu",
+   "lead": 0.4,
+   "img": "img/c1.jpg",
+   "imgDim": 0.6,
+   "tag": "Start",
+   "titles": [
+    {
+     "kicker": "Nak turun berat?",
+     "text": "Coaching saya",
+     "cue": "tahu"
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 800,
+     "cue": "comment",
+     "anim": "fade",
+     "w": 600,
+     "h": 300,
+     "label": "comment",
+     "big": "MEAL PLAN",
+     "bigSize": 96,
+     "bigY": 10,
+     "pulse": true
+    },
+    {
+     "type": "gtag",
+     "text": "saya send kat you",
+     "x": 540,
+     "y": 1030,
+     "cue": "send",
+     "size": 36,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "after": "end",
+   "gap": 0.4,
+   "img": "img/c1.jpg",
+   "imgDim": 0.6,
+   "tag": "Start",
+   "titles": [
+    {
+     "kicker": "Comment",
+     "text": "Meal plan",
+     "style": "gold",
+     "size": 110
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 820,
+     "cue": null,
+     "anim": "fade",
+     "w": 760,
+     "h": 240,
+     "title": "@shaan_fittrainer",
+     "tsize": 52,
+     "sub": "info program coaching, terus dalam DM"
+    }
+   ]
+  }
+ ]
+}

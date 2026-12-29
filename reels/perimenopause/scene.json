@@ -1,0 +1,345 @@
+{
+ "theme": "gold",
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "sig": "Shaan Fit Trainer",
+ "tail": 3.0,
+ "scenes": [
+  {
+   "img": "img/m1.jpg",
+   "imgY": 40,
+   "tag": "30-an akhir",
+   "titles": [
+    {
+     "kicker": "Makan sama je",
+     "text": "Perut makin buncit",
+     "cue": "umur"
+    },
+    {
+     "kicker": "Mungkin tanda awal",
+     "text": "Perimenopause",
+     "style": "gold",
+     "cue": "ni",
+     "size": 100
+    }
+   ],
+   "items": []
+  },
+  {
+   "cue": "fasa",
+   "lead": 1.0,
+   "img": "img/m2.jpg",
+   "imgY": 80,
+   "tag": "Apa tu?",
+   "titles": [
+    {
+     "kicker": "Fasa sebelum",
+     "text": "Menopause",
+     "cue": "fasa",
+     "delay": -0.9
+    },
+    {
+     "kicker": "Hormon estrogen",
+     "text": "Turun naik",
+     "style": "gold",
+     "cue": "hormon"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "biasa: umur 40-an",
+     "x": 540,
+     "y": 470,
+     "cue": "empat",
+     "size": 36,
+     "outline": true
+    },
+    {
+     "type": "gtag",
+     "text": "ada yang seawal 30-an akhir",
+     "x": 540,
+     "y": 580,
+     "cue": "seawal",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "cue": "satu",
+   "tag": "Kajian",
+   "titles": [
+    {
+     "kicker": "Kajian SWAN, Amerika",
+     "text": "1,000+ wanita",
+     "cue": "satu"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "Greendale et al., 2019",
+     "x": 540,
+     "y": 440,
+     "cue": "swan",
+     "size": 26,
+     "outline": true
+    },
+    {
+     "type": "gdots",
+     "x": 540,
+     "y": 780,
+     "cue": "ikut",
+     "n": 10,
+     "cols": 5,
+     "hi": 10,
+     "gapX": 170,
+     "gapY": 210,
+     "markCue": "seribu",
+     "anim": "fade"
+    },
+    {
+     "type": "gtag",
+     "text": "diikut bertahun-tahun",
+     "x": 540,
+     "y": 1120,
+     "cue": "bertahun",
+     "size": 36,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "lemak",
+   "tag": "Dapatan",
+   "titles": [
+    {
+     "kicker": "Masa fasa ni",
+     "text": "Lemak naik 2x laju",
+     "style": "gold",
+     "cue": "lemak"
+    },
+    {
+     "kicker": "Start ±2 tahun",
+     "text": "Sebelum period berhenti",
+     "style": "gold",
+     "cue": "benda"
+    }
+   ],
+   "items": [
+    {
+     "type": "gbars",
+     "x": 540,
+     "y": 620,
+     "cue": "lemak",
+     "w": 860,
+     "bh": 80,
+     "gap": 110,
+     "bars": [
+      {
+       "label": "sebelum",
+       "value": 1,
+       "text": "1x"
+      },
+      {
+       "label": "fasa perimenopause",
+       "value": 2,
+       "text": "2x",
+       "hi": true
+      }
+     ],
+     "anim": "fade"
+    },
+    {
+     "type": "gtag",
+     "text": "otot mula berkurang ↓",
+     "x": 540,
+     "y": 900,
+     "cue": "otot",
+     "size": 36
+    },
+    {
+     "type": "gtag",
+     "text": "lemak lebih suka ke perut",
+     "x": 540,
+     "y": 1010,
+     "cue": "perut",
+     "size": 36,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "so",
+   "img": "img/m4.jpg",
+   "imgY": 80,
+   "imgDim": 0.25,
+   "tag": "Langkah",
+   "titles": [
+    {
+     "kicker": "Apa boleh buat dari sekarang?",
+     "text": "4 langkah",
+     "cue": "so"
+    },
+    {
+     "kicker": "#1",
+     "text": "Angkat berat",
+     "style": "gold",
+     "cue": "satu"
+    },
+    {
+     "kicker": "#2",
+     "text": "Protein setiap meal",
+     "style": "gold",
+     "cue": "dua"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "jaga otot & tulang",
+     "x": 540,
+     "y": 470,
+     "cue": "jaga",
+     "size": 36,
+     "hideCue": "dua"
+    }
+   ]
+  },
+  {
+   "cue": "tiga",
+   "img": "img/m3.jpg",
+   "imgY": 80,
+   "tag": "Langkah",
+   "titles": [
+    {
+     "kicker": "#3",
+     "text": "Tidur cukup",
+     "style": "gold",
+     "cue": "tiga"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "hot flash + stres kacau tidur",
+     "x": 540,
+     "y": 470,
+     "cue": "hot",
+     "size": 34,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "empat",
+   "img": "img/m5.jpg",
+   "imgY": 80,
+   "tag": "Langkah",
+   "titles": [
+    {
+     "kicker": "#4",
+     "text": "Jangan tunggu",
+     "style": "gold",
+     "cue": "empat"
+    },
+    {
+     "kicker": "Bukan salah you",
+     "text": "Tapi you boleh bersedia",
+     "style": "gold",
+     "cue": "bukan"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "start dari umur 30-an",
+     "x": 540,
+     "y": 470,
+     "cue": "start",
+     "size": 36,
+     "hideCue": "bukan"
+    },
+    {
+     "type": "gtag",
+     "text": "badan dah ready",
+     "x": 540,
+     "y": 580,
+     "cue": "ready",
+     "size": 36,
+     "outline": true,
+     "hideCue": "bukan"
+    }
+   ]
+  },
+  {
+   "cue": "tahu",
+   "lead": 0.4,
+   "img": "img/m4.jpg",
+   "imgDim": 0.6,
+   "tag": "Start",
+   "titles": [
+    {
+     "kicker": "Nak turun berat?",
+     "text": "Coaching saya",
+     "cue": "tahu"
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 800,
+     "cue": "comment",
+     "anim": "fade",
+     "w": 600,
+     "h": 300,
+     "label": "comment",
+     "big": "MEAL PLAN",
+     "bigSize": 96,
+     "bigY": 10,
+     "pulse": true
+    },
+    {
+     "type": "gtag",
+     "text": "saya send kat you",
+     "x": 540,
+     "y": 1030,
+     "cue": "send",
+     "size": 36,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "after": "end",
+   "gap": 0.4,
+   "img": "img/m4.jpg",
+   "imgDim": 0.6,
+   "tag": "Start",
+   "titles": [
+    {
+     "kicker": "Comment",
+     "text": "Meal plan",
+     "style": "gold",
+     "size": 110
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 820,
+     "cue": null,
+     "anim": "fade",
+     "w": 760,
+     "h": 240,
+     "title": "@shaan_fittrainer",
+     "tsize": 52,
+     "sub": "info program coaching, terus dalam DM"
+    }
+   ]
+  }
+ ]
+}

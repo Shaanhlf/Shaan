@@ -1,0 +1,345 @@
+{
+ "theme": "gold",
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "sig": "Shaan Fit Trainer",
+ "tail": 3.0,
+ "scenes": [
+  {
+   "img": "img/j1.jpg",
+   "imgY": 40,
+   "tag": "Viral",
+   "titles": [
+    {
+     "kicker": "Viral dari Jepun",
+     "text": "Interval walking",
+     "style": "gold",
+     "cue": "okay"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "research dia solid",
+     "x": 540,
+     "y": 470,
+     "cue": "research",
+     "size": 38,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "caranya",
+   "img": "img/j5.jpg",
+   "imgY": 80,
+   "imgDim": 0.2,
+   "tag": "Cara",
+   "titles": [
+    {
+     "kicker": "Caranya",
+     "text": "Senang gila",
+     "cue": "caranya"
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 290,
+     "y": 560,
+     "cue": "laju",
+     "anim": "fade",
+     "w": 420,
+     "h": 280,
+     "label": "laju",
+     "big": "3 MIN",
+     "bigSize": 90,
+     "bigY": -10,
+     "foot": "TERMENGAH SIKIT",
+     "fsize": 26
+    },
+    {
+     "type": "gpanel",
+     "x": 790,
+     "y": 560,
+     "cue": "slow",
+     "anim": "fade",
+     "w": 420,
+     "h": 280,
+     "label": "slow",
+     "big": "3 MIN",
+     "bigSize": 90,
+     "bigY": -10,
+     "foot": "JALAN SANTAI",
+     "fsize": 26
+    },
+    {
+     "type": "gtext",
+     "text": "× 5",
+     "x": 540,
+     "y": 800,
+     "cue": "ulang",
+     "size": 130
+    },
+    {
+     "type": "gcount",
+     "x": 540,
+     "y": 1010,
+     "cue": "total",
+     "anim": "fade",
+     "to": 30,
+     "suffix": " min",
+     "size": 120,
+     "label": "total je",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "cue": "researcher",
+   "tag": "Kajian",
+   "titles": [
+    {
+     "kicker": "Shinshu University",
+     "text": "200+ orang · 5 bulan",
+     "cue": "researcher"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "Nemoto et al., 2007",
+     "x": 540,
+     "y": 440,
+     "cue": "shinshu",
+     "size": 26,
+     "outline": true
+    },
+    {
+     "type": "gpanel",
+     "x": 290,
+     "y": 720,
+     "cue": "satu",
+     "anim": "fade",
+     "w": 420,
+     "h": 360,
+     "label": "group A",
+     "big": "INTERVAL",
+     "bigSize": 62,
+     "bigY": -30,
+     "foot": "4 HARI SEMINGGU",
+     "fsize": 26
+    },
+    {
+     "type": "gpanel",
+     "x": 790,
+     "y": 720,
+     "cue": "lagi",
+     "anim": "fade",
+     "w": 420,
+     "h": 360,
+     "label": "group B",
+     "big": "BIASA",
+     "bigSize": 62,
+     "bigY": -30,
+     "foot": "PACE SEDERHANA",
+     "fsize": 26
+    }
+   ]
+  },
+  {
+   "cue": "result",
+   "img": "img/j4.jpg",
+   "imgY": 120,
+   "imgDim": 0.35,
+   "tag": "Result",
+   "titles": [
+    {
+     "kicker": "Result dia",
+     "text": "Group interval menang",
+     "style": "gold",
+     "cue": "result"
+    }
+   ],
+   "items": [
+    {
+     "type": "gcount",
+     "x": 290,
+     "y": 520,
+     "cue": "kekuatan",
+     "anim": "fade",
+     "to": 13,
+     "prefix": "+",
+     "suffix": "%",
+     "size": 120,
+     "label": "kekuatan kaki",
+     "dur": 1.0
+    },
+    {
+     "type": "gcount",
+     "x": 790,
+     "y": 520,
+     "cue": "fitness",
+     "anim": "fade",
+     "to": 8,
+     "prefix": "+",
+     "suffix": "%",
+     "size": 120,
+     "label": "fitness jantung",
+     "dur": 1.0
+    },
+    {
+     "type": "gtag",
+     "text": "tekanan darah ↓",
+     "x": 540,
+     "y": 720,
+     "cue": "tekanan",
+     "size": 38
+    },
+    {
+     "type": "gtag",
+     "text": "jalan biasa: hampir tak beza",
+     "x": 540,
+     "y": 830,
+     "cue": "hampir",
+     "size": 34,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "so",
+   "img": "img/j3.jpg",
+   "imgY": 80,
+   "tag": "Working women",
+   "titles": [
+    {
+     "kicker": "Best untuk working women",
+     "text": "Tak payah gym",
+     "style": "gold",
+     "cue": "so"
+    },
+    {
+     "kicker": "Lepas office",
+     "text": "Taman / mall pun boleh",
+     "cue": "office"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "tak payah gym",
+     "x": 330,
+     "y": 470,
+     "cue": "gym",
+     "size": 34,
+     "outline": true
+    },
+    {
+     "type": "gtag",
+     "text": "tak payah equipment",
+     "x": 760,
+     "y": 470,
+     "cue": "equipment",
+     "size": 34,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "tips",
+   "img": "img/j2.jpg",
+   "imgY": 80,
+   "tag": "Tips",
+   "titles": [
+    {
+     "kicker": "Tips",
+     "text": "Guna timer phone",
+     "cue": "tips"
+    },
+    {
+     "kicker": "Laju = masih boleh cakap",
+     "text": "Tapi tak boleh nyanyi",
+     "style": "gold",
+     "cue": "laju"
+    },
+    {
+     "kicker": "Start",
+     "text": "3 set → 5 set",
+     "style": "gold",
+     "cue": "start"
+    }
+   ],
+   "items": []
+  },
+  {
+   "cue": "tahu",
+   "lead": 0.4,
+   "img": "img/j1.jpg",
+   "imgDim": 0.6,
+   "tag": "Start",
+   "titles": [
+    {
+     "kicker": "Nak turun berat?",
+     "text": "Coaching saya",
+     "cue": "tahu"
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 800,
+     "cue": "comment",
+     "anim": "fade",
+     "w": 600,
+     "h": 300,
+     "label": "comment",
+     "big": "MEAL PLAN",
+     "bigSize": 96,
+     "bigY": 10,
+     "pulse": true
+    },
+    {
+     "type": "gtag",
+     "text": "saya send kat you",
+     "x": 540,
+     "y": 1030,
+     "cue": "send",
+     "size": 36,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "after": "end",
+   "gap": 0.4,
+   "img": "img/j1.jpg",
+   "imgDim": 0.6,
+   "tag": "Start",
+   "titles": [
+    {
+     "kicker": "Comment",
+     "text": "Meal plan",
+     "style": "gold",
+     "size": 110
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 820,
+     "cue": null,
+     "anim": "fade",
+     "w": 760,
+     "h": 240,
+     "title": "@shaan_fittrainer",
+     "tsize": 52,
+     "sub": "info program coaching, terus dalam DM"
+    }
+   ]
+  }
+ ]
+}
