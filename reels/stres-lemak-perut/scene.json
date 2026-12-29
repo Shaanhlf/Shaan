@@ -1,0 +1,554 @@
+{
+ "theme": "gold",
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "sig": "Shaan Fit Trainer",
+ "tail": 3.0,
+ "scenes": [
+  {
+   "img": "img/office.jpg",
+   "imgY": 40,
+   "tag": "Stres",
+   "titles": [
+    {
+     "kicker": "Stres kerja",
+     "text": "& lemak perut",
+     "cue": "stres"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "ramai tak tahu kaitan dia",
+     "x": 540,
+     "y": 1120,
+     "cue": "ramai",
+     "size": 40,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "bila",
+   "img": "img/adrenal.jpg",
+   "imgY": 60,
+   "tag": "Hormon",
+   "titles": [
+    {
+     "kicker": "Bila stres, badan keluarkan",
+     "text": "Cortisol",
+     "style": "gold",
+     "cue": "bila",
+     "size": 110
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "sekejap = okay",
+     "x": 540,
+     "y": 470,
+     "cue": "sekejap",
+     "size": 40,
+     "outline": true
+    },
+    {
+     "type": "gtag",
+     "text": "bantu fokus",
+     "x": 360,
+     "y": 570,
+     "cue": "fokus",
+     "size": 36
+    },
+    {
+     "type": "gtag",
+     "text": "siapkan kerja",
+     "x": 720,
+     "y": 570,
+     "cue": "siapkan",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "cue": "tapi",
+   "tag": "Kronik",
+   "titles": [
+    {
+     "kicker": "Tapi bila stres hari-hari",
+     "text": "Cortisol kekal tinggi",
+     "cue": "tapi"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "deadline",
+     "x": 250,
+     "y": 440,
+     "cue": "deadline",
+     "size": 36
+    },
+    {
+     "type": "gtag",
+     "text": "meeting",
+     "x": 540,
+     "y": 440,
+     "cue": "meeting",
+     "size": 36
+    },
+    {
+     "type": "gtag",
+     "text": "traffic",
+     "x": 820,
+     "y": 440,
+     "cue": "traffic",
+     "size": 36
+    },
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 800,
+     "cue": "tapi",
+     "anim": "fade",
+     "w": 860,
+     "h": 520,
+     "label": "cortisol sepanjang minggu"
+    },
+    {
+     "type": "gcurve",
+     "x": 540,
+     "y": 850,
+     "w": 740,
+     "h": 320,
+     "cue": "deadline",
+     "dur": 2.6,
+     "pts": [
+      [
+       -370,
+       140
+      ],
+      [
+       -300,
+       60
+      ],
+      [
+       -250,
+       120
+      ],
+      [
+       -180,
+       -10
+      ],
+      [
+       -130,
+       60
+      ],
+      [
+       -60,
+       -70
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       70,
+       -110
+      ],
+      [
+       130,
+       -50
+      ],
+      [
+       200,
+       -130
+      ],
+      [
+       270,
+       -90
+      ],
+      [
+       370,
+       -140
+      ]
+     ]
+    },
+    {
+     "type": "gtag",
+     "text": "tak sempat turun",
+     "x": 540,
+     "y": 1140,
+     "cue": "kekal",
+     "size": 38,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "satu",
+   "tag": "Kajian",
+   "titles": [
+    {
+     "kicker": "Kajian Yale pada wanita",
+     "text": "Lebih lemak perut",
+     "cue": "satu"
+    },
+    {
+     "kicker": "Rembes lebih banyak",
+     "text": "Cortisol bila stres",
+     "style": "gold",
+     "cue": "rembes"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "Epel et al., 2000",
+     "x": 540,
+     "y": 430,
+     "cue": "yale",
+     "size": 26,
+     "outline": true
+    },
+    {
+     "type": "gpanel",
+     "x": 290,
+     "y": 780,
+     "cue": "lemak",
+     "anim": "fade",
+     "w": 380,
+     "h": 380,
+     "foot": "LEMAK PERUT",
+     "fsize": 34
+    },
+    {
+     "type": "gicon",
+     "name": "fatlump",
+     "x": 290,
+     "y": 730,
+     "s": 0.65,
+     "cue": "lemak"
+    },
+    {
+     "type": "gtext",
+     "text": "+",
+     "x": 540,
+     "y": 780,
+     "cue": "rembes",
+     "size": 110
+    },
+    {
+     "type": "gpanel",
+     "x": 790,
+     "y": 780,
+     "cue": "rembes",
+     "anim": "fade",
+     "w": 380,
+     "h": 380,
+     "foot": "CORTISOL",
+     "fsize": 34
+    },
+    {
+     "type": "gicon",
+     "name": "hormone",
+     "x": 790,
+     "y": 730,
+     "s": 0.6,
+     "cue": "cortisol"
+    },
+    {
+     "type": "gtag",
+     "text": "walaupun badan kurus",
+     "x": 540,
+     "y": 1100,
+     "cue": "walaupun",
+     "size": 42
+    }
+   ]
+  },
+  {
+   "cue": "kenapa",
+   "img": "img/snack.jpg",
+   "imgY": 60,
+   "tag": "Sebab 1",
+   "titles": [
+    {
+     "kicker": "Kenapa jadi",
+     "text": "Macam tu?",
+     "cue": "kenapa"
+    },
+    {
+     "kicker": "#1 Cortisol naikkan",
+     "text": "Selera",
+     "style": "gold",
+     "cue": "satu",
+     "size": 110
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "manis",
+     "x": 400,
+     "y": 560,
+     "cue": "manis",
+     "size": 44
+    },
+    {
+     "type": "gtag",
+     "text": "berlemak",
+     "x": 680,
+     "y": 560,
+     "cue": "berlemak",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "cue": "dua",
+   "img": "img/bed.jpg",
+   "imgY": 60,
+   "tag": "Sebab 2",
+   "titles": [
+    {
+     "kicker": "#2 Stres kacau",
+     "text": "Tidur",
+     "style": "gold",
+     "cue": "dua",
+     "size": 110
+    },
+    {
+     "kicker": "Kurang tidur",
+     "text": "Craving naik",
+     "cue": "craving"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "kurang tidur → craving ↑",
+     "x": 540,
+     "y": 560,
+     "cue": "kurang",
+     "size": 40,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "tiga",
+   "img": "img/office.jpg",
+   "imgDim": 0.45,
+   "imgY": 40,
+   "tag": "Sebab 3",
+   "titles": [
+    {
+     "kicker": "#3 Bila penat",
+     "text": "Kurang bergerak",
+     "cue": "tiga"
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 760,
+     "cue": "penat",
+     "anim": "fade",
+     "w": 520,
+     "h": 300,
+     "label": "langkah harian",
+     "big": "↓",
+     "bigSize": 150,
+     "bigY": 0
+    },
+    {
+     "type": "gtag",
+     "text": "kurang gerak = kurang bakar",
+     "x": 540,
+     "y": 1000,
+     "cue": "bergerak",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "cue": "jadi",
+   "img": "img/office.jpg",
+   "imgY": 40,
+   "imgDim": 0.2,
+   "tag": "Ingat",
+   "titles": [
+    {
+     "kicker": "Jadi",
+     "text": "Bukan salah you sorang",
+     "cue": "jadi"
+    },
+    {
+     "kicker": "Badan you",
+     "text": "Tengah survive",
+     "style": "gold",
+     "cue": "badan"
+    }
+   ],
+   "items": []
+  },
+  {
+   "cue": "apa",
+   "img": "img/walk.jpg",
+   "imgDim": 0.35,
+   "imgY": 80,
+   "tag": "Langkah",
+   "titles": [
+    {
+     "kicker": "Apa boleh buat?",
+     "text": "4 langkah mudah",
+     "cue": "apa"
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 470,
+     "cue": "jalan",
+     "anim": "fade",
+     "w": 900,
+     "h": 150,
+     "icon": "shoe",
+     "is": 0.3,
+     "title": "Jalan 10 minit lepas lunch",
+     "tsize": 38,
+     "sub": "turunkan stres & gula darah"
+    },
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 650,
+     "cue": "tarik",
+     "anim": "fade",
+     "w": 900,
+     "h": 150,
+     "icon": "brain",
+     "is": 0.3,
+     "title": "Tarik nafas dalam 5x",
+     "tsize": 38,
+     "sub": "sebelum buka laptop"
+    },
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 830,
+     "cue": "tidur",
+     "anim": "fade",
+     "w": 900,
+     "h": 150,
+     "icon": "bed",
+     "is": 0.22,
+     "title": "Tidur 7 jam",
+     "tsize": 38,
+     "sub": "craving lebih terkawal"
+    },
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 1010,
+     "cue": "protein",
+     "anim": "fade",
+     "w": 900,
+     "h": 150,
+     "icon": "egg",
+     "is": 0.3,
+     "title": "Protein setiap meal",
+     "tsize": 38,
+     "sub": "tak lapar sangat waktu petang"
+    }
+   ]
+  },
+  {
+   "cue": "kurangkan",
+   "img": "img/walk.jpg",
+   "imgY": 80,
+   "tag": "Hasil",
+   "titles": [
+    {
+     "kicker": "Kurangkan stres",
+     "text": "Perut lebih senang turun",
+     "cue": "kurangkan"
+    }
+   ],
+   "items": []
+  },
+  {
+   "cue": "tahu",
+   "lead": 0.4,
+   "img": "img/walk.jpg",
+   "imgDim": 0.6,
+   "imgY": 80,
+   "tag": "Start",
+   "titles": [
+    {
+     "kicker": "Nak turun berat?",
+     "text": "Coaching saya",
+     "cue": "tahu"
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 800,
+     "cue": "comment",
+     "anim": "fade",
+     "w": 600,
+     "h": 300,
+     "label": "comment",
+     "big": "MEAL PLAN",
+     "bigSize": 96,
+     "bigY": 10
+    },
+    {
+     "type": "gtag",
+     "text": "saya send kat you",
+     "x": 540,
+     "y": 1030,
+     "cue": "send",
+     "size": 36,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "after": "end",
+   "gap": 0.4,
+   "img": "img/walk.jpg",
+   "imgDim": 0.6,
+   "imgY": 80,
+   "tag": "Start",
+   "titles": [
+    {
+     "kicker": "Comment",
+     "text": "Meal plan",
+     "style": "gold",
+     "size": 110
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 820,
+     "cue": null,
+     "anim": "fade",
+     "w": 760,
+     "h": 240,
+     "title": "@shaan_fittrainer",
+     "tsize": 52,
+     "sub": "info program coaching, terus dalam DM"
+    }
+   ]
+  }
+ ]
+}

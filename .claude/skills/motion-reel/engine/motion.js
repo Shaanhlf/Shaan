@@ -1226,7 +1226,7 @@
     if (gold()) {
       drawCaptionsGold(ctx, t);
       ctx.fillStyle = 'rgba(255,255,255,0.12)'; ctx.fillRect(0, H - 8, W, 8); ctx.fillStyle = GOLD; ctx.fillRect(0, H - 8, W * clamp(t / S.duration), 8);
-      ctx.save(); ctx.font = `italic 400 40px Georgia, 'Times New Roman', serif`; ctx.fillStyle = 'rgba(233,180,76,0.75)'; ctx.textAlign = 'left'; ctx.fillText(S.scene.sig || 'Coach Shaan', 60, H - 60); ctx.restore();
+      ctx.save(); ctx.font = `italic 400 40px Georgia, 'Times New Roman', serif`; ctx.fillStyle = 'rgba(233,180,76,0.75)'; ctx.textAlign = 'left'; ctx.fillText(S.scene.sig || 'Shaan Fit Trainer', 60, H - 60); ctx.restore();
     } else drawCaptions(ctx, t);
     if (S.scene.progress && !gold()) { ctx.fillStyle = 'rgba(255,255,255,0.15)'; ctx.fillRect(0, 0, W, 10); ctx.fillStyle = COL.yellow; ctx.fillRect(0, 0, W * clamp(t / S.duration), 10); }
     // anti-crop watermark: lower-middle, drifting slowly
