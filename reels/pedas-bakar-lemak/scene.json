@@ -1,0 +1,528 @@
+{
+ "theme": "gold",
+ "audio": "audio/voice.mp3",
+ "words": "audio/words.json",
+ "handle": "@shaan_fittrainer",
+ "sig": "Coach Shaan",
+ "tail": 3.0,
+ "zoom": 0.0,
+ "scenes": [
+  {
+   "img": "img/woman.jpg",
+   "imgY": 60,
+   "tag": "Pedas",
+   "titles": [
+    {
+     "kicker": "Makan pedas",
+     "text": "Bakar lemak?",
+     "cue": "makan"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "Fakta",
+     "x": 200,
+     "y": 1060,
+     "cue": "fakta",
+     "size": 40
+    },
+    {
+     "type": "gpanel",
+     "x": 200,
+     "y": 1260,
+     "cue": "cili",
+     "anim": "fade",
+     "w": 230,
+     "h": 230,
+     "foot": "LEMAK?",
+     "fsize": 34
+    },
+    {
+     "type": "gicon",
+     "name": "fire",
+     "x": 200,
+     "y": 1225,
+     "s": 0.45,
+     "cue": "cili"
+    }
+   ]
+  },
+  {
+   "cue": "cili",
+   "lead": 0.2,
+   "img": "img/chili.jpg",
+   "imgY": 120,
+   "tag": "Capsaicin",
+   "titles": [
+    {
+     "kicker": "Dalam cili ada",
+     "text": "Capsaicin",
+     "style": "gold",
+     "cue": "cili",
+     "size": 96
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "rasa panas",
+     "x": 300,
+     "y": 560,
+     "cue": "panas",
+     "size": 40
+    },
+    {
+     "type": "gtag",
+     "text": "berpeluh",
+     "x": 700,
+     "y": 560,
+     "cue": "berpeluh",
+     "size": 40,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "dalam",
+   "tag": "Kajian",
+   "titles": [
+    {
+     "kicker": "Dalam kajian",
+     "text": "Pembakaran naik",
+     "cue": "dalam"
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 760,
+     "cue": "kajian",
+     "anim": "fade",
+     "w": 780,
+     "h": 560,
+     "icon": "fire",
+     "is": 0.3,
+     "title": "Capsaicin",
+     "sub": "kajian pada manusia",
+     "label": "pembakaran tenaga"
+    },
+    {
+     "type": "gcurve",
+     "x": 540,
+     "y": 850,
+     "w": 620,
+     "h": 280,
+     "cue": "naikkan",
+     "dur": 1.6,
+     "pts": [
+      [
+       -310,
+       120
+      ],
+      [
+       -200,
+       110
+      ],
+      [
+       -120,
+       90
+      ],
+      [
+       -40,
+       40
+      ],
+      [
+       40,
+       -10
+      ],
+      [
+       120,
+       -60
+      ],
+      [
+       200,
+       -80
+      ],
+      [
+       310,
+       -90
+      ]
+     ]
+    },
+    {
+     "type": "gtag",
+     "text": "naik, tapi...",
+     "x": 540,
+     "y": 1170,
+     "cue": "tenaga",
+     "size": 38,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "tapi",
+   "tag": "Jumlah",
+   "titles": [
+    {
+     "kicker": "Tapi berapa banyak?",
+     "text": "±50 kcal sehari",
+     "style": "gold",
+     "cue": "lima"
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 720,
+     "cue": "tapi",
+     "anim": "fade",
+     "w": 600,
+     "h": 420,
+     "label": "tenaga tambahan sehari"
+    },
+    {
+     "type": "gtext",
+     "text": "?",
+     "x": 540,
+     "y": 740,
+     "cue": "tapi",
+     "size": 200,
+     "color": "rgba(255,255,255,0.35)",
+     "glow": 0,
+     "hideCue": "lima"
+    },
+    {
+     "type": "gtext",
+     "text": "±50",
+     "x": 540,
+     "y": 730,
+     "cue": "lima",
+     "size": 190
+    },
+    {
+     "type": "gtag",
+     "text": "kcal je",
+     "x": 540,
+     "y": 880,
+     "cue": "kalori",
+     "size": 36
+    },
+    {
+     "type": "gicon",
+     "name": "bread",
+     "x": 380,
+     "y": 1130,
+     "s": 1.0,
+     "cue": "roti"
+    },
+    {
+     "type": "gtag",
+     "text": "< 1 keping roti",
+     "x": 680,
+     "y": 1130,
+     "cue": "sekeping",
+     "size": 38,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "jadi",
+   "tag": "Ingat",
+   "titles": [
+    {
+     "kicker": "Makan pedas",
+     "text": "Bukan cara buang lemak",
+     "cue": "jadi"
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 300,
+     "y": 780,
+     "cue": "pedas",
+     "anim": "fade",
+     "w": 340,
+     "h": 340,
+     "foot": "MAKAN PEDAS",
+     "fsize": 32
+    },
+    {
+     "type": "gicon",
+     "name": "fire",
+     "x": 300,
+     "y": 740,
+     "s": 0.6,
+     "cue": "pedas"
+    },
+    {
+     "type": "gtext",
+     "text": "≠",
+     "x": 540,
+     "y": 780,
+     "cue": "bukan",
+     "size": 130
+    },
+    {
+     "type": "gpanel",
+     "x": 780,
+     "y": 780,
+     "cue": "buang",
+     "anim": "fade",
+     "w": 340,
+     "h": 340,
+     "foot": "BUANG LEMAK",
+     "fsize": 32
+    },
+    {
+     "type": "gicon",
+     "name": "fatlump",
+     "x": 780,
+     "y": 740,
+     "s": 0.55,
+     "cue": "buang"
+    }
+   ]
+  },
+  {
+   "cue": "dan",
+   "img": "img/sambal.jpg",
+   "imgY": 80,
+   "tag": "Sambal",
+   "titles": [
+    {
+     "kicker": "Jaga-jaga dengan",
+     "text": "Sambal tumis",
+     "cue": "dan"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "1 sudu besar",
+     "x": 800,
+     "y": 470,
+     "cue": "satu",
+     "size": 36,
+     "outline": true
+    },
+    {
+     "type": "gtext",
+     "text": "±60",
+     "x": 800,
+     "y": 600,
+     "cue": "enam",
+     "size": 140
+    },
+    {
+     "type": "gtag",
+     "text": "kcal",
+     "x": 800,
+     "y": 710,
+     "cue": "kalori",
+     "size": 32
+    },
+    {
+     "type": "gtag",
+     "text": "minyak",
+     "x": 700,
+     "y": 820,
+     "cue": "minyak",
+     "size": 34
+    },
+    {
+     "type": "gtag",
+     "text": "gula",
+     "x": 900,
+     "y": 820,
+     "cue": "gula",
+     "size": 34
+    },
+    {
+     "type": "gtag",
+     "text": "+ nasi lemak = lagi banyak",
+     "x": 540,
+     "y": 1400,
+     "cue": "nasi",
+     "size": 38,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "cue": "tapi",
+   "img": "img/chili.jpg",
+   "imgDim": 0.55,
+   "imgY": 200,
+   "tag": "Kenapa pedas",
+   "titles": [
+    {
+     "kicker": "Tapi pedas",
+     "text": "Tetap boleh bantu",
+     "cue": "tapi"
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 620,
+     "cue": "cili",
+     "anim": "fade",
+     "w": 880,
+     "h": 170,
+     "icon": "plate",
+     "is": 0.3,
+     "title": "Makanan sihat lebih sedap",
+     "tsize": 40,
+     "sub": "senang konsisten"
+    },
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 830,
+     "cue": "kajian",
+     "anim": "fade",
+     "w": 880,
+     "h": 170,
+     "icon": "brain",
+     "is": 0.3,
+     "title": "Selera kurang sikit",
+     "tsize": 40,
+     "sub": "kajian kecil, kesan kecil"
+    }
+   ]
+  },
+  {
+   "cue": "pilih",
+   "lead": 0.45,
+   "img": "img/healthy.jpg",
+   "imgY": 160,
+   "tag": "Pilih",
+   "titles": [
+    {
+     "kicker": "Pilih",
+     "text": "Pedas yang betul",
+     "cue": "pilih"
+    }
+   ],
+   "items": [
+    {
+     "type": "gtag",
+     "text": "✓ cili padi",
+     "x": 540,
+     "y": 450,
+     "cue": "padi",
+     "size": 38
+    },
+    {
+     "type": "gtag",
+     "text": "✓ sambal belacan",
+     "x": 540,
+     "y": 550,
+     "cue": "belacan",
+     "size": 38
+    },
+    {
+     "type": "gtag",
+     "text": "✓ cili kisar",
+     "x": 540,
+     "y": 650,
+     "cue": "kisar",
+     "size": 38
+    },
+    {
+     "type": "gtag",
+     "text": "✗ sambal goreng berminyak",
+     "x": 540,
+     "y": 750,
+     "cue": "goreng",
+     "size": 36,
+     "outline": true
+    },
+    {
+     "type": "gtag",
+     "text": "ayam bakar · ikan · sayur",
+     "x": 540,
+     "y": 1400,
+     "cue": "letak",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "cue": "tahu",
+   "lead": 0.4,
+   "img": "img/healthy.jpg",
+   "imgDim": 0.6,
+   "imgY": 160,
+   "tag": "Start",
+   "titles": [
+    {
+     "kicker": "Nak turun berat?",
+     "text": "Coaching saya",
+     "cue": "tahu"
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 800,
+     "cue": "comment",
+     "anim": "fade",
+     "w": 600,
+     "h": 300,
+     "label": "comment",
+     "big": "MEAL PLAN",
+     "bigSize": 96,
+     "bigY": 10
+    },
+    {
+     "type": "gtag",
+     "text": "saya send kat you",
+     "x": 540,
+     "y": 1030,
+     "cue": "send",
+     "size": 36,
+     "outline": true
+    }
+   ]
+  },
+  {
+   "after": "end",
+   "gap": 0.4,
+   "img": "img/healthy.jpg",
+   "imgDim": 0.6,
+   "imgY": 160,
+   "tag": "Start",
+   "titles": [
+    {
+     "kicker": "Comment",
+     "text": "Meal plan",
+     "style": "gold",
+     "size": 110
+    }
+   ],
+   "items": [
+    {
+     "type": "gpanel",
+     "x": 540,
+     "y": 820,
+     "cue": null,
+     "anim": "fade",
+     "w": 760,
+     "h": 240,
+     "title": "@shaan_fittrainer",
+     "tsize": 52,
+     "sub": "info program coaching, terus dalam DM"
+    }
+   ]
+  }
+ ]
+}

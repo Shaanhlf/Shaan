@@ -15,7 +15,7 @@ const projArg = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--st
 if (!projArg) { console.error('Usage: node render.js <project-folder> [--serve | --still <sec>]'); process.exit(1); }
 const ROOT = path.resolve(projArg);
 if (!fs.existsSync(path.join(ROOT, 'scene.json'))) { console.error('No scene.json in', ROOT); process.exit(1); }
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.mp3': 'audio/mpeg', '.woff2': 'font/woff2', '.png': 'image/png' };
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.mp3': 'audio/mpeg', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp' };
 
 function serve(port) {
   return new Promise((resolve) => {

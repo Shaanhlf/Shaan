@@ -34,6 +34,7 @@
     await document.fonts.load("800 40px 'Nunito'");
     const scene = await (await fetch('scene.json')).json();
     const words = await (await fetch(scene.words)).json();
+    await Motion.preload(scene);
     Motion.setup(scene, words, ctx);
     return { duration: Motion.duration, audio: scene.audio };
   };
